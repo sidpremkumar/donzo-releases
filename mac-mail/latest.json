@@ -1,11 +1,11 @@
 {
-  "version": "1.0.47",
-  "notes": "- feat(mail): find, rich formatting and undo in the compose editor\n- fix(imessage): cache host keychain secrets off the hot path\n- fix(ios): unfolded split view keeps its sidebar across app switches\n- fix(browser-agent): hand Google sign-ins to a plain Chrome window\n- fix(imessage): waiting-on-AI alert rows can't starve due retries\n- chore(macos): sample the main thread again 10s and 25s into a long stall\n- fix(telemetry): a sql-guard hard exit is a clean quit, not a crash\n- fix(imessage): mail alerts wait for the AI category before dropping signal-less mail\n- feat(imessage): link cards wear the iOS account and category pills\n- feat(imessage): full-bleed link card preview, bigger type\n- chore(edge): auto-deploy alert-card-image like relay-alerts\n- feat(imessage): link cards go out as their own bubble, tapbacks on them count\n- fix(macos): stop false main-thread stall faults; skip scroller sweeps off-screen\n- feat(imessage): link cards show a rendered email preview\n- feat(imessage): turn on link cards for mail alerts\n- feat(imessage): swipe-reply targeting, threaded answers, and \"which one?\"\n- feat(imessage): link cards for mail alerts via go.momentshare.co (off until infra is live)\n- fix(ios): register CalendarSearch.swift in the Xcode project\n- feat(digest): reopen the morning digest after Got it on iOS",
-  "pub_date": "2026-11-28T02:22:01Z",
+  "version": "1.0.49",
+  "notes": "- feat(mail): one rule per badge, covering several kinds of mail\n- feat(finance): new app icon — chart + dollar badge on emerald tile\n- feat(mail): auto-link pasted and typed web addresses in compose\n- feat(imessage): mail alerts know who you've met and read the whole thread",
+  "pub_date": "2026-11-28T16:42:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.47/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalV1K0c5d2Q1OWtRa29ucS9PUEdLcFYveElpS3lvQUczeHgrTHozbzYra2VKL0FmaDZmYnUyM1J3cVNGMUlzeGkrd1pad0xYRW9HUlJUNUJLVzlBZ0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODMyNDk1CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKODA5cndscjRFM1ZjeXdDdVN3bGNDWXQ5Z3IxV2pKTWJZcG9DMzFoZVZ5d3hsQXpWOUZFVEtyZW9Kb1hJc3U4M0w3NzhHQ1UrYXpVOUdLcVNML1BtQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.49/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVXdHFCYllSWnlIZ1c2VGdqc3d6MUJnQXFaVkdCcTFJY1FhbFhMcHFybTdWcUVBQXU1cyt1b3UxVmk4dHNQTnNycW9lMklaVXdjV2JxZ3kxSTJPY2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg0MTMwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcllaQ3pqT1lqNys2R01GYnN5ME5lQi9uNjdsemdPbmpUaWVaWG5CVXhldFJMOHlRMzc1dW5vblpNU0dPQzRlWGVSVGtHSEhuaXpML0w5dW0rVmF4QWc9PQo="
     }
   }
 }
