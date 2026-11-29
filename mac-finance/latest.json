@@ -1,11 +1,11 @@
 {
-  "version": "1.0.57",
-  "notes": "- Click any pending amount (or the Pending total) to see exactly what makes it up: bank pending vs payment emails\n- Payment emails paid from an account Finance does not track no longer count as pending",
-  "pub_date": "2026-11-29T16:26:07Z",
+  "version": "1.0.58",
+  "notes": "- Dashboard leads with your Net and accounts; the year's business numbers move below\n- Pending is itemized under each account (paycheck in, rent out) instead of one netted number; totals split Incoming and Outgoing",
+  "pub_date": "2026-11-29T17:55:10Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.57/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVXaWVyOWROQzgrMEtuKzZPcXQ3UW44WlJnOEhjRVhJUHFhUWpCYmxGSFZwS3B2Rm9ZaHpvRWJhUm4xTlBjdmVHUHpSOW9JVFZDNkxzUzZ3WnJxSVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5NTYyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNm1IaGZISHlxc3VSQ0VERjlMZEtobWFJcVhPNnRlWHFUcWdyOU4rVUM3RU81Q1NZeXNuL1RndEI1S3FmZjQ3QTBCdTM5dHN1SEFxNDZvQ0lkcVhEQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.58/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJ3THV2N1dJQURlMkg2b3lKUnkxakhPby9OaUtxYWVva0l1SzZsbU5jNGZmVk5jRyswWWlpMTh4VEd4dDZWczVjbnVjVG5aVFM5U2J4VW11QjFOV0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0OTA1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUjZwdTJYVTVCaWZXOThhdHBvek45UWU4SE9uQlByU3h1MmROMC94QTl0cXI5LytVRlBNc0cyYnhqWjRocVZlOWdVUjdQeEtlazJ2L2FaZkpiRFdUQ3c9PQo="
     }
   }
 }
