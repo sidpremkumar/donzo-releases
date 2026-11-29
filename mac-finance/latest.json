@@ -1,11 +1,11 @@
 {
-  "version": "1.0.56",
-  "notes": "- Pending charges from payment emails (Transactions → Payment emails): rent confirmations show as pending until the bank posts them\n- Pending bank transactions, included in account Net\n- Rename accounts from the sidebar",
-  "pub_date": "2026-11-29T16:09:48Z",
+  "version": "1.0.57",
+  "notes": "- Click any pending amount (or the Pending total) to see exactly what makes it up: bank pending vs payment emails\n- Payment emails paid from an account Finance does not track no longer count as pending",
+  "pub_date": "2026-11-29T16:26:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.56/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldUcVFBcEMxVSs1VHBRT09NYXJwU0hEVUR5ejl2RHRsRTN5dGU2RkxZV3ViYXAvbXp1QnAxV3JId2Foc0h0TCtHWlZOMUxhbi9lK0k5WU5vdFlyL3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4NTgyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQmhTY2JTeGNEa1poMFI5bmc3YnBIczlpYnVodkwwTTZmeDlKUGtlOEIxekEwbDJMVXRUNWpGL1h2NkVWYjN1NnhwV0FncFkxOGF5WkJmM01UK1ZLQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.57/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVXaWVyOWROQzgrMEtuKzZPcXQ3UW44WlJnOEhjRVhJUHFhUWpCYmxGSFZwS3B2Rm9ZaHpvRWJhUm4xTlBjdmVHUHpSOW9JVFZDNkxzUzZ3WnJxSVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5NTYyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNm1IaGZISHlxc3VSQ0VERjlMZEtobWFJcVhPNnRlWHFUcWdyOU4rVUM3RU81Q1NZeXNuL1RndEI1S3FmZjQ3QTBCdTM5dHN1SEFxNDZvQ0lkcVhEQmc9PQo="
     }
   }
 }
