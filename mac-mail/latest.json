@@ -1,11 +1,11 @@
 {
-  "version": "1.0.51",
-  "notes": "- fix(finance): uncategorized filter, $0 quarter locks, month order",
-  "pub_date": "2026-11-28T17:10:22Z",
+  "version": "1.0.53",
+  "notes": "- fix(imessage): only silence a clear repeat; a different bill from the same sender still gets flagged\n- fix(imessage): don't re-flag the same matter from a sender the user was just texted about\n- fix(mail): keep account tag readable when the calendar color is too dark or pale",
+  "pub_date": "2026-11-29T00:10:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.51/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVIQ05EWHVhcDN5MkFxS3RyMUZFaDhJZkJPRmJGTzJqR0lMRzVFMVdreFhUTCsvb2ZmVXFqVmxmVzRzc3JMeE9aRm53NUFsMnRCZ1VVVnJheUN6QWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1Nzk4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVGE3WUkvb0luZzVPKzIyZS90T2xvR3prbGxhdjI0RDROdzdmcitvdDFEQUc5dnF5T3RQSHpRbytrZDJqSTVZWnpya1hMUEE4ekx1ek95OVZLZ0hyQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.53/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNRTE43RFV6RnBXbmdOSkg2cEtPUlJub1RzYVVydDBsSkYxUXA0anZlMWVMQy80dlZIZzFHTEI4ZzVuRkE4OXZxdkdrUC80ZElrTG4xKzNuRk9pQ0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTExMDIzCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNFordmp6MHhGRTFrSnQ4QzYxVFhIRitFN1RSTmVSTE5SYzY0S2JpcnQ5ZWlzSVM1V2FaMWV1NkIrZG9FWjBtSVlyOG1pMStSR0pGalNUVEdTbjRPREE9PQo="
     }
   }
 }
