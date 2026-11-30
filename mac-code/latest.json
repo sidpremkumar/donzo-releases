@@ -1,11 +1,11 @@
 {
-  "version": "1.0.51",
-  "notes": "- fix(finance): uncategorized filter, $0 quarter locks, month order",
-  "pub_date": "2026-11-28T17:10:22Z",
+  "version": "1.0.62",
+  "notes": "- PR numbers no longer show a thousands separator (#4399, not #4,399)",
+  "pub_date": "2026-11-30T14:06:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.51/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVlQStyTkphc0ZsWEpKVG8zVTZFNFFqOWNQaHpZTVp4em16d3BsS0NXQ3d6QlFCdDNLbnp3a25jTzZyckpVYWExNmlaTC92UWpLdXYwV3V0SVNrQndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1ODAyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKY0xyRU9FRVlOOTRhbzM1aHZRWG5IV3M5U0w5c2ZYQ0hxSloveVBSRkxFVC9adUFNOXQrKzNSUnZrUG1Td3FPUDg3NWl4cUF4Sk00U0hGNFNZMkx5Q2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.62/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFZREQ2U0E1Y3NoelZ5dVNtamVDRmtFWWliMUF6Z2JCbzhCS0pQbFBLU3k4aXhaVXZHWndLZSsydEFSNGhhM2MvdFhVSUFVeFpuUGhGbk1xZGt5cmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3NTczCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKejlGaCtMV3hkemM2dDZBQk1kRVZZNE1TdlhaOGV1d2thZjZzZEpJK2QrbTdLeVczbUtwYVdReUdjR2Z1Q29PN1d0TW9qMGdXV013aHpodENVY1dxQWc9PQo="
     }
   }
 }
