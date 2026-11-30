@@ -1,11 +1,11 @@
 {
-  "version": "1.0.54",
-  "notes": "- fix(mail): make message header details selectable on macOS and iOS\n- fix(finance): keep the Pending total beside Cards owed\n- feat(finance): accounts card Net includes pending activity\n- feat(finance): pending transactions; rename accounts from the sidebar\n- fix(macos): \"Check for Updates…\" explains itself on development builds\n- feat(finance): rename accounts, leave accounts out of totals, \"My spending\" filter\n- feat(finance): readable dashboard charts, hover breakdown, accounts card\n- feat(finance): Cash category; show the open quarter on the Taxes pane\n- feat(finance): dashboard \"Total earned\" card alongside business income\n- fix(scripts): migrate-db reads Supabase CLI 3.4 query output",
-  "pub_date": "2026-11-29T15:52:07Z",
+  "version": "1.0.68",
+  "notes": "- Search results now expand to show the messages in a thread",
+  "pub_date": "2026-11-30T21:20:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.54/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpRZ2dMNG5WV2p3eU81MklKUHpnbzJsM2swMS9DL0lWSEFuWUxVNnJBdWo4Snc0a2F4Q3I0WWZJM2YyTVVDRmdZQ3oyTUg2aTBNS3Z0cGpWLzl6NEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY3NTIxCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaTYzWUoxZHNoZitBMllST2JnR3VsRlZmbWpyNlhUeFFQSWZlbjlLa1crYmJUMURVWTg4OUhTaWxJSDdSN09sUkp0b2R6UXQ2QWgxOFRLZVRoQ1J4QWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.68/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRjMGN4V1ZsRFhDd3ZES3ZhRHh2cXdxTndtdU56WFpiNmZ2Z1dQTmtNNGpuRjJibzlWMlhSL3Zud053MHVVQVBKY3IrODAwUjh5ZFNzTWNwU2Y2MGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDczNjE4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM09Pd0t6ZFZlb01TME9hRy83eVJZZXFOSXhEdGNFa0xydUQvZEx6UHRSejRYNElkcDdRcnlBbmw2dHdna3FMV2NZdExMSHd3VFp4VHZkcVE4TGFBQ3c9PQo="
     }
   }
 }
