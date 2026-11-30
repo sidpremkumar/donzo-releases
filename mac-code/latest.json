@@ -1,11 +1,11 @@
 {
-  "version": "1.0.62",
-  "notes": "- PR numbers no longer show a thousands separator (#4399, not #4,399)",
-  "pub_date": "2026-11-30T14:06:18Z",
+  "version": "1.0.65",
+  "notes": "- Reviewed PRs stay in Needs review under a Reviewed section at the bottom\n- Approving a PR keeps it open instead of jumping to \"Pick a pull request\"",
+  "pub_date": "2026-11-30T14:36:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.62/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFZREQ2U0E1Y3NoelZ5dVNtamVDRmtFWWliMUF6Z2JCbzhCS0pQbFBLU3k4aXhaVXZHWndLZSsydEFSNGhhM2MvdFhVSUFVeFpuUGhGbk1xZGt5cmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3NTczCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKejlGaCtMV3hkemM2dDZBQk1kRVZZNE1TdlhaOGV1d2thZjZzZEpJK2QrbTdLeVczbUtwYVdReUdjR2Z1Q29PN1d0TW9qMGdXV013aHpodENVY1dxQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.65/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldzZ1lVTHYzVU5DS2VTcUlPOFl2Qy82OFhRR2RKMUpzcG1qZkY4dEltbllnb1JiQkJPRi9XTWIrRXl1a3hSNVRTN0dzR09BMXJPa1dnZk1vR0tMVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5NDEyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMlZqRUU0U0VReEhvMXJPelBGWTgyaHM2bmxQZWs0aU1vM1czT0JYOHhFMzFjMzlNMmFsNEFYUWRzaFYvVkREKzBzdUZNVVRucUlqRnNYOHp0ditQQWc9PQo="
     }
   }
 }
