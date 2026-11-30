@@ -1,11 +1,11 @@
 {
-  "version": "1.0.51",
-  "notes": "- fix(finance): uncategorized filter, $0 quarter locks, month order",
-  "pub_date": "2026-11-28T17:10:22Z",
+  "version": "1.0.63",
+  "notes": "- Calendar hover card no longer breaks on tasks with many linked PRs: chips wrap, show the first six plus a count, and the card is fully opaque",
+  "pub_date": "2026-11-30T14:10:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.51/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZHck5hdTlocStKNTJmQjk1MkdZMWxIS0dxbjdlU0lMdEN6OFp4UmNEYWEvNDJ0YlpnaW1JOTN2ZkNEMHR3QjJrYW9vR3RWSW5rR1c4UG1YNjE1NWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1Nzk1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNCtGOVlmMk1ZeTlJRUdKRzhNQS9valNyaXB0aDgwNEVpNDRFN3Zva0h4dGs4UGhGeHh6SGlmVHJjcU5yd0xWT1lJUmRaQThuVGZ2cVgzTzI0Nk1yREE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.63/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRwcm9JODhuSG1LWHZuWTNrYmFCc2RKR3VpM2pMb3o3Um1hcVFQOHV3Z1BRa2ZzVDZEUTRueWRpOUZoY1NmU0tmWkMzNGFYRzFTRktKdnFxQmNxdGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ3ODE4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ2pQQTVNMWZVQjh2cjg5ZFdqaXNralhTdE5nNWZtdnNTam1rVnZJVFp6cTVFeHFTaVZJbkxVaStsWUFkcGVkREkvTExCd0JjbHBVQ21PdzBiS0dzQ0E9PQo="
     }
   }
 }
