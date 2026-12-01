@@ -1,11 +1,11 @@
 {
-  "version": "1.0.65",
-  "notes": "- Reviewed PRs stay in Needs review under a Reviewed section at the bottom\n- Approving a PR keeps it open instead of jumping to \"Pick a pull request\"",
-  "pub_date": "2026-11-30T14:36:57Z",
+  "version": "1.0.69",
+  "notes": "- feat(code): PR assistant runs on Claude Code instead of a code-search MCP server",
+  "pub_date": "2026-12-01T12:09:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.65/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldzZ1lVTHYzVU5DS2VTcUlPOFl2Qy82OFhRR2RKMUpzcG1qZkY4dEltbllnb1JiQkJPRi9XTWIrRXl1a3hSNVRTN0dzR09BMXJPa1dnZk1vR0tMVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5NDEyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMlZqRUU0U0VReEhvMXJPelBGWTgyaHM2bmxQZWs0aU1vM1czT0JYOHhFMzFjMzlNMmFsNEFYUWRzaFYvVkREKzBzdUZNVVRucUlqRnNYOHp0ditQQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.69/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamE5dytnWEFaazlnMHk4RitzclBRZWVPbGF1c2RoYURqVytTMkV0TGNab2pJazZJUFM5Y2RaaU0zWUpycjEwbDFxdFNsVUhkOG1DSWF0STJ3TGxnb0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2OTM1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYXJXRU5QTzUzdnNkSTdIUDlZS0pnejFVNzhsbzZ6T1E5Y2lkblBxUmd3TStQaFdIWGdvV0ZBRWhGY0oyN2tVMkhrcHVlemNybEN3WE13YzdOWk9hQWc9PQo="
     }
   }
 }
