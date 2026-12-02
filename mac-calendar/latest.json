@@ -1,11 +1,11 @@
 {
-  "version": "1.0.51",
-  "notes": "- fix(finance): uncategorized filter, $0 quarter locks, month order",
-  "pub_date": "2026-11-28T17:10:22Z",
+  "version": "1.0.71",
+  "notes": "- fix(code): a PR you just reviewed stays in place until you move off it\n- fix(code): keep the PR open after approve; merge lands without a flash\n- fix(widget): show Syncing… while a manual refresh is in flight\n- fix(calendar): hide calendars of removed Google accounts\n- feat(imessage): a reply to a mail alert can set a standing bar for future texts",
+  "pub_date": "2026-12-02T11:40:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.51/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJtek5KTmROZmhuSW5lSmpVYmtOclN2RktjTzB5WWxSV0U4ZVNZUHh6cnRUMldxTUpNOTNNdUJoMFlJRmpMVUpFRUxzeU9MWER0U3lhdmx4c3cyNXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg1ODAwCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjJtTHBLTU1obm1nbndBNnJncVJnek5vN1p3R1dTZ1V3UGhCN1lCcFF4QmRCNFFQbTQrZnFuNWt1L0pIa2ZBeW9BMGZoUUErTFFPY1FSZWR2ZXdJakJ3PT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.71/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVzOXFLLzJMR1FoVWd4SWRmT1RMYnB2YTRQdUxGclU4a0ZWa3ZYdXF6ZUFlUG5TNTlPSkRrR2VacVRReVlYbW14cHhoYWNTTzF4blVtekQ1MUdUN1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNjAxCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjhOZTB3Q0s2aTJlOVhpdlh5TmxFWU1PV2c0WFpjdEFTVVdvTm5ETDdhRXVyaDNHZHJxN3QvSW9YZk1SSkxoNjNKbEVQNXptUnBUOGN3OUdRMi9Gd0JBPT0K"
     }
   }
 }
