@@ -1,11 +1,11 @@
 {
-  "version": "1.0.79",
-  "notes": "- fix(github): a PR you just opened shows in My PRs right away",
-  "pub_date": "2026-12-02T16:21:47Z",
+  "version": "1.0.80",
+  "notes": "- fix(code): required checks that haven't reported count as pending",
+  "pub_date": "2026-12-02T16:43:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.79/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFyN3QyencrQTNmeVI2MENSU0pUUndkeWR5dnRFdm52dnFjWWRld0NFZzMzd3VxbFFyNGNtQkRLaWREaVhJN09aRVJTNGdjWWlKZ0FqWm1DWjduWkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4NDg1CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnNFblkzZWFCc3d6aytZVXZZU01YZGkxUnU2MzNBbWNHbVJZSi9sZXBaKzZaNVRnTit0WEZLZ0lKM3hKdU5tUlpwK1g3VVluVHgvMlV3akpNR2owUURnPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.80/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamI1Um14T2dHOUt5WUpjNDluMnVDM3FodkYxRzFWY1prVWhpbXJwSENaaHNuSXF5bUt5cnhjQ3k0OTZGcGVmb05ib0M5V015RFZvaWhYQ01vOHlqbXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5Nzg2CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Cm9wQU1taDErT0FNaUNMcWR1QUR2UElLLzR2T1lnbTdKRHJWV0ZmTVBVWUoveXVaY253OHo1TTBEeTJjWHNLL09JazdzZ3huOWcyL2NzRmE1SWRROUN3PT0K"
     }
   }
 }
