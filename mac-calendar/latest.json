@@ -1,11 +1,11 @@
 {
-  "version": "1.0.72",
-  "notes": "- fix(imessage-host): session watchdog read boot time from the usec field\n- fix(linear): notch-created tasks get their Linear issue in seconds, and the app shows \"Creating Linear ticket…\"\n- feat(imessage-host): root session watchdog reboots into automatic login when the GUI session dies\n- feat(code): request reviews from teams, not just people\n- fix(mail): un-collapse text columns squeezed to a sliver by responsive templates",
-  "pub_date": "2026-12-02T12:36:39Z",
+  "version": "1.0.73",
+  "notes": "- feat(code): an approved PR glides from Needs review into Reviewed",
+  "pub_date": "2026-12-02T12:45:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.72/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJMTXdwYndYVG9jbmJiSC9uMzQwczRES0JwQVdNVzIwRldUZnZYSVBaL1JBRnM1N0ZrenBHR1ZaVW1xdjBSZHVKRUdPcmsrc0J1UGJ2dVdLdTF3VlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0OTc4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnBEVDRKcFpTc0RCN1l1T0VCY052M2kxYkhWckQ5UzJUNVM1bmZ6WmU0M3p0R0E1aVdHTW9WNUd6eHRyN0MxUnhYWm9leTZOSFV6dEQxV2J6WGdBK0J3PT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.73/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRUdGtmc2ZacVg2N2hHb3cvWWR3T3dtK3VScU5tbU9ESTd5dHBXeFpseENUTVBzSXpXUmJqU2Z5eFJqODNFV1FMempieHpHZlZFbzc2bzdSelYxblFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1NTI4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjJkaEdtblJzMWdDbDB1WW9nWWlOaHBVa0R3UCtGR2JzaEh4UnJRRHlRZmhCVmNiZGQ0RGVXTlVwanUzanA0YmhtY0xHZ1REd1hrMlJSQXpTSlk0a0JnPT0K"
     }
   }
 }
