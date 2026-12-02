@@ -1,11 +1,11 @@
 {
-  "version": "1.0.78",
-  "notes": "- fix(mail): compose window uses the app's own action strip, not glass toolbar items\n- fix(kit): loading skeletons shimmer instead of sitting still\n- feat(mail): iOS composer gets Mail.app headers, lists, alignment and styles\n- fix(code): PR number and time never wrap on a narrow row",
-  "pub_date": "2026-12-02T14:40:38Z",
+  "version": "1.0.79",
+  "notes": "- fix(github): a PR you just opened shows in My PRs right away",
+  "pub_date": "2026-12-02T16:21:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.78/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalMwSzNKbXI2bDloWkN5b2YzNCtYWWUybm1vd2k1Tm9LZmpKWklDTGMybk9FcHo1bHdEQ0JJR3V5TWdQZTF0K0NtMXhEUWcxekZkMlZnY1BmYzBtMndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyNDE1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU3pMM2x1R3BQTkRoYkxXVE1RSXVvL1h0U1g3MTVsU29Fb0wrUjZVUm9QNWFJOXRwOUpIMmVHaXNPUmo5dEgzT1NWOGZHU0NVWlBqWHE2M2FJdWpqQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.79/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVZNVU2U2k2cjJIdng0aVk1eld5akVpRkladHh0aWE3Mjh6WThKbGh6RmFJNDM0VmVsSER1bVpJRm44NkhDOXkzR2FoVVNDRDdCRDdKWEJhRHpYU3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4NDg3CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNTRBd1AzejVkcGFhRGtKc0FENFBGWlRpelp1ZWg5WGdVaTZwVVpMQTcyOUVMN0p5RDBnZ2cxVXg1OEw3QURsanF3eU9lUWF5Z2w3eVRxMXg1SFdLQnc9PQo="
     }
   }
 }
