@@ -1,11 +1,11 @@
 {
-  "version": "1.0.80",
-  "notes": "- fix(code): required checks that haven't reported count as pending",
-  "pub_date": "2026-12-02T16:43:29Z",
+  "version": "1.0.81",
+  "notes": "- fix(code): list chip shows pending checks next to passed ones",
+  "pub_date": "2026-12-02T17:00:46Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.80/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRZbSthRVc4d3RhMmNUakpDUnd4bUNaT2NFQzYxdzc2WEI4NXZYaWlSR0VVYmJaQ01iWElITW1McEJSSUNzWGtaWkRMditVUHpnUDREOXhkdWRiTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5Nzg0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOE9IMGtUclQ2Y2JVQ3Ztc3RGRXhCMnc0Y0Y4TG1ZRU1Cd0JaTTQzR0M2cGp0Z2hRQWxQTHQvaWlrRDBxSkVuZ1lDckN0SFhseVY3a2orSy8zYk5OQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.81/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVTelVjT203M0dxUlNNUENWczBwejd6WTFyYnNEVnRXYWpUeU9aNGtPU3RoWW4xNVVuR09ycFV2YWNDSi9JbzVYSC9LbThwU29GODR2TXp1RHB6WXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwODA5CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbnBmMEpkZCtaOWhYajc4ZE1XQ1lrMzNYaEkwTlFWZnJDQzcvNVpPaVlvTFJrYlVuNEdIbEFqK0lQMXdNd0tCK3ZiVGF6VGVheko5R3pVRFplTmkxRGc9PQo="
     }
   }
 }
