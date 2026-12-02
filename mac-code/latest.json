@@ -1,11 +1,11 @@
 {
-  "version": "1.0.69",
-  "notes": "- feat(code): PR assistant runs on Claude Code instead of a code-search MCP server",
-  "pub_date": "2026-12-01T12:09:02Z",
+  "version": "1.0.71",
+  "notes": "- fix(code): a PR you just reviewed stays in place until you move off it\n- fix(code): keep the PR open after approve; merge lands without a flash\n- fix(widget): show Syncing… while a manual refresh is in flight\n- fix(calendar): hide calendars of removed Google accounts\n- feat(imessage): a reply to a mail alert can set a standing bar for future texts",
+  "pub_date": "2026-12-02T11:40:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.69/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamE5dytnWEFaazlnMHk4RitzclBRZWVPbGF1c2RoYURqVytTMkV0TGNab2pJazZJUFM5Y2RaaU0zWUpycjEwbDFxdFNsVUhkOG1DSWF0STJ3TGxnb0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI2OTM1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYXJXRU5QTzUzdnNkSTdIUDlZS0pnejFVNzhsbzZ6T1E5Y2lkblBxUmd3TStQaFdIWGdvV0ZBRWhGY0oyN2tVMkhrcHVlemNybEN3WE13YzdOWk9hQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.71/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpCcEl6SEFFNDYzQVREU0ZBemp4c3FrZFcrT25xM0RIdWY1OVVKRW5yeS9IRnhYNjd3RUxudFB1b1UxcDg5WG1WSWpVTG0venBjNG9NK3RyR3FWZUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNjAzCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMEsvejBYbXdYNlUxSmUvVFFrMXcvNjJmdDZLdnpWUWt4R3lzUHNDd3ErQ1J1MVBmWFEwQ3lVVlk5cytrbjZ4blVtZnNRUUxxZ0lsd055Y0RkSXN5RGc9PQo="
     }
   }
 }
