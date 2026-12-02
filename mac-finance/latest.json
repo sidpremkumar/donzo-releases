@@ -1,11 +1,11 @@
 {
-  "version": "1.0.72",
-  "notes": "- fix(imessage-host): session watchdog read boot time from the usec field\n- fix(linear): notch-created tasks get their Linear issue in seconds, and the app shows \"Creating Linear ticket…\"\n- feat(imessage-host): root session watchdog reboots into automatic login when the GUI session dies\n- feat(code): request reviews from teams, not just people\n- fix(mail): un-collapse text columns squeezed to a sliver by responsive templates",
-  "pub_date": "2026-12-02T12:36:39Z",
+  "version": "1.0.73",
+  "notes": "- feat(code): an approved PR glides from Needs review into Reviewed",
+  "pub_date": "2026-12-02T12:45:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.72/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFpSGI0eXJsdFVkendjdjNmWThSWGNQdjYxSU9RZDVVNG9IZDgrRkJPU1UzREJtWll0YkIzK0FQTERNYTZkMDdVMi9HWjhySnE1TEVOcmhhQkE5NVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0OTgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbHpoUU1OS25KVGdBSlRpVkJ1VHJvdlA3dTk0dXRsNmUxRWxmUFNSNW8rTHFBZEprY3JqdEJBb1Ywd2dhQTBKQWtZRC85bCtzTnYzbHlGa1FjeExuRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.73/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFNWU9OUVNFTm9GU01sVkpwb3RreG9NcUpKTmlmV2xzQ3ZndExHemZ2MDFBRUc2RlVZbkZqRW9NMWZXaFUzYUx3cVY0VlkyVzVDT29QQlhnMkxySndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1NTMzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKb2lVWTRXWjh0M1ZoQzJKQXJGYmZIY3VteFN4dmt0ZjVsbHVVZnFHdHJoNmlmc2g1STE2L2dqelY4ZFBLdExNUXJHMXhQVjZMK3E1QkdHL1k4UDRKQnc9PQo="
     }
   }
 }
