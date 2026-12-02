@@ -1,11 +1,11 @@
 {
-  "version": "1.0.77",
-  "notes": "- feat(code): mark a draft PR ready for review (or convert back to draft)",
-  "pub_date": "2026-12-02T14:14:42Z",
+  "version": "1.0.78",
+  "notes": "- fix(mail): compose window uses the app's own action strip, not glass toolbar items\n- fix(kit): loading skeletons shimmer instead of sitting still\n- feat(mail): iOS composer gets Mail.app headers, lists, alignment and styles\n- fix(code): PR number and time never wrap on a narrow row",
+  "pub_date": "2026-12-02T14:40:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.77/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZjSzlKUm50UWRaN3dJOGZXZHI4QkhJV2UyTXMrWDJ3WlpUTmkyVm8wQXBwK0hGVDNjd2I2dE9IRnlTZUs4SjVSWVNqSGhHUG9SQnhLTkVkQkgvRVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIwODY1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZEQvVGk1cFZVdUFpVjhhUkpuTklpczFOLzZlSUdwanZzKzk3OHNWWmFwVnhZQzBtQ3FhRWVHVXprTkxZdzAxNFNrRnZiTHJYMU1TcGxYdGt4cHR2RFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.78/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZRKzRWY0tseFZRZ0lqRGU4SzM4Zy9sWmplS3Exa0Ryb2poVkZGbkM5cVR6YWVtbzZMZ3k1T1Q1bUJKUzFYaDV0LzdYQzcrRy8rbmFBaVpQSW5yU0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIyNDE3CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRk12aTBwc1NEb3ZkWTdseXZjQVJQQzdaem1veXJBTWFoK0F5RkgzK1h6M1NORlVLY2lSV2pIVWo3bTA2OHhodHVxRCs0dTV6ekY4T1MwNGVmRTRXRFE9PQo="
     }
   }
 }
