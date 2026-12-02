@@ -1,11 +1,11 @@
 {
-  "version": "1.0.75",
-  "notes": "- Rebuilt from 4189483",
-  "pub_date": "2026-12-02T13:24:00Z",
+  "version": "1.0.76",
+  "notes": "- feat(mail): Mail.app-style compose window on macOS\n- fix(code): label picker follows arrow keys and Enter",
+  "pub_date": "2026-12-02T13:48:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.75/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRMZThiUWoydjZnSDBpeFNTaDlqNEl3QlhLYzExSEhmUXFrdldoeXhaUktrcnNSdDZ0c1UvN3BkTm8vUkN6NytCRE9GRGlPUXFLTHFENDZOcWZQVGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3ODI2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU3E2N1pPL0NMVkdCSWJSckR5Ym5TMFdVaWpuMERtYUJkWXN2MnF3R25PYlBOd3FNTWZtTmx5YzBIWjVJbXlJVzArRHI1bU1kRW5XR1hzSnI3YmNVQVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.76/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNYc1pLNDgrQkRJS1o2Wmc5R2IwUnl6Y1JFWmRDaUVFV05JMEI0V3NTY3Q0NzZuQ2d3RnhpK3plWjFkK3lUZFdWejhvNzVFdXc2QXU3UEl4TWdObndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5MzE0CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM2x3aXpJcEdhOHFUL1FLUHc0Q3MzcUt3TWhRZkplZnlXYWF5bWZOdEh4MXBSVGFRRlhidGVyWkxURk5NcUY3UE81dm5qc3NwZkJlZUxnNklSV1pBQ1E9PQo="
     }
   }
 }
