@@ -1,11 +1,11 @@
 {
-  "version": "1.0.73",
-  "notes": "- feat(code): an approved PR glides from Needs review into Reviewed",
-  "pub_date": "2026-12-02T12:45:49Z",
+  "version": "1.0.75",
+  "notes": "- Rebuilt from 4189483",
+  "pub_date": "2026-12-02T13:24:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.73/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNJRmRGdDdCZEU4NGVGb2hqbGtCRVhzK1BTT3I5VDJqMzF0ZzlXM0I0SFNKUnRCcmxXN1JlSUtWcDc0cHRZTGhkazNud2lsRXYweTM2K21pbGtZYVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1NTMxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbC9QdnRkK3dGSXJuSGcyaTU1M1l5YVZ3NWdSUkgxTXlScll5bG9MU3JWVUhlWWdRZ3dXUm9reGQ4TUg2SnBsdEFjZXdxSFlTYW1udkYyWUgrZXpURHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.75/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVKd3E2UjcydE1PR05OMVdmRmRxbERieTVjbTZMV3VZQmlyVVZqY1E4UXpzMDFoelhSN3pDU21BaWgxVDlMT3ZHRXhtbnhDUmNuckxycXhmMEFxV1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3ODI0CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOThRNmk3YmJCRlBiWklzVUhjUnFCeXYrUVJEZ2g3V0xNdEZoY0oxc3pubExHRzhSSFFrSlhBU2gwSWw4L2RwM0lCU045YzBGb1Nzc0M5cnE1RWRDQmc9PQo="
     }
   }
 }
