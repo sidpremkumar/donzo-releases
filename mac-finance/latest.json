@@ -1,11 +1,11 @@
 {
-  "version": "1.0.58",
-  "notes": "- Dashboard leads with your Net and accounts; the year's business numbers move below\n- Pending is itemized under each account (paycheck in, rent out) instead of one netted number; totals split Incoming and Outgoing",
-  "pub_date": "2026-11-29T17:55:10Z",
+  "version": "1.0.71",
+  "notes": "- fix(code): a PR you just reviewed stays in place until you move off it\n- fix(code): keep the PR open after approve; merge lands without a flash\n- fix(widget): show Syncing… while a manual refresh is in flight\n- fix(calendar): hide calendars of removed Google accounts\n- feat(imessage): a reply to a mail alert can set a standing bar for future texts",
+  "pub_date": "2026-12-02T11:40:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.58/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJ3THV2N1dJQURlMkg2b3lKUnkxakhPby9OaUtxYWVva0l1SzZsbU5jNGZmVk5jRyswWWlpMTh4VEd4dDZWczVjbnVjVG5aVFM5U2J4VW11QjFOV0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc0OTA1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUjZwdTJYVTVCaWZXOThhdHBvek45UWU4SE9uQlByU3h1MmROMC94QTl0cXI5LytVRlBNc0cyYnhqWjRocVZlOWdVUjdQeEtlazJ2L2FaZkpiRFdUQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.71/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamREYVRxUDJKQzdyR2R5TE1KRm1rQlhqTjNMWjBGRDVRQnZwS3d2ekJOWUtqQ0loWC9VOEoxM0R4cTRqUm1CRzBEQktHT3lXRDNOR2ZuaW5TK0ZhVmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNjA2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKV3dOelI4TjdOczZneUhMN1RoV2UvS1hXRDBML291Q1pKSjhuQlhIWTJ4TTJGSmlyYXM1amI4QVdyRTgrbW5UK1NRTEJ1R1lYVGErMHBYUDFhZTU5QXc9PQo="
     }
   }
 }
