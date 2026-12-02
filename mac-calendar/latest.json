@@ -1,11 +1,11 @@
 {
-  "version": "1.0.75",
-  "notes": "- Rebuilt from 4189483",
-  "pub_date": "2026-12-02T13:24:00Z",
+  "version": "1.0.76",
+  "notes": "- feat(mail): Mail.app-style compose window on macOS\n- fix(code): label picker follows arrow keys and Enter",
+  "pub_date": "2026-12-02T13:48:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.75/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJ6VHc4N28zQnlidTMvMHVUbUxKUSs3RnFCc1psWWtzWCt0UE9lRkdNTmlWZzB5RW1QTkhoZTg4MUJGZEcyeTN3U0I5VDNIODFkaHhQUndsRU1wNmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3ODIxCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnRoSk9PQVdPYmRkSGFFc1Q5ZHVhUEtIMW1ORUZXSmdkQ0IzRnZJdTlpQzFaSytOWjRwNTJEbmU2VjVEU2RXVkV3Y3RTUVo5aG9jT0UrclNMb1VtWUNBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.76/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNiSFFrOHpnUlk3Tzc0V0FaS2ErRlhycFVBY2lITXB1S24xNnBQOWxFdDM2VkJseGFHZ1VQRE1RbGZXbGh2WlpyT0dRaWg0dVY2ZkhLWk80WHp6b3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5MzA5CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Ck5tSkpkQy85cmR4RGlpbEZ3VzhqbXk1ZkF6a2l6ek9Kb2xMTlRxR0lBT3d2MFJpamFnbXMrK2xseEFhY1Fad0ZxNTJyWFBXK1MrTFVmSU1INnNXekFBPT0K"
     }
   }
 }
