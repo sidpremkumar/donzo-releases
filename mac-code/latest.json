@@ -1,11 +1,11 @@
 {
-  "version": "1.0.76",
-  "notes": "- feat(mail): Mail.app-style compose window on macOS\n- fix(code): label picker follows arrow keys and Enter",
-  "pub_date": "2026-12-02T13:48:50Z",
+  "version": "1.0.77",
+  "notes": "- feat(code): mark a draft PR ready for review (or convert back to draft)",
+  "pub_date": "2026-12-02T14:14:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.76/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamF3dE1lWDhCWnNPL2VLb05lelRreDlNcUpiS3hOcGYxTk9JSzJ2SkFadWk1UGs4YmpxUXEwNmY1LzMzZ0JhK09DM0VwUnA4VzUwMW9FSk0xUEVEcFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE5MzEyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOXNXRlRiUjNGaXY0emRoYWd6Nll6d0t0Wmo4aCtSdnJMZ1hQRGp1WDA3U0xQaXl2c3ZTd2lBVjRDS2RjY1kwUWoxMk9weSsxbmJYR0NuTVpVNituQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.77/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZQOStzMit5blprY0J0cWVpNFBVaGkybWpjcDd5eTdhMm1XS0MrbkpETWVmYjR3ZC90QkF2MWRacFJBMGROMDVzcGxvL1ZsTktKVlIwQVJydE9lM1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjIwODYyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZjkyUTh2bVJEdGpubDR2akI3Y2haK2pUMkQ5UjY2bVVONE8yMnBDZmZBM1pjc0l2TnRRRGNub0pRNkNtTy9TVEJ5Sk9UZTlhUjMxeFFhcS9UYzgxQ0E9PQo="
     }
   }
 }
