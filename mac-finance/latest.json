@@ -1,11 +1,11 @@
 {
-  "version": "1.0.80",
-  "notes": "- fix(code): required checks that haven't reported count as pending",
-  "pub_date": "2026-12-02T16:43:29Z",
+  "version": "1.0.81",
+  "notes": "- fix(code): list chip shows pending checks next to passed ones",
+  "pub_date": "2026-12-02T17:00:46Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.80/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNNOXZxTjRUWTNyWGw4Z2NVNUtoSkFKWDVkRmRaZnFYTTFmcnNxNmpjbjNRUWVjS3NxOG5meEo1bU9CT3BSenFLQjViSnZ2cDI2S0tLU1h6T1A3N0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5NzkwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTldSTmxBcFExNW1meFlvWTJrd2lQdERLMlpDYzQwUi9pN2tpRDdCWHNYVnhZdVppamNaNGhaVkhPRXVqVjBmbVRoY0pkQWF4OURTeXRMWnFpdjNnQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.81/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalI5bGpWcyt2SUFZNFVXV2dtN1VBenlUb3FGem4xVEdzUmlkM1hyWDZWOE1ocHhUSEc3cVdYbjhoWVR6ZHF0Uk00K0R2dUdzRFplUkRteXNaTmZlOUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMwODE2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYkJBbnRGbVdXYzZTTFp5T08wZk5ta1NVQ3lZc0l3RHpXRklVTUVML0dJUGh4SkZwV01aUG5iVEp6bW1vMnR6MHFlcEZsbktnM0RUUlN6NkNGRlZjQkE9PQo="
     }
   }
 }
