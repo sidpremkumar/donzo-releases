@@ -1,11 +1,11 @@
 {
-  "version": "1.0.79",
-  "notes": "- fix(github): a PR you just opened shows in My PRs right away",
-  "pub_date": "2026-12-02T16:21:47Z",
+  "version": "1.0.80",
+  "notes": "- fix(code): required checks that haven't reported count as pending",
+  "pub_date": "2026-12-02T16:43:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.79/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFMa3hRb3FXVHBiOWRXUWNHS0lQc2V1UzBZVFJzcnJJZFh2VnN2ZjJTMWFYVVZxb2ZyanhZakwyUzlFUmhnN2JTMGJJcnVDYmZ3SHVHTlBLd3JwTlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4NDgzCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQ1A4cm1oMzlOamJFYlBEZy9XS3hvdkdFcGNYdEFzWTFUL0JUYi9ic3ZiOWZxVHlxZkoydnY5NGRGY2N0cGNYczZOdCtjWDV5VmdrSGlHTE8vSzdtQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.80/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRZbSthRVc4d3RhMmNUakpDUnd4bUNaT2NFQzYxdzc2WEI4NXZYaWlSR0VVYmJaQ01iWElITW1McEJSSUNzWGtaWkRMditVUHpnUDREOXhkdWRiTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5Nzg0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOE9IMGtUclQ2Y2JVQ3Ztc3RGRXhCMnc0Y0Y4TG1ZRU1Cd0JaTTQzR0M2cGp0Z2hRQWxQTHQvaWlrRDBxSkVuZ1lDckN0SFhseVY3a2orSy8zYk5OQmc9PQo="
     }
   }
 }
