@@ -1,11 +1,11 @@
 {
-  "version": "1.0.74",
-  "notes": "- New invoices now show the client logo right away",
-  "pub_date": "2026-12-02T12:55:38Z",
+  "version": "1.0.75",
+  "notes": "- Rebuilt from 4189483",
+  "pub_date": "2026-12-02T13:24:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.74/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFONHdRNkJNWUtWSW1KQmNPb3pkS2xuM1BEQ2ZSVi9GZ1NEWFdvYnRadUpWUVZQQldXcjQ4WEhsb3Yyb21vZXZtazBzR1NCdFlZdFVoNG5rKzBWVEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE2MTMxCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSzBWYzM0NjlXcXArT0hpQWcySUhMalUwWlJRekJnaDlhcS9MbzVWd3B6dFpKNmtWcCs4R1BvTHlGQXNjdFB6WklSbXZPVnNzMGJpaXJkdTVIazUyRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.75/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRMZThiUWoydjZnSDBpeFNTaDlqNEl3QlhLYzExSEhmUXFrdldoeXhaUktrcnNSdDZ0c1UvN3BkTm8vUkN6NytCRE9GRGlPUXFLTHFENDZOcWZQVGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3ODI2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU3E2N1pPL0NMVkdCSWJSckR5Ym5TMFdVaWpuMERtYUJkWXN2MnF3R25PYlBOd3FNTWZtTmx5YzBIWjVJbXlJVzArRHI1bU1kRW5XR1hzSnI3YmNVQVE9PQo="
     }
   }
 }
