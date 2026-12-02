@@ -1,11 +1,11 @@
 {
-  "version": "1.0.71",
-  "notes": "- fix(code): a PR you just reviewed stays in place until you move off it\n- fix(code): keep the PR open after approve; merge lands without a flash\n- fix(widget): show Syncing… while a manual refresh is in flight\n- fix(calendar): hide calendars of removed Google accounts\n- feat(imessage): a reply to a mail alert can set a standing bar for future texts",
-  "pub_date": "2026-12-02T11:40:21Z",
+  "version": "1.0.72",
+  "notes": "- fix(imessage-host): session watchdog read boot time from the usec field\n- fix(linear): notch-created tasks get their Linear issue in seconds, and the app shows \"Creating Linear ticket…\"\n- feat(imessage-host): root session watchdog reboots into automatic login when the GUI session dies\n- feat(code): request reviews from teams, not just people\n- fix(mail): un-collapse text columns squeezed to a sliver by responsive templates",
+  "pub_date": "2026-12-02T12:36:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.71/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNIZFhQcjBBMXkvaHVIVW9nMWFFYlRPN3d2cTQ4Z2ZHZXAwdXRDRnlrd0ZXSGtvWUh5OEVhSHR0ODJJUW9lOG0va0c0L3R0Mnd0a1JRQnl5ZGFFSEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNTk5CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcDlPSlgvZzBWUGwyVDlKK0JlWlgxK09DYVd0d2ZBUlZBajNuZVFic2hsWFBpZ1lLRktRMHpkbi9UUnZ5aWlrUS9wN3Zua1lWVHpHTngzbXlMcDAzQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.72/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVQWWt5R3F3cnF3WFgxWHhDekMxazJudVBwSHNsZWJsbXptdHI0VTQ5T3ZVWXZTelovS244Smc5ZXJ2d1h5R3dOR0NtcFB2M3Q4R21HMUU4b2l0aFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0OTc2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVGhKWlZkR2hINmhNY2U5Zk1Bd2YrT2lSaHhFajRVbnY1dzFXMXBaQ3pJTUlLanNab2x3UUYwUUFNWFo5RklraG5Ic0pNUkFjaW5RMGxpRzFWZTJpQkE9PQo="
     }
   }
 }
