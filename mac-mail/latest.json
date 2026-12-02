@@ -1,11 +1,11 @@
 {
-  "version": "1.0.73",
-  "notes": "- feat(code): an approved PR glides from Needs review into Reviewed",
-  "pub_date": "2026-12-02T12:45:49Z",
+  "version": "1.0.75",
+  "notes": "- Rebuilt from 4189483",
+  "pub_date": "2026-12-02T13:24:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.73/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamN4WVMwenFQZlhQR1pCQUpoRThpc2w1aTA0MlNBUUpic3VHeDNUNGtzZkVVZ2ppTUVSTjNGOXZnWUJYZ2NzL1ZJem9mQ0xqblFZM0Zha3V1alM3TEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE1NTI2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSE9DSzk5ank0SWd5dHN4bm5iVGpHelhPZ1Q2bGpPZ0NnSko5bWlaUW45SjlIN2lrMGhib2YveVlzeDFITFJ6OC91RmpodXZ6RzUvOWlPdnVKVExxQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.75/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZ0OHBDeHZtNHBhMzVyQ2dsV0xBN0dpSFAxakhUR2p0c2JzRnMrQXpLWUd5Q3BJYnRid1Y1clJqL256V3VoNHRxcS9UMDVrbVpqWmFZU1NPcjNnRlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE3ODE5CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRi9zWmY4M1hFQjZPK2NycHovbEFjWktoZURvNVA4eEpOc2M2a2ZDTVBkb2R0TUt1TTZ2WXVVZzBEWXRsWlp4dS9tb3JpSE1sVjRZbUljMFpHcUhPRGc9PQo="
     }
   }
 }
