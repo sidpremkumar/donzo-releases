@@ -1,11 +1,11 @@
 {
-  "version": "1.0.71",
-  "notes": "- fix(code): a PR you just reviewed stays in place until you move off it\n- fix(code): keep the PR open after approve; merge lands without a flash\n- fix(widget): show Syncing… while a manual refresh is in flight\n- fix(calendar): hide calendars of removed Google accounts\n- feat(imessage): a reply to a mail alert can set a standing bar for future texts",
-  "pub_date": "2026-12-02T11:40:21Z",
+  "version": "1.0.72",
+  "notes": "- fix(imessage-host): session watchdog read boot time from the usec field\n- fix(linear): notch-created tasks get their Linear issue in seconds, and the app shows \"Creating Linear ticket…\"\n- feat(imessage-host): root session watchdog reboots into automatic login when the GUI session dies\n- feat(code): request reviews from teams, not just people\n- fix(mail): un-collapse text columns squeezed to a sliver by responsive templates",
+  "pub_date": "2026-12-02T12:36:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.71/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVzOXFLLzJMR1FoVWd4SWRmT1RMYnB2YTRQdUxGclU4a0ZWa3ZYdXF6ZUFlUG5TNTlPSkRrR2VacVRReVlYbW14cHhoYWNTTzF4blVtekQ1MUdUN1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNjAxCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjhOZTB3Q0s2aTJlOVhpdlh5TmxFWU1PV2c0WFpjdEFTVVdvTm5ETDdhRXVyaDNHZHJxN3QvSW9YZk1SSkxoNjNKbEVQNXptUnBUOGN3OUdRMi9Gd0JBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.72/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJMTXdwYndYVG9jbmJiSC9uMzQwczRES0JwQVdNVzIwRldUZnZYSVBaL1JBRnM1N0ZrenBHR1ZaVW1xdjBSZHVKRUdPcmsrc0J1UGJ2dVdLdTF3VlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0OTc4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnBEVDRKcFpTc0RCN1l1T0VCY052M2kxYkhWckQ5UzJUNVM1bmZ6WmU0M3p0R0E1aVdHTW9WNUd6eHRyN0MxUnhYWm9leTZOSFV6dEQxV2J6WGdBK0J3PT0K"
     }
   }
 }
