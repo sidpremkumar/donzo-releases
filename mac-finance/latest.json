@@ -1,11 +1,11 @@
 {
-  "version": "1.0.89",
-  "notes": "- fix(code): finished commit-status checks show their real duration",
-  "pub_date": "2026-12-03T12:51:25Z",
+  "version": "1.0.91",
+  "notes": "- Calendar: deleting a repeating event now asks: this event, this and following, or all events",
+  "pub_date": "2026-12-03T20:26:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.89/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNpdVNQMnI3VmdHS2N1NmxTdUFIR05UTVcrUDFPQURWYTA0K0lxSEhtZWQ3UURLN1k3TmNwTjd5dk4wVFNvT1lKUmcyUk5PeXNuMlc1Rnl4d3hQK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyMjY3CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ2tIUEJDSFd2cis5KzBROHlZU0I4cUtBSDBXcit6bzQzeEJ5bnhGK1FpMUNKKzIzZXRURTNIZnUwTDBDWkR1V09nd1Z2OW1NMFpkV0R2YjR6NitVQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.91/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg2SzNsaGNKZ0Q3OUFIMVlGaFBmS0hkSnFEMDZRY25HamVib0J5M0daME9PWHBOUjI3WjVVaUM1RmovZFVtbGdXUi8rT2xpSUZoR0oybm55YnVQMGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NTY1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRmQ5eVU1MEdSOEJ0Y0VEb2tMUG9OQUJ6WGFLWGNtazRsUTdiUjhuVEVaZng5YnVWSWRaY0U4L1pQSlY2TEVhdHBCU3A4YjJkNnVCMEZPeCtFejRuQlE9PQo="
     }
   }
 }
