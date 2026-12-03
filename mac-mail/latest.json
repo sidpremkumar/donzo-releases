@@ -1,11 +1,11 @@
 {
-  "version": "1.0.88",
-  "notes": "- feat(code): filter the PR list by hiding chosen labels",
-  "pub_date": "2026-12-03T11:03:28Z",
+  "version": "1.0.89",
+  "notes": "- fix(code): finished commit-status checks show their real duration",
+  "pub_date": "2026-12-03T12:51:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.88/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZhblczM3lBdjl0a0x0ZU9vM1cvRm1WQUl3WTE3UUNoNEJmQnNLeWNzT09jYWhhYUk5cmRMckFUbVhYMVJoelpvT1NPbURRWEt0bUFiTFJ1R0kxeHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1NzgyCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWEV6dU1rd3lLL0crYkVjRWFPVWpmcndEMWs3SzRYc1E3NXE0dnhSU0NNRVY1a1hMOW9KM0VsM1pYU3NGWXBvaTZyNXUrclB4dXM0WGl5UHlYUlU0Q0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.89/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFKdEg4Y2JmaHNuS1YzR2poSENYNjFDYVQxbzQ0QzQvOHNYVEJCQ0pIVWoxb3VUNm1VSEk3NnFLTVQ1a082bHBZK2lQZFVjeGxMdFFpT01STW53REFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyMjYwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKb1Qza1RzWms1R0orNEhZYlVQb2xSOFM4VjRzTjU5R1JXNGcrNFg0WGNiVWJhTTZMTy9IRXJVcFMyOEtEWUZTQnpTTTZhcXFqUklhU2UzQ3VjbzNBREE9PQo="
     }
   }
 }
