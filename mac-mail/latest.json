@@ -1,11 +1,11 @@
 {
-  "version": "1.0.85",
-  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
-  "pub_date": "2026-12-03T10:54:02Z",
+  "version": "1.0.87",
+  "notes": "- Rebuilt from 06928f8",
+  "pub_date": "2026-12-03T10:57:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNIZDR4bEtwUlNWVndqK3lHcEVGOXE4Mm5uZWdOV2J0TWVtQlZQcGpUVjF2WEdCZnNIZm5CbDV5QXlQY3JxdTNIcjgrcG5xYWlFcEZaaUFkUUQ2V3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjE4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWWxHcklXY0RMZkRhMjFjV0x4YW1YbmNwS1RXeGVXVGRkUEF2TzBvbmt1MDU2QnhSU0xMTkxHUFhKb1BWcDJMYXZ1ckszMGRrTDkxOFVJK2ZZTGJtQnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.87/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNZMXVxckJMeWs5MElOZCt5Nm0xS1lvUHVPQXBlQjN4UWlvMXFKbHhZZC94N2JUeFN4SXBLQzA0Q2ZtUlVESlY4clRsSENVV09aN2RPM1JqZStIcHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1NDQ1CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM1Z2dXNxUkxGcTkwUHR4YUlwaUxUd1FFc09Wa0NlQ1RtdWtjVm5wZ1B6V3puMUJKNFg3V25qWGVPV1Y4VmZYSXphbUgxUEFTRzJqUFVQUFJabmcrRFE9PQo="
     }
   }
 }
