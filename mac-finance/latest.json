@@ -1,11 +1,11 @@
 {
-  "version": "1.0.85",
-  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
-  "pub_date": "2026-12-03T10:54:02Z",
+  "version": "1.0.87",
+  "notes": "- Rebuilt from 06928f8",
+  "pub_date": "2026-12-03T10:57:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalphakhEamJ2UmdtK09WU0FySHdKR0JGYWZrc3loZmRQMSt4YnFwV3RjbnBqbE5WWUYzUXFTVWlIb2JHMHpUYXJsaU5LdjJUYlJGaHprb1NiV3VpU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjI1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOEpYRmVOMXBlNFVETkQ5elZqUWc4V1Z1S3ozZFNaSkhzU2hpS3h3RkV5dEV5eTJLWTZ6aXI2MlFqUksybVc2K3NzMDlBd2JTWjJqYXk1Z1U3a2FjQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.87/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamMyeUdsUmVDVFdVZGRHR0ttSkVEY01UdG5PVmthWE5CbjhxcVZWVTFmTnBTQjBLV3FjcXFzSEZ0SU90SDZsdVhObE16dnlzK2FXcEcwNnY0TTNWcFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1NDUyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdm1PdVZGT05tT2tCQyt2Y0RLaVVRWUwwQkJoUE9PcllCeFE3SHdIQ21ZK25Dd0JVUW5GdEJUWW5zOU9VZXErRlZtckMwWVhpMjFOS3BTdnpDV09iQ3c9PQo="
     }
   }
 }
