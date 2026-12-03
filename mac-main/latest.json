@@ -1,11 +1,11 @@
 {
-  "version": "1.0.85",
-  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
-  "pub_date": "2026-12-03T10:54:02Z",
+  "version": "1.0.87",
+  "notes": "- Rebuilt from 06928f8",
+  "pub_date": "2026-12-03T10:57:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRLWE11OEJrWWFUZ3VmRWV2RE9xOHRTZHE3T0ZzZzd3QlpkVk1uS2ZVbHd1dFdPcStGdmlLRkpERFY4cU9xR1VRWXhURklGaU1NZEl5VHUxY25pUVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjE2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNXJ6cHJRMk9tMlpZU21SVzBOMGxBTFV0aC9NdHl2aUFBL0JWR1NkbW00N3BPcXJ2S3JFNkpyNzFvRTF3cWZXdHAyR2ZqOGFZM1NUeVVNWWd4RFI5Q1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.87/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJGYmRVaG5LRENTR3EvZm8wcjBDeTFUdlFtNisrS1NVVlFpSUVHNmRsdjdmY1JuOFhveVU0Z1RpRXZ3K2xOa2ZmZmJaNVdsM1JNalFXb3dJUXpZckFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1NDQzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZWpLak9zYTNGQ2NjL3UzS09RdmhaQkN4aXhmZWpXZjE0V0cxTTJqazJqU0llZ1lKQlVZR2RmTzdoM3NuMldwalpMRHByL3JCSWVpVDZsU1VpRzNMQWc9PQo="
     }
   }
 }
