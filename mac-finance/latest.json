@@ -1,11 +1,11 @@
 {
-  "version": "1.0.84",
-  "notes": "- fix(code): repo cache can no longer fork-bomb git and OOM the Mac\n- fix(imessage): finished browser tasks answer the question instead of texting raw notes\n- fix(mail-ios): composer covers the whole screen on iPhone Duo\n- fix(imessage): catch up on texts missed during a restart, and don't glue reply rounds together\n- fix(mail-ios): pasted text matches the editor, photo library attach, capsules hug the bottom on Duo\n- fix(imessage): saving a mail alert preference replies like a person, not a rule dump",
-  "pub_date": "2026-12-03T10:02:07Z",
+  "version": "1.0.85",
+  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
+  "pub_date": "2026-12-03T10:54:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.84/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalp1ZmsrNk4vWlMxeStScXYxTmVNdFZOOE1YZVJsaXhJSEFEY1FmOVBKalVHeDV5ZHBjdlNvS1dHTkdoNmF4VzN2eUJDY1gwOXlIbHBwMTJGYVBmQUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkyMTExCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcHdrQmxqZW9kZVpxWnNMZzd4Q0pMWHQwYXpqVXdpeUdJWlpKRzJ2ZnFFRkZuMjNnYi9HcVVUSlFHbFNKb0djNEJIdmFjbHlFV1IrUFNMNHM1U0VVRHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalphakhEamJ2UmdtK09WU0FySHdKR0JGYWZrc3loZmRQMSt4YnFwV3RjbnBqbE5WWUYzUXFTVWlIb2JHMHpUYXJsaU5LdjJUYlJGaHprb1NiV3VpU0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjI1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOEpYRmVOMXBlNFVETkQ5elZqUWc4V1Z1S3ozZFNaSkhzU2hpS3h3RkV5dEV5eTJLWTZ6aXI2MlFqUksybVc2K3NzMDlBd2JTWjJqYXk1Z1U3a2FjQ2c9PQo="
     }
   }
 }
