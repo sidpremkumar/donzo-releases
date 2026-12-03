@@ -1,11 +1,11 @@
 {
-  "version": "1.0.88",
-  "notes": "- feat(code): filter the PR list by hiding chosen labels",
-  "pub_date": "2026-12-03T11:03:28Z",
+  "version": "1.0.89",
+  "notes": "- fix(code): finished commit-status checks show their real duration",
+  "pub_date": "2026-12-03T12:51:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.88/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVIemNTTTQ5MGxaMllacnRTZFoxK05taHQ3MDkySzJZb0lhYTM5dFNKV1RKSlU5VWJqMEtLNjY1ZlVBTFJiaTlKaVRxYkNQKytwR1FVZzBSUy9jQmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1Nzg5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVVJZUnV3RnM3RUY0cWpQbGZLMzc4NXNSYzQ2MEZQeHhhQ25jNE5UZit3R3VwdzEvNDhoWGJURzgxRlJrOWlqU21Bby9jdWxYeGlrZEVoOERkN1hmQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.89/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNpdVNQMnI3VmdHS2N1NmxTdUFIR05UTVcrUDFPQURWYTA0K0lxSEhtZWQ3UURLN1k3TmNwTjd5dk4wVFNvT1lKUmcyUk5PeXNuMlc1Rnl4d3hQK0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyMjY3CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ2tIUEJDSFd2cis5KzBROHlZU0I4cUtBSDBXcit6bzQzeEJ5bnhGK1FpMUNKKzIzZXRURTNIZnUwTDBDWkR1V09nd1Z2OW1NMFpkV0R2YjR6NitVQ0E9PQo="
     }
   }
 }
