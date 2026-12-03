@@ -1,11 +1,11 @@
 {
-  "version": "1.0.89",
-  "notes": "- fix(code): finished commit-status checks show their real duration",
-  "pub_date": "2026-12-03T12:51:25Z",
+  "version": "1.0.91",
+  "notes": "- Calendar: deleting a repeating event now asks: this event, this and following, or all events",
+  "pub_date": "2026-12-03T20:26:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.89/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalI3SDY3VWsra2pPMm9MTFc3Rk1WZmU5MXlZNkdmRHhJUUJYZXFjMTlCSDFLOFFtVEIwV0ZueG00M252YlRORW5oQkFuSUI1OWc5RUpjVGYrQnB2N3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyMjY1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWGJuRXNxUkZaZmxhUUdmMTZseXZlTnRRcjdFaStubjFSYUVPejRMV04wMkZvb05mcHhhak9TeTFhdEtFNjBhdG1mWTk0bE1EWTUvOHlkYWFreEYyQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.91/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVRaDlZLzRZeUV3SnRqZnlYNXJ6NVdHclFybnhYSENpMlVPSjB0Y1JkOTlnWmx5ZHliYXcrMUtYRWl2MDVRS2JwWmhnZjBCbzRnRXlHY0FCSS9aWWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NTYzCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKajBGZ3JtektYUkZMNVlrT1QybWdIMGlocG5JVTJtUDg0cVRtK1JkVkZxa0VlVkhXSS95Zy9tMU9ac1ZnTHpISHJEdXdpSXZLcjJRWGtDWXRKalZsQWc9PQo="
     }
   }
 }
