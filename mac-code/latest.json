@@ -1,11 +1,11 @@
 {
-  "version": "1.0.84",
-  "notes": "- fix(code): repo cache can no longer fork-bomb git and OOM the Mac\n- fix(imessage): finished browser tasks answer the question instead of texting raw notes\n- fix(mail-ios): composer covers the whole screen on iPhone Duo\n- fix(imessage): catch up on texts missed during a restart, and don't glue reply rounds together\n- fix(mail-ios): pasted text matches the editor, photo library attach, capsules hug the bottom on Duo\n- fix(imessage): saving a mail alert preference replies like a person, not a rule dump",
-  "pub_date": "2026-12-03T10:02:07Z",
+  "version": "1.0.85",
+  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
+  "pub_date": "2026-12-03T10:54:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.84/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalo4WmZDRm5jdkxRdXBvYzh2MDJNeWk5dTBBdHljWjZQSUhxY1ArZXRVb2p4NElSWWJISXQ3bmJ2S01QczJNbk13RUNaUnB1c1VhR0NLYVpaakhWandvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkyMTA5CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNDRFbkNUd3h0MVlJRStqMFo4VkQzQ3B0OEZnN0tWQ21MQjh1RmIzV2loL0lPRzlxd2xLUThpcjEwMjFwMkhwdi93cE5ieFhxUEdZM0V1RVM1Sks0RFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldtRXBmbnh2ZklRYk1yNXptOG1WdFQ4aGVPcmpFcFVNeEsyclc4MG5CMFFtcWVjQ1Q1aFZkMFV1S1VGSitwTlROdmlhMzVPQU5ZbnlZT0xRNDFKcFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjIzCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKT0hidGI5UVB0UGRzMlhWWHkzYkpDb29ZeW5LRTdVQVdyWVhRRDdIcHQwSkEzSXFteUhDRVptUTNZRlVVNGRRTjBnak5Rcmt5RWRabXZLNHBINHJxRHc9PQo="
     }
   }
 }
