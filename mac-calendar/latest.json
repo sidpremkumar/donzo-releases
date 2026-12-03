@@ -1,11 +1,11 @@
 {
-  "version": "1.0.88",
-  "notes": "- feat(code): filter the PR list by hiding chosen labels",
-  "pub_date": "2026-12-03T11:03:28Z",
+  "version": "1.0.89",
+  "notes": "- fix(code): finished commit-status checks show their real duration",
+  "pub_date": "2026-12-03T12:51:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.88/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRLZW11VzAreGdIb1FETHlsZEpBQlBOTjV6QXRMYy9KUFRMNzhYWTdrUHlyUVFRSVk2SjFGV0JuMEZmSzNYdkVlNTdrZFJnTjBCaWNZVm5YTWdBV2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1Nzg0CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CitjVkhtSVREbmtzUlJrN1FWWEZjZWt6c0RvOXM4alltdDFBcWVpMGFrYVdFWWNVTzlkS005UEE4YkhiOWFHNGhkU0ZJV3RXR2taUWJ1THRQTFU5bUF3PT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.89/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNQakNwb3drZi9YZ3hVMkduS1p4ang5ZlZOUHpQQ2gwaEdkUXJFUW9WWWRVRkY4UjhXZjNaRmpUUUhSZ0hjb05yQzAwT09rckkrNWFvb3pIaDJ6YWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAyMjYyCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CkRFWHhKR2FoSTBtZ1pWRk1LRG9nRXByR0MzSkdsbHNPY1BCYUxjRGlMUVlRSUV6Tk4vMDZJY3dUYktFVWt6TVBPUzNQS2JzM2hPZjhkVHhrSENGd0FBPT0K"
     }
   }
 }
