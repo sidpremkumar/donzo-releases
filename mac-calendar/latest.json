@@ -1,11 +1,11 @@
 {
-  "version": "1.0.85",
-  "notes": "- fix(code): merged PR rows say Merged instead of Approved",
-  "pub_date": "2026-12-03T10:54:02Z",
+  "version": "1.0.87",
+  "notes": "- Rebuilt from 06928f8",
+  "pub_date": "2026-12-03T10:57:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.85/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZqbmh4RkQybjBVbWYrUklHTG50UjE4citPZzk3SVB0WlFEWGxRRCtkbFQ0aDdUdHk3TXN4bksydTN6Y0NBNFFUZHVlSWZ3S2t1VWdKa0tTeXNTWndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1MjIxCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6ClJxRGdDMGMvUElTUGJiazByOGpPNC9BM0ppcUludkV4TitvN1pTbDZydkUrNU5ySmxpamw3Qk1pVUY2Qk90L3hsRmJraTJiOFNzT21YeW9zQVZ3TURBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.87/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVvdldSWjJGU3haYkR0UlRBZzVucVZJWEtCS0Vvc0xoY2FBUmpaa21nNEdEZ2lndnZIVmJJR3Y4S2pzMFVBUWM3SDFOcy9HQWVtMElwN1RGSXVBS3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk1NDQ3CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Ckl5dFdOeTN2ckttNHhqRDh1aEdqQlQrYVJVNGlDMXo4Mk1zbTBzMXEwMG4rdlVaa3h2MjNRKzFWdDZFdHMzUEFvZmZsVEtUNWRXT05ZSm92QS92dUF3PT0K"
     }
   }
 }
