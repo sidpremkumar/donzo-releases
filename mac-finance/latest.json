@@ -1,11 +1,11 @@
 {
-  "version": "1.0.91",
-  "notes": "- Calendar: deleting a repeating event now asks: this event, this and following, or all events",
-  "pub_date": "2026-12-03T20:26:20Z",
+  "version": "1.0.95",
+  "notes": "- feat(mail): Tab / Shift-Tab moves through the Mac compose fields\n- fix(imessage): drop the 'I'll do it' line when the agent is nudged to actually do it\n- revert(imessage): drop ddScan on link sends; BlueBubbles times out and the card never sends\n- fix(mail): Load images always saves the sender and sticks after you come back",
+  "pub_date": "2026-12-04T13:46:04Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.91/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg2SzNsaGNKZ0Q3OUFIMVlGaFBmS0hkSnFEMDZRY25HamVib0J5M0daME9PWHBOUjI3WjVVaUM1RmovZFVtbGdXUi8rT2xpSUZoR0oybm55YnVQMGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5NTY1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRmQ5eVU1MEdSOEJ0Y0VEb2tMUG9OQUJ6WGFLWGNtazRsUTdiUjhuVEVaZng5YnVWSWRaY0U4L1pQSlY2TEVhdHBCU3A4YjJkNnVCMEZPeCtFejRuQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.95/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalo1MkY3b1R0OGlTdzg2Y3BWMVUwby9VQzd3VTFBeUp5OWpDQVIwYnpRZ25DQXBSemxCR2EvbmwvNzIzRm95engzTFhoWEtIUUJ0ZDI4VVhOT1B1OHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxOTQ4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWpDci84MVRRdzRqRmhuUlZ4QjhnbmxsckhwVE1oa0podVAyTHI3elJiMkpEQXQvTmZuL1VxaG5vZE5ad2NRT3VDK3NTMFpnQnRCNHo3cDVTVlFXRHc9PQo="
     }
   }
 }
