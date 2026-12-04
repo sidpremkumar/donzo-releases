@@ -1,11 +1,11 @@
 {
-  "version": "1.0.95",
-  "notes": "- feat(mail): Tab / Shift-Tab moves through the Mac compose fields\n- fix(imessage): drop the 'I'll do it' line when the agent is nudged to actually do it\n- revert(imessage): drop ddScan on link sends; BlueBubbles times out and the card never sends\n- fix(mail): Load images always saves the sender and sticks after you come back",
-  "pub_date": "2026-12-04T13:46:04Z",
+  "version": "1.0.96",
+  "notes": "- fix(mail): backfill the Spam folder once per account",
+  "pub_date": "2026-12-04T15:21:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.95/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalo1MkY3b1R0OGlTdzg2Y3BWMVUwby9VQzd3VTFBeUp5OWpDQVIwYnpRZ25DQXBSemxCR2EvbmwvNzIzRm95engzTFhoWEtIUUJ0ZDI4VVhOT1B1OHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxOTQ4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWpDci84MVRRdzRqRmhuUlZ4QjhnbmxsckhwVE1oa0podVAyTHI3elJiMkpEQXQvTmZuL1VxaG5vZE5ad2NRT3VDK3NTMFpnQnRCNHo3cDVTVlFXRHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.96/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJvVEpnVGlYOENSQ0pGQzIzZ3hzdjJNOEJFazZnaSthc0VUQ1A1OFFsa0hCV1dPUmNMbTU4QkFraVdHTzd3dy91dGxTcWN6c01YMkZKQUVCTytsVEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3NjgyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNkV2ZDIwdE55Mzh0REkyajJNTkMrdGx3OTFMYytMeis2WGUzM2VreHpYUWhYZUxVVjdlZnVOVEp1alJiYXVIbzFpS0l5dENmTXUrV25jYXY4OTBaQVE9PQo="
     }
   }
 }
