@@ -1,11 +1,11 @@
 {
-  "version": "1.0.102",
-  "notes": "- Dock: no more jump/blink or clipped right end; hover lift never sticks; clicks pass through the empty space around it\n- Dock: real macOS right-click menus (app items like QuickTime New Screen Recording, windows, Options, Hide, Quit)\n- Dock: notification badges on app icons\n- Dock stacks: no sideways scroll; type to search the whole folder, Enter opens\n- Safari icon no longer shows an alias arrow\n- Calendar alerts: Join button (Zoom opens in the app) / Directions; click for an Event card with Join, RSVP, guests, notes, Snooze, Open in Calendar",
-  "pub_date": "2026-12-04T18:31:05Z",
+  "version": "1.0.103",
+  "notes": "- Dock: Handoff items from your iPhone/iPad/other Macs at the left end (click to continue)\n- Dock right-click: the macOS Dock's own menu no longer pops up; only Donzo's menu shows. New Settings toggle \"App menu items from the macOS Dock\"\n- Notch: calendar alert countdown / Join / Maps now stay inside the notch edge",
+  "pub_date": "2026-12-04T19:07:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.102/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamR1aUtXa2UvUEpGY1JUV1o2UW1qUUlyN3NkVi9USmxwSTNKeXhQMWd3NTNROXRLMEhwK1BKSXFqWXlqa0V0ZzFUZ3NlSlFXTHNJWTlZU2VqTDFmMndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA5MDU3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdW1Pd1BWUUNOL09KeTdyUVdKcjlPTUZOZExCdG44Z3BoUGVEU2ZzTEVabGY4bCswMk01cXlFanVuQU5oQ1VMZmROZlFCdEdwTnYyOGZGeko4d1AxQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.103/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVCak5HdFpkTVFuQ1AwZzU0Z1NRQlJwRnlRZ3RvcTd0c0hwWEhsMXJqRncwWFBIdlZWSlQ1U2xmL2hlNks1N3dDN016Z0FRcWQzMlVVTHU5eWpzWmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExMjQxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM05DZ0tBaWFUcjYrQUtqdnhjcXhpeXFpUXpFS3hEQU9YTzJ6Ky9XL0dBVVhKQloyRHJ4aUViZ1M1MVZrTXRwa2VLTUFRQndueTRwUTN6UzBtc2dLQ1E9PQo="
     }
   }
 }
