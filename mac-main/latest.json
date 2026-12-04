@@ -1,11 +1,11 @@
 {
-  "version": "1.0.103",
-  "notes": "- Dock: Handoff items from your iPhone/iPad/other Macs at the left end (click to continue)\n- Dock right-click: the macOS Dock's own menu no longer pops up; only Donzo's menu shows. New Settings toggle \"App menu items from the macOS Dock\"\n- Notch: calendar alert countdown / Join / Maps now stay inside the notch edge",
-  "pub_date": "2026-12-04T19:07:28Z",
+  "version": "1.0.105",
+  "notes": "- Performance: running-app, badge, Dock-menu and full-screen checks no longer run on the main thread, so the notch/dock stay responsive when the Mac is busy\n- Fewer background calls from the notch/dock/launcher while idle\n- The engine watchdog no longer reloads when the whole app was just stalled\n- Freeze reports now name which part of Donzo was running",
+  "pub_date": "2026-12-04T19:57:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.103/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVCak5HdFpkTVFuQ1AwZzU0Z1NRQlJwRnlRZ3RvcTd0c0hwWEhsMXJqRncwWFBIdlZWSlQ1U2xmL2hlNks1N3dDN016Z0FRcWQzMlVVTHU5eWpzWmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDExMjQxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM05DZ0tBaWFUcjYrQUtqdnhjcXhpeXFpUXpFS3hEQU9YTzJ6Ky9XL0dBVVhKQloyRHJ4aUViZ1M1MVZrTXRwa2VLTUFRQndueTRwUTN6UzBtc2dLQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.105/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQxdWMwc1F6aitvY2swMFFONEgzakZiMTBBbnF3bzFsVmErMDQ3NDRaTEJSQjJYNkJCVm1RSTdFb1ZKcjBOOVdFYTVCei9xZE5XR3F3ZVRoSjFucFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE0MjQyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOFpTSjM1am5najRVdDZLbXcxSTJkNlZXcFBkMVZoRDJjWGxsSnZJUXM1bzgwVTd0K3lDM1c1WUdHMVpESDhRSUZ3d2RObWF6bFhxTEFDMWwvZExZQmc9PQo="
     }
   }
 }
