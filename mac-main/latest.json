@@ -1,11 +1,11 @@
 {
-  "version": "1.0.108",
-  "notes": "- Notch: the open panel no longer snaps shut the moment the cursor drifts off it — 1s grace, a wider margin, and it stays open while you drag or type",
-  "pub_date": "2026-12-04T20:16:42Z",
+  "version": "1.0.109",
+  "notes": "- Dock widgets are clickable: weather forecast, agenda (Today + upcoming, Join), clock/date opens Calendar, music opens Spotify, timer starts/pauses\n- Keep windows above the dock: snapped and maximized windows (Magnet, macOS tiling) stop just above it\n- iMessage: sender names and photos from Contacts; replying dismisses the alert\n- Dock badges now read from the macOS Dock (fixes Messages and others)\n- Handoff: broader detection + diagnostics",
+  "pub_date": "2026-12-04T20:44:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.108/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalp1SjA3SWRmcWFIdEJIUGJmN3JkcnpzOERSSGdwc1ZCTEtnbnBWUmh6dVBDRmF6WGxxNFRZenV5bENNZjNIcmxNUXpGTSs2T0N1Vm5vN0NpN1dHa2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1Mzk1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaTFrcnUzMUZldGhNTjMzd3pOZ3pPRS9ucjY1anlGcXFOajM1NllFNnhKVkE0L3JlVzlHVUtkbytXYVhNQlFKQThvVHhQTFpYUlY5UFMyL2RFaXZtQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.109/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVzSE5oVExxeFluVy9UTFcySEYzaHhMTkxoRG03YUkwUjJxZEE1a2lVbWNybmFOOWkvSkUvd2t2dGI3UlBuSmNrb0x4M2RvYnQyVjFFQmcrTEdYVmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE3MDYwCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUE9FbDk5SlBpRlZFNjdrQ2NQUVZRTFoxY0hOaUFoYmg2WUNpYnVXbk1zSFRUaDdReTdkZ0dnWUpyQ3VOY0hWRm1ESXVXZ0pIajFGMUtYU3hzaEdlRFE9PQo="
     }
   }
 }
