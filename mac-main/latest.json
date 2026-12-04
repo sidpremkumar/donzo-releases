@@ -1,11 +1,11 @@
 {
-  "version": "1.0.100",
-  "notes": "- Notch 2.0: new tile-based Home (Spotify, weather, calendar, month dots, tasks ring, focus timer, next meeting) with Home / Tasks / Chat / Search pages\n- Launcher (⌥Space): apps, files, calculator, Donzo tasks/mail/events/PRs/contacts, system + window commands, Tab to ask Donzo\n- Spotify tile: scrub, prev/next, shuffle\n- Focus timer tied to a task, in the notch and dock\n- iMessage alerts + quick reply in the notch (this Mac's Messages; off by default — enable in notch Settings)\n- Split live pills when several things are live at once\n- Dock (off by default — enable in notch Settings): widgets, apps, Downloads, Trash, spaces, palettes, glass\n- Notch Settings page (gear in the notch nav)",
-  "pub_date": "2026-12-04T17:03:01Z",
+  "version": "1.0.101",
+  "notes": "- Notch: wider, two-row Home (music, weather, interactive world clock, calendar, Today, Important); Focus / days-left / tasks ring removed\n- World clock: drag, scroll or arrow keys to shift time across zones; tap Now to reset\n- Music tile: album art fills the tile, readable text over bright covers, no more blinking\n- Launcher (⌥Space) is now its own Spotlight-style window, centered and draggable (remembers where you put it); no blue focus border\n- Dock: always visible by default (Auto-hide in Settings), running apps section, drag to reorder / drag off to remove, drop Finder folders as stacks, spring animations, launch bounce, optional magnification\n- Fix: “Hide the macOS Dock” failed on newer macOS",
+  "pub_date": "2026-12-04T17:54:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.100/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZOUi9PZTVoc2E0ZUFzRUdYOHh3UjZUYnhtdkt4MkcvaW5IcEcwZVk3eExiQzV4bHRLa1JZdFpmblI2UGdDSExDT1RXL3BkZU8ySldjb1FjTFRKZFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAzNzc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWhLbzc4K0hPR202Skx3a2tXcEZGTFZOZHlBNnE3UmNSLzE5Mlh3VGppSlZNNm92TkpoTWcwVHZxcVJrYkRvbnNNdWhXcmJ4UlhkdXBHRFZQdWhyRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.101/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamYzdlZnRUxCMWVaNnB2VnFNalBqUm1HTTc3QVc1NmRBZ0ptZHplWmV3b2lzakFLcVFSRC90cEltUmkzbm4vV1VmRnVOeS8yVjM3YzFJaG9SakV3T2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDA2ODY1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWmQzY2lLZzFXck1qcVRVNkZUSnhLc0YvK0p6am53cUtNS0kzWnNyQmc3Z1FaRWpzKzlPeG50VVpNc0NjM0I2RVF5UTYzYm5LZ2JlSmQwK1pPREtyRHc9PQo="
     }
   }
 }
