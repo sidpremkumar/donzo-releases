@@ -1,11 +1,11 @@
 {
-  "version": "1.0.105",
-  "notes": "- Performance: running-app, badge, Dock-menu and full-screen checks no longer run on the main thread, so the notch/dock stay responsive when the Mac is busy\n- Fewer background calls from the notch/dock/launcher while idle\n- The engine watchdog no longer reloads when the whole app was just stalled\n- Freeze reports now name which part of Donzo was running",
-  "pub_date": "2026-12-04T19:57:29Z",
+  "version": "1.0.106",
+  "notes": "- Dock: an app a widget already shows (Spotify with the music widget) no longer gets a second icon in the open-apps section",
+  "pub_date": "2026-12-04T20:11:26Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.105/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQxdWMwc1F6aitvY2swMFFONEgzakZiMTBBbnF3bzFsVmErMDQ3NDRaTEJSQjJYNkJCVm1RSTdFb1ZKcjBOOVdFYTVCei9xZE5XR3F3ZVRoSjFucFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE0MjQyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOFpTSjM1am5najRVdDZLbXcxSTJkNlZXcFBkMVZoRDJjWGxsSnZJUXM1bzgwVTd0K3lDM1c1WUdHMVpESDhRSUZ3d2RObWF6bFhxTEFDMWwvZExZQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.106/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRLejJrQ2pPQ0d0N3RxL2ttSzh5YzF6by8rcDJydGk4clk2ZlQyamp6UWI0amVNNHFkbUh5cU9ZM3pCU0EyRHFsazVuVTVNNHVlZ0NDaVMzRksxNHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1MDgwCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaVl4b2JWMUxTTXlVbElYeHlLMElzWDJtWU9helVZQ1dxbGxQNlNmeXI4UFd3czcydHZibnRhaWoybEo3bHpjOHdjZHVGNDhkTGExeDBnUTVHSXlCQUE9PQo="
     }
   }
 }
