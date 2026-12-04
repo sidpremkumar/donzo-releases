@@ -1,11 +1,11 @@
 {
-  "version": "1.0.96",
-  "notes": "- fix(mail): backfill the Spam folder once per account",
-  "pub_date": "2026-12-04T15:21:39Z",
+  "version": "1.0.100",
+  "notes": "- Notch 2.0: new tile-based Home (Spotify, weather, calendar, month dots, tasks ring, focus timer, next meeting) with Home / Tasks / Chat / Search pages\n- Launcher (⌥Space): apps, files, calculator, Donzo tasks/mail/events/PRs/contacts, system + window commands, Tab to ask Donzo\n- Spotify tile: scrub, prev/next, shuffle\n- Focus timer tied to a task, in the notch and dock\n- iMessage alerts + quick reply in the notch (this Mac's Messages; off by default — enable in notch Settings)\n- Split live pills when several things are live at once\n- Dock (off by default — enable in notch Settings): widgets, apps, Downloads, Trash, spaces, palettes, glass\n- Notch Settings page (gear in the notch nav)",
+  "pub_date": "2026-12-04T17:03:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.96/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalU4M25VZHBHazFXc0svSUFlZldVMHBKQVU2UndVckJBUnFqam9memZJMHoxNEVtTXN6YmZMekR2RFl0d0tjc1FFK1NaTGZsdVVTL0hLT2Q4ZDAzZlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3NjczCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMVJCcVFPRVJyeHZ5azExT0ZlM1FscFBxTzBLc2lTRTl6bmxwS0daNWJrakFDQzUvbUlrcWhYdExpMUIvbWw0elBwTkV2ZjVwcWozNUVkZjh0NEhVQVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.100/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZOUi9PZTVoc2E0ZUFzRUdYOHh3UjZUYnhtdkt4MkcvaW5IcEcwZVk3eExiQzV4bHRLa1JZdFpmblI2UGdDSExDT1RXL3BkZU8ySldjb1FjTFRKZFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAzNzc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWhLbzc4K0hPR202Skx3a2tXcEZGTFZOZHlBNnE3UmNSLzE5Mlh3VGppSlZNNm92TkpoTWcwVHZxcVJrYkRvbnNNdWhXcmJ4UlhkdXBHRFZQdWhyRGc9PQo="
     }
   }
 }
