@@ -1,11 +1,11 @@
 {
-  "version": "1.0.106",
-  "notes": "- Dock: an app a widget already shows (Spotify with the music widget) no longer gets a second icon in the open-apps section",
-  "pub_date": "2026-12-04T20:11:26Z",
+  "version": "1.0.108",
+  "notes": "- Notch: the open panel no longer snaps shut the moment the cursor drifts off it — 1s grace, a wider margin, and it stays open while you drag or type",
+  "pub_date": "2026-12-04T20:16:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.106/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRLejJrQ2pPQ0d0N3RxL2ttSzh5YzF6by8rcDJydGk4clk2ZlQyamp6UWI0amVNNHFkbUh5cU9ZM3pCU0EyRHFsazVuVTVNNHVlZ0NDaVMzRksxNHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1MDgwCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaVl4b2JWMUxTTXlVbElYeHlLMElzWDJtWU9helVZQ1dxbGxQNlNmeXI4UFd3czcydHZibnRhaWoybEo3bHpjOHdjZHVGNDhkTGExeDBnUTVHSXlCQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.108/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalp1SjA3SWRmcWFIdEJIUGJmN3JkcnpzOERSSGdwc1ZCTEtnbnBWUmh6dVBDRmF6WGxxNFRZenV5bENNZjNIcmxNUXpGTSs2T0N1Vm5vN0NpN1dHa2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDE1Mzk1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaTFrcnUzMUZldGhNTjMzd3pOZ3pPRS9ucjY1anlGcXFOajM1NllFNnhKVkE0L3JlVzlHVUtkbytXYVhNQlFKQThvVHhQTFpYUlY5UFMyL2RFaXZtQkE9PQo="
     }
   }
 }
