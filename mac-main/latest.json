@@ -1,11 +1,11 @@
 {
-  "version": "1.0.127",
-  "notes": "- Song changes crossfade smoothly in the music widget, the notch and Home (no blink)\n- iMessage alerts show the contact name even when the number is saved without +1\n- The notch tells you when an update is ready and restarts to install it",
-  "pub_date": "2026-12-05T17:07:46Z",
+  "version": "1.0.134",
+  "notes": "- Pixel-art weather: notch and dock weather widgets and the dock weather card now match the globe (pixel icons, pixel sky that follows the sun and weather, pixel temperatures)",
+  "pub_date": "2026-12-05T19:04:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.127/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJZKzJvZHFrVzRsVnFoMFdKZGVSWm9QSUZPSnJPWVJjTW9MS3hFc1dIY2ZWR3FXazVWeHEwZFZKeHppeEF4UUR3dmlsTFBjaUIzbGJUQklaVHlSS1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkwNDU0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVEFoaGk1S2dyUjVUZG5IQ0JBMnpPOVRyR09uSEU3VElaQlBpQ05DelNaejVQL0hRczdJclZSUWk1M3RSaVpVczNFbnRBTE8zUGZzVi8zR0hrMVI0Q1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.134/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpzNmlsV3p0RndOU2ttNDFyZktJS2tiblRlWlU0eFNGeDQwQ0FUWm4vRVczcGZzZXhySU44ZkZ5RkFUYXRiYXp5UFlkdU1hWWpqejFTYUNOMERvM2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk3NDc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOFZpQ2dZSUEyK1Zpc3JNVDRQMUJwUUM3c2J6RXhuSHpIL0MxVlhsZEY2MDBIVThtOCtSZk96V0xJMVRkdkxZcCtNbGFTWCt2Q1N6cTRYT3ZGR1EvQnc9PQo="
     }
   }
 }
