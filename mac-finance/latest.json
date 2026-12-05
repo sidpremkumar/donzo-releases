@@ -1,11 +1,11 @@
 {
-  "version": "1.0.116",
-  "notes": "- Net worth card with history chart\n- New Investments and Retirement sections with 1D/1M/3M/6M/YTD/All returns\n- Account types (right-click an account to change)",
-  "pub_date": "2026-12-05T14:02:10Z",
+  "version": "1.0.119",
+  "notes": "- Organize accounts: groups with dividers, drag and drop, icons, hide accounts\n- Leave a group (e.g. Business) out of net worth\n- Net worth card, Investments and Retirement sections with 1D-All returns",
+  "pub_date": "2026-12-05T14:17:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.116/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamIxZG16d3JObHEyYzB6T3F0NWJwenhTbnNEbENBenZQVzhBTHhsTkV4dDQ5ZTBodEl3OXoyVmJoUE1WazBIclczOGtOVlQzRmk3RWl1ZG1EdUQyYndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc5MzIzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWDY3ZytJci8xKzljdWZUZXhobXp4ZWZuV2ViaEhDaFhjM2lPRG1ESGQ3ZWhFMnhTc3p0U2YrbEdQa2xvbFVTdC83RU5Ma3pnVCs3VlNLRjNVc1Q1QVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.119/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamUyeUZLSWd2RkZGZkt2TzB6L013N3ovQ1g3eW8xTW4wL2ZTRlBmQWZhVU9ZS3ZRcWp1QkNqS3pIdDFVZXBRQVpCV2hMNjVBOXpEbmJ2bjJIQXJzRXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMjIxCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKamNMdjJDTjBkRzI2M2tLV1dyS0pyQ09mMXJqRHppVysrT1dGeDhkK0xUc3hHTkJiR3I4d1Zlcm8vd2FIUFc1M05TOE82aURyNkxSN0lYT1lray90Q2c9PQo="
     }
   }
 }
