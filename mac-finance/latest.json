@@ -1,11 +1,11 @@
 {
-  "version": "1.0.96",
-  "notes": "- fix(mail): backfill the Spam folder once per account",
-  "pub_date": "2026-12-04T15:21:39Z",
+  "version": "1.0.113",
+  "notes": "- Finance refreshes bank data when you open it (if older than 30 min)\n- Add Account: link a bank or brokerage with a SimpleFIN setup token",
+  "pub_date": "2026-12-05T13:05:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.96/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJvVEpnVGlYOENSQ0pGQzIzZ3hzdjJNOEJFazZnaSthc0VUQ1A1OFFsa0hCV1dPUmNMbTU4QkFraVdHTzd3dy91dGxTcWN6c01YMkZKQUVCTytsVEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3NjgyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNkV2ZDIwdE55Mzh0REkyajJNTkMrdGx3OTFMYytMeis2WGUzM2VreHpYUWhYZUxVVjdlZnVOVEp1alJiYXVIbzFpS0l5dENmTXUrV25jYXY4OTBaQVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.113/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalltUHgwYnp5ZDNnUEw4ajhFc3lwTEZjMWM4bGxTRXFEL0ZYM1BXdDY2TThVcjJYTTA3bHhoajZHeXd1aHk5YUFIWU5ibHFEQXZ5UWQyMkIvWTRYZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc1OTA2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKK0l5NkIrSFpNQVk2WEVkNE1zdEZacW1CZ3BWMEhEWDN5WDFhK0hUK3hzaVJoMXRVVmlrTktuRTU5Z2h3ZnpQNmw3cGZEVFpSZzdyb0VaNTlTeG5vQ1E9PQo="
     }
   }
 }
