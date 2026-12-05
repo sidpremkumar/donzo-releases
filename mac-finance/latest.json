@@ -1,11 +1,11 @@
 {
-  "version": "1.0.128",
-  "notes": "- Cleaner place names in spending (Top places merges variants)\n- Money in now counts uncategorized deposits",
-  "pub_date": "2026-12-05T17:28:31Z",
+  "version": "1.0.137",
+  "notes": "- feat(finance): pixel accents, on the shared pixel kit (Mac + iOS)",
+  "pub_date": "2026-12-05T20:06:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.128/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFzS25hQjcyYlJ1WWFoMDlUTGpuc2cwdGVEL3pQS2JDdmx1U0xaTnppNVZtaGh3UzczZStNQ0l2Unlpajh5dkJnSktaN2drbVAvd1lUcGFWQXFMR2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkxNzAxCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbmRRb2N4bDd4UzJvOUJ0dENuTlkyTVEwK2wrNW9sNVc1eWtpM0tkcjlYNmdWZnJJdkNXdHczZDA1VytrQWJPL25KbjJTKzhSUFUzeVJrWlFLNEdnQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.137/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNSUUU3NThPZmdyTG1ZOG1xUUc3QjdBOUFtL2tad0hwZmxkM1hNNVBqUEJ4Z00zVkFLYjZFcEp5ZWJtWFZHUGFvN0ZPUUUyQ0t3eEZ3QUtzNlZnY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxMTgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVi9Md2FNdk5LMStKS2t1ZE4xblhDS3RRSmtqL0pQRkw5bm9BaWpHbUFub25RbTE3cGNmTTRpbktsSlFVa0lJYXpteWk4WXlxWEJXN2hoNWg2YmQrQ0E9PQo="
     }
   }
 }
