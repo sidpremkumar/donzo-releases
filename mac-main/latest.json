@@ -1,11 +1,11 @@
 {
-  "version": "1.0.135",
-  "notes": "- Pixel Ask Donzo: meet Donzo, a pixel clipboard buddy that thinks, talks and hops in the chat; pixel tool icons and send key\n- Pixel live alerts: every notch alert gets a pixel icon, with pixel progress bars for meetings, focus and flights\n- Pixel morning digest: a pixel sunrise-over-town header with today's weather, section icons and a tasks meter",
-  "pub_date": "2026-12-05T19:16:49Z",
+  "version": "1.0.139",
+  "notes": "- Donzo everywhere: the pixel mascot now celebrates when you're all done, sleeps at night, peeks when search is empty and looks worried on errors, across the notch, launcher, dock and app\n- New Ask Donzo dock widget: Donzo on your weather sky; click to ask\n- Chat welcome follows the real weather",
+  "pub_date": "2026-12-05T20:25:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.135/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNMSXYvbVZFM3R6MkN3U2IvQjFLMURRRVRSM0lxQ25vcXZIbjJueTBOTjQzdUlPcXhNVTZrRjFsZmNmZGptR1JGVnNaQSswOEVTUWtRZUJibWhwVGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDk4MjAzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUExqejdGL3pDTk5EM0lPZkRDV2ZIK0N1dDE3dkJROWRQN0hIOG1GUGdVZk5lNjZQUkRNa2hkYXc0YTh3NVRKNXZGaGw0WHRzaHhhYkhheVZoTW9GQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.139/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVoenR1RmhEb2RqWXh3SFJNUFFlYjdGaDU0NDFDeUMydUYwUndpWDI0Q2duY3QyeUhZVm90VStRazhMNXpJaGo3djRCMUExU3ZKM3prSER6NXdteHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAyMzI0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWEdQK2ZjSllFSW55enFvWTN0bUFGaU9PbFBSSk5qRGgyU1Bpb0lTL002SVNNL0c3VXY1L3lPbHZ0cmdGeWhyLzB5NkNMUGE1Q014WWRJSUdJczhIQ0E9PQo="
     }
   }
 }
