@@ -1,11 +1,11 @@
 {
-  "version": "1.0.125",
-  "notes": "- Day to Day: spending over the last 30/60/90 days by day, category and place\n- Overview: net worth, spending by month, the year at a glance\n- Right-click an account to use it for Day to Day",
-  "pub_date": "2026-12-05T16:58:19Z",
+  "version": "1.0.128",
+  "notes": "- Cleaner place names in spending (Top places merges variants)\n- Money in now counts uncategorized deposits",
+  "pub_date": "2026-12-05T17:28:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.125/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRTQXcvdktmb1lVQTd0aldNc1phMVlBeDZDSmJHVE1hc2JDOFozZXltL2c3MXFJSVpOclFpd2pQV3dvdGxPOGY0eEJyV1FvSEJoMXVBZnBUU1QwZWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg5ODg5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYUhHczhTbEgzNnNqaUJiWE0zUFdNN3VFOUZPRnErTGhnbU0rUnZpOEdIeTRyYnpFVzVLY0lrMDN4VkUyeklLS3M1aHF5cWtMR2MrcnplNW9sQkhRQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.128/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFzS25hQjcyYlJ1WWFoMDlUTGpuc2cwdGVEL3pQS2JDdmx1U0xaTnppNVZtaGh3UzczZStNQ0l2Unlpajh5dkJnSktaN2drbVAvd1lUcGFWQXFMR2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDkxNzAxCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbmRRb2N4bDd4UzJvOUJ0dENuTlkyTVEwK2wrNW9sNVc1eWtpM0tkcjlYNmdWZnJJdkNXdHczZDA1VytrQWJPL25KbjJTKzhSUFUzeVJrWlFLNEdnQlE9PQo="
     }
   }
 }
