@@ -1,11 +1,11 @@
 {
-  "version": "1.0.110",
-  "notes": "- Dock: two-finger swipe on the dock switches spaces\n- Dock: app icons in tiles with a soft glow + pill for running apps\n- Dock: sits flush with the screen bottom (Settings → Dock → Distance from bottom)\n- Dock: dropping files on the Trash trashes them; dragging files out of Downloads/stacks into other apps works\n- Dock: right-click no longer flashes the macOS Dock menu each time (menus cached per app version)\n- Dock: hidden in Mission Control\n- Launcher: emoji search with on-device smart matching (type : or \"emoji\")\n- Widgets: live system stats (CPU, memory, temperature, network, disk, top apps)\n- Music widget styles: Artwork / Live / Blur / Pixel + an optional tall card (Settings → Appearance)",
-  "pub_date": "2026-12-05T12:26:24Z",
+  "version": "1.0.111",
+  "notes": "- New widget: Pet dog — a pixel pup to feed, pet and play with; it earns treats when you complete tasks (dock + picker, Settings → Pet)\n- New widget: Globe — pixel Earth lit by the real sun, centred on you, with sunrise/sunset captions",
+  "pub_date": "2026-12-05T12:46:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.110/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalgzeVhsSEhUbThhekt5OXNVbGZ0ZXpKSmxLdEpNaGJlbDllNkZkV2hNL2ZzZGpXV2gxREhFUHZGVkxlUjU5Nk9XdDlUYXV3VFpVYTJLSDBGdDAyMndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDczNTc3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZy9Belg1NUdRbGFJMFFFR21VK2JVTW13akRHWHpuMjZ2WmxrcXF3NWZFWEFpN0wvczBmRHRmS0hXWlhydTlaTjJIL3NkT01EY0t4Y2tKMlR1UVZiQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.111/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVEWE53Z3Y1aVUweHhqVmFPS2ZtOTN1M2l1VzlnQ1BwVUIrMHJTOW1HZVlMRDFnTHdmVE5FMndXelNNZ25WcXZJSFNEWjU4dkx0N2hFb0hwdmJ0UlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc0Nzg4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWW9GK3U3Y0F5ZFdiT2Y2ZURXYzhFVkFseUJzMnlmM1FKVUZVbmVDbmNuTmVPRkV6Y0ZnbEZTREFSRnBJamVWajRKcStHeGhjZDJsQmlJeFBZaHNsRFE9PQo="
     }
   }
 }
