@@ -1,11 +1,11 @@
 {
-  "version": "1.0.115",
-  "notes": "- Launcher opens with ⌘Space (Donzo offers to quit Raycast if it holds it); ⌃⌘Space opens the emoji picker\n- Globe: click to zoom out into a live pixel-art solar system (real planet positions, zoom levels, speed up time)\n- New \"System\" widget: CPU, memory and temperature in one tile\n- Music Pixel style keeps the real artwork crisp; only the background is pixel\n- Dock icons: no box, a soft glow in each app's colour\n- Fix: dock badges, Handoff and full right-click menus broke after an update installed under the running app — updates now install when you quit or Restart\n- Better Spotify diagnostics",
-  "pub_date": "2026-12-05T13:48:36Z",
+  "version": "1.0.118",
+  "notes": "- Pet dog: the sky now follows the real time of day (dawn, day, golden hour, dusk, night) and the current weather (clouds, fog, rain, snow, storms)\n- Pet dog: new doghouse. In rain, snow or storms the dog heads inside and peeks out; feed or play brings it out",
+  "pub_date": "2026-12-05T14:13:16Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.115/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamM4V3Fqclp0K0w5aDZuTlM2RkRLdWpqZ3BZOGFrb250bUdha1JvaE14NEJlaDc5S1BPd1dkdnVjem5ObkN2Umc0Y2R2cEdNQkNVbmtHM2dwYWpzUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc4NTA4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNGFMR1lJNzlOQm9FNmk1TEh5bXVMeTl4a0xpMk5ielJ1Q3hYM0x0V3dqZk9PTXpUUGR2OFJ4VVMyd1MveVBwa2thOGU2ZmNTZ2VJeS8zbEY2a0xYQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.118/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRHTzZkNWpKTVpremhVVHNGVHNPRExWREhCWlQvYU84TWM1WGM2d3dTc2VyOWYyRlpXMHdyT2tWTXNMMGx2UEZYWmpDWE15VlFBMWErTktOTEVYcVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc5OTg4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKelF3M3NDUmlJK2E3OEcwTmhiczE5Sk5jMHVMSjFzSjJDL3lLRnhLbXYrKzNUcVNvSTl5SVBtR2gvSFk0cStKRFhuV2JtTk1vN3pGWDRjeHd2SEFJRHc9PQo="
     }
   }
 }
