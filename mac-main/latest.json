@@ -1,11 +1,11 @@
 {
-  "version": "1.0.121",
-  "notes": "- Dock shrinks to fit your screen when it has more items than fit, like the macOS Dock\n- Dock hides behind full-screen apps and videos (turn on \"Over full-screen apps\" to keep it)",
-  "pub_date": "2026-12-05T14:42:56Z",
+  "version": "1.0.122",
+  "notes": "- Dock: opening an app pulses its colour glow instead of bouncing\n- Dock shrinks to fit your screen; hides behind full-screen apps and videos",
+  "pub_date": "2026-12-05T14:46:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.121/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallXN0JsQmdEOXZqcHpzV1Qxa2hiRXBwWlVpc2hVMGs0ZGtFNzRRSGtRZzRUSmxjQlJxc2U2a3VUYm1pUmQva3J1NU5TQkEzUkw5VHhDdXR4UUhLdmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxNzY5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRURmWFRlZWRrUEFYU2paVzdtU2c0amdSZHVjRzFKNkIvRGUzbHcrOVdDUFJZcWRzeDNNSjU2NUFMcElUWlZEUFVSK3JteEVoWXhrbjhDQ2NTYUt4Q3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.122/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVkVjdNbEZtNm1sbjlYRzNQWC9kY2QzWGJuTU1pMndnUEdWV0R3N3NUV0xWYzNISStuWXNYeGZsUHY4SEtycitCTE5lS2VrMHZkM2Q2N2tyb3RKRHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgxOTYxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM1lVMThSVy92WmxUZ21PVnprTDIxM3JLcWEreG1EYW56SUozWWs2Rk5QcVh5ellEdWhmM0JLckdTQkRZaDVSUE1FR04vNlN4aSt6SUFTcm03M29vQ0E9PQo="
     }
   }
 }
