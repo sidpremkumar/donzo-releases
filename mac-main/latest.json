@@ -1,11 +1,11 @@
 {
-  "version": "1.0.139",
-  "notes": "- Donzo everywhere: the pixel mascot now celebrates when you're all done, sleeps at night, peeks when search is empty and looks worried on errors, across the notch, launcher, dock and app\n- New Ask Donzo dock widget: Donzo on your weather sky; click to ask\n- Chat welcome follows the real weather",
-  "pub_date": "2026-12-05T20:25:31Z",
+  "version": "1.0.143",
+  "notes": "- Today widget follows light and dark mode",
+  "pub_date": "2026-12-05T22:29:33Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.139/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVoenR1RmhEb2RqWXh3SFJNUFFlYjdGaDU0NDFDeUMydUYwUndpWDI0Q2duY3QyeUhZVm90VStRazhMNXpJaGo3djRCMUExU3ZKM3prSER6NXdteHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAyMzI0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWEdQK2ZjSllFSW55enFvWTN0bUFGaU9PbFBSSk5qRGgyU1Bpb0lTL002SVNNL0c3VXY1L3lPbHZ0cmdGeWhyLzB5NkNMUGE1Q014WWRJSUdJczhIQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.143/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVqZzIvSG1VZ0Uzblp0d3RWd01CWkVyK0dOTmdRc1NYRklGSkpKQk5sRkhldjNUVERjK1o4OXBLVEp1a0doTTMrN0Ixa0Ntbml3MjJmcUMvWmFwMVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NzY3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMWFKeEtzVDRRdm9hbklyVXhDREZ4VktrL2FTL1FSb2hXd0pJYmtwdEZWTzVzYkpzQlZVTXU2NUE4VzhpVlg1S1g2cVY4Y2lhT2E3dkh6bTdrUmpHRHc9PQo="
     }
   }
 }
