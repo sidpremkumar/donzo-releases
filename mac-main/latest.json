@@ -1,11 +1,11 @@
 {
-  "version": "1.0.148",
-  "notes": "- Dock: icons sit closer together; the launch glow is calmer\n- Right-click menus are now Donzo-styled (dark, with pixel touches), with every system Dock item still there\n- Quit by default; hold ⌥ for Force Quit (and Hide Others)",
-  "pub_date": "2026-12-06T12:55:40Z",
+  "version": "1.0.151",
+  "notes": "- fix(shell): tab tags as computed statics (generic types can't hold stored ones)\n- feat(finance): iPhone tabs like the Mac; rent out of daily spend; heal duplicate txns",
+  "pub_date": "2026-12-06T13:27:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.148/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJLVDNzdCs5OXorMVNvdVNGUHhCemZDdjYybGhIZk5BUURDZW1mM1hhTWd0UmVRN1RhV2VnRVFjalBvUUV6QmRYK3hteVlZdzQ1Qmt5SDcxT21pdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNzMzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNGY3WTI4dk5CZktsRmpFVUZOY2p3bVpKdVNyRWd2QWFsU2lQUjhxcjRJNy93OXJDdWgzLzc4cVhjKzg3M2gyQUNId3Y4c0JPQXJvSW5MK2h4djlTQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.151/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpnSHFILzdVQWxQUm5yLzVXb1AwbTB4WUxROVpwTVREb2FmQm1GK0ZMOTRKYi9BUWx4SXBuL0pYaVBNWFl0bTcrcWowMVdPTU9LcTYvY2JzYnRCUVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzNTg5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYU9KeTM0bjh5eTl6dHZSSjJOK04xUDUxRVZqUHZaMWlQWmZCbjlQaTNlVDFqeCtUZjBsTFppNVBRV1hWKzczOWplbWQzQjBQQ3JnVE1CNExpUE5wQWc9PQo="
     }
   }
 }
