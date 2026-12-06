@@ -1,11 +1,11 @@
 {
-  "version": "1.0.153",
-  "notes": "- Dock: a minimized Donzo window shows once, not twice\n- Dock: the Trash and Downloads come back on long docks (they were cut off past 32 items)\n- Handoff diagnostics, to pin down why Handoff items don't appear",
-  "pub_date": "2026-12-06T15:24:46Z",
+  "version": "1.0.155",
+  "notes": "- Dock: a minimized window's tile appears the instant you minimize and grows in with the macOS animation; restoring shrinks it out right away",
+  "pub_date": "2026-12-06T18:09:03Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.153/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallwMUFWbnA2b0F5NFVqbjF1L2dVWHVCZU9GR2NQTUdDYTdXUk8wRlZ4SFNsd2dkczZNWm55OHVKTGRORkl3cmdjNFRUZFBYUnFJcVA2a1k5V3Y1cEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcwNjc5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdnBrdFVnTWVicVQvZUVMU3ducEgwRlZxZy9Yd1pybUM4TGJtdzZyWXFKZExTUGV3NG5sWU80TWMzTitoUVUwL05yaGp1WXgycUtKOFZZS3FudDFOQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.155/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamN5UTJJb0oyM0MzdzFTRGVPU1dSK0RsUDJJVmozUEl3QmhkekZMZ05DT1plODdXYll4a0w3SG53YUNYZTRlT1QwS2Z5ZWN6UUJaUVJuM2JjTUlUSGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwNTM2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQXNwakk0ci9sb1RjSUVLWGdVWUtNejhEbGlkVFY1VXVvSzgyRXF2cVM2cXR3bi9zM3h5a3B1clNuM1o3THI1UGhVQjZUNUJDdHdTY0FlUCtsZEZoQVE9PQo="
     }
   }
 }
