@@ -1,11 +1,11 @@
 {
-  "version": "1.0.137",
-  "notes": "- feat(finance): pixel accents, on the shared pixel kit (Mac + iOS)",
-  "pub_date": "2026-12-05T20:06:31Z",
+  "version": "1.0.151",
+  "notes": "- fix(shell): tab tags as computed statics (generic types can't hold stored ones)\n- feat(finance): iPhone tabs like the Mac; rent out of daily spend; heal duplicate txns",
+  "pub_date": "2026-12-06T13:27:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.137/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNSUUU3NThPZmdyTG1ZOG1xUUc3QjdBOUFtL2tad0hwZmxkM1hNNVBqUEJ4Z00zVkFLYjZFcEp5ZWJtWFZHUGFvN0ZPUUUyQ0t3eEZ3QUtzNlZnY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAxMTgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVi9Md2FNdk5LMStKS2t1ZE4xblhDS3RRSmtqL0pQRkw5bm9BaWpHbUFub25RbTE3cGNmTTRpbktsSlFVa0lJYXpteWk4WXlxWEJXN2hoNWg2YmQrQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.151/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZXdXJXU3R5c1RiQUhONUdXcHRuU1lTTmVkeVI3TkNFc214b1lNaGJrSTROOTlBalR0b3RKaFNGd2p1bHJ6UGdyY3ZCYVU4SjhCeTdJYVNHM08wWVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzNTk5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ3NNZHNkTFVOV3hOOUhGNDBuYWFCdUg0VG1rZnVRMCs4aGUxRTBWREtGNlhrZmMrNE0wMGlPM2owMGNZQ1daTlF2UFpKUmJuZzhUZDkvNEV0ajJXQmc9PQo="
     }
   }
 }
