@@ -1,11 +1,11 @@
 {
-  "version": "1.0.96",
-  "notes": "- fix(mail): backfill the Spam folder once per account",
-  "pub_date": "2026-12-04T15:21:39Z",
+  "version": "1.0.151",
+  "notes": "- fix(shell): tab tags as computed statics (generic types can't hold stored ones)\n- feat(finance): iPhone tabs like the Mac; rent out of daily spend; heal duplicate txns",
+  "pub_date": "2026-12-06T13:27:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.96/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJISEdmbzZoSnVxTWpSbFIxcHU3MDNYVUlyWGFHMHQvNnlERVVqZytEQUJxaWhTZFg0NzdIWDlUcUQrWnplTWIxRjd6d3d6VEJrRFgvK1V6aUdSbndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk3NjgwCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRHlncVN6MjhYcFd3cjZqY1JqMGhXV3RDbDlNdnV3N2FML25iR3pLVytMbnRqL20vNW5hZ0NFWFRZTmVrbllPMmo1bnYvSUxDNXJyRlNQMUpTcXo0QWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.151/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQyYmp3MU41SDVLOXNiTGRvc29zK1VGd2FpUnV0SVgxN1YreXZ3dEZIVlB6MHZRZEY3d01salBVdkhiVXJxQUNXcG1HOWN5NnVNcTNRaXRhREU4NFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzNTk3CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeHJ3WDVwM3I5UWdKNkZuQThYRVVIR3RvemFxMm8wVWJwdTBkbzNjVUMrTHlyZWVXUVh6VVhieTNMV3hpaGs0cFM3ZzAvYlNTOFNRTnkwbXlzNEplQXc9PQo="
     }
   }
 }
