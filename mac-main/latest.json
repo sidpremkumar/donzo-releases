@@ -1,11 +1,11 @@
 {
-  "version": "1.0.144",
-  "notes": "- Launcher: typing \"sp\" or \"music\" shows your Spotify widget with working controls; pixel icons for commands; inline pixel weather; pixel calculator\n- Every notch and dock widget is now pixel art: clocks, calendar, tasks ring, next meeting, focus timer and system stats",
-  "pub_date": "2026-12-05T23:37:34Z",
+  "version": "1.0.148",
+  "notes": "- Dock: icons sit closer together; the launch glow is calmer\n- Right-click menus are now Donzo-styled (dark, with pixel touches), with every system Dock item still there\n- Quit by default; hold ⌥ for Force Quit (and Hide Others)",
+  "pub_date": "2026-12-06T12:55:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.144/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalp6T3BBTDBZSTdTVGthSUNEOG1qYk5KMFN6M3JIT3Z2bXArUEMyWVgrSFNNczQzdnFaeThhbHBPUlVIMEVUelVYbWZkamJMVXlmZDUyV3VMaFpJN1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTEzODQ3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSlkwQW5tcWthSGl0akxTVUpQRXdNQ21PTHJTazlBNnR4aHM0UjFjQ212RGZQdVh2bGp0aHpyb09tYVlUNWNmWWNYcS8xc3gyaHZqbk1nWjZmRHhMRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.148/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJLVDNzdCs5OXorMVNvdVNGUHhCemZDdjYybGhIZk5BUURDZW1mM1hhTWd0UmVRN1RhV2VnRVFjalBvUUV6QmRYK3hteVlZdzQ1Qmt5SDcxT21pdndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYxNzMzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNGY3WTI4dk5CZktsRmpFVUZOY2p3bVpKdVNyRWd2QWFsU2lQUjhxcjRJNy93OXJDdWgzLzc4cVhjKzg3M2gyQUNId3Y4c0JPQXJvSW5MK2h4djlTQ3c9PQo="
     }
   }
 }
