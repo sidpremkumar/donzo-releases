@@ -1,11 +1,11 @@
 {
-  "version": "1.0.166",
-  "notes": "- Launcher: the calculator answer stays selected, so Enter copies it (a resting mouse no longer steals the selection)",
-  "pub_date": "2026-12-07T15:46:44Z",
+  "version": "1.0.167",
+  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
+  "pub_date": "2026-12-07T16:02:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.166/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJYR2pDZ0ttemdFeW5adjdkSVpvZzlJRDNjZnF4Z0FobEptNEVaRk9YQ01mY0IzMzUyQjlqd2pTUjVVbko1a0ZndW9YbnJpRUx5aTdWQjBFVTBkNlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU4Mzk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKb1BZOWJSUlJCQUtZbU1BQ0MxcXlLVU9hcnJDNUpieWRPTTdvbVZHUVd3a3VTUzlpZTdZZElMNG5zOEN2L2p0WUkrQ0U3bW9ickpBUkVJampoclRVQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalgxOHZlU0FBeXVtd0lpMTBRM2pYRzBFMHFIcWNPR2tSZU1yaWx4aU1HNGpWa1NIM1lnRnNYbUJkN2JkcmkxRmVvMUx4VFE1ckQ3L0dMS1FQakNsOFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzA1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcllRTXFGMjlsZnJsb2s2WENScUFWR2FKcG03ZmsrQ1ZSOWVUZHovWUJlT1h4R2htUjNCdkQ4aWU4SnZUQ1gybFFEUktrMjNzYzI4MDB1Tkt0Z2tFQ0E9PQo="
     }
   }
 }
