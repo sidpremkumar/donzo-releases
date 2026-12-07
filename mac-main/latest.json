@@ -1,11 +1,11 @@
 {
-  "version": "1.0.165",
-  "notes": "- Launcher calculator: answers in the regular font again\n- Quieter logs (a harmless resize warning no longer floods telemetry)",
-  "pub_date": "2026-12-07T15:34:25Z",
+  "version": "1.0.166",
+  "notes": "- Launcher: the calculator answer stays selected, so Enter copies it (a resting mouse no longer steals the selection)",
+  "pub_date": "2026-12-07T15:46:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.165/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJQcVY1WGJQSWRVYWpkNnlUdkpacDB5UG5uV3A4NytVbnZrd29aTVhZa21paDRNSkVqT2d6elhKQ1pIMEFKV2VqY25jNE5Jd2QrV0VuZkdvTG5yV0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3NjUxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZWZTeFRHVVBMMlJFSXVFeUk0SllYQkJ6c3N1N0VKQ3ZpYVEwOVQ0V0VBdllBcEJFK1N1cHl6MjNmMXFsYW5nVi9QU1paSEtkM0NQcGt2Y3YxS3hMQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.166/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJYR2pDZ0ttemdFeW5adjdkSVpvZzlJRDNjZnF4Z0FobEptNEVaRk9YQ01mY0IzMzUyQjlqd2pTUjVVbko1a0ZndW9YbnJpRUx5aTdWQjBFVTBkNlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU4Mzk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKb1BZOWJSUlJCQUtZbU1BQ0MxcXlLVU9hcnJDNUpieWRPTTdvbVZHUVd3a3VTUzlpZTdZZElMNG5zOEN2L2p0WUkrQ0U3bW9ickpBUkVJampoclRVQkE9PQo="
     }
   }
 }
