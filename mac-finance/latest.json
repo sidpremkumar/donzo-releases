@@ -1,11 +1,11 @@
 {
-  "version": "1.0.164",
-  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
-  "pub_date": "2026-12-07T15:26:30Z",
+  "version": "1.0.167",
+  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
+  "pub_date": "2026-12-07T16:02:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNHUzJvQTEyS3VXS2M2VlpiZTBxY2lrWkY2a1Z4UC9nRXJtUFVUeUNkcExhUm9haGR6b3BPbUQ1NEw5SWw3TU1WUDZ5VzZ1OXJSNS82RHJYc1lGd3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTIzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWXNvaHMwZDlCaW0vbU9EdnIxdzZzWEd4MngwWkpDa0JRM1NESEowUUFKTi9TeVFKYldwYTJXWkRkVXZ6em9tNGRMTHl3TTlOSHRnY3AxWFRJaUZKQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallYZEZNN3FsMFhuVzRtWno1QnlPaEdvdy9SN3pUeHZKb0grM0kzL3p1N2ZuRi9rR1poN3NMQS9ISWl0YWVqd2FlQm5lak5acHp5UTdLbytkRGEvZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzE1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL1VrQjl1cVg2RUpMZUlwWDdNMHFNK292ZlBEdTVlb1BCRnpVWmUxeUtSZmNjUHJWdkFXRXB4SkxhQjJWaFBtZXc3ODA2Zmw5ZHk0cGl1elFpTUltQUE9PQo="
     }
   }
 }
