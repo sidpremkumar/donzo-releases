@@ -1,11 +1,11 @@
 {
-  "version": "1.0.163",
-  "notes": "- Dock: minimized windows show the right app icon (no more letter tiles after an app updates)\n- Dock: optional window previews for minimized windows (Settings ▸ Dock; asks for Screen Recording once)",
-  "pub_date": "2026-12-07T14:59:56Z",
+  "version": "1.0.164",
+  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
+  "pub_date": "2026-12-07T15:26:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.163/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFESStsb2F5cnNiMEljUUx3ZWR0OW5WczdiYmh3QWE0RVZlZ2VDcG9Ba0E5d2xxYjYvOVdLR1JRaC8yUnJBc2xuQ3I1NVJid0d5SEFIVjhkMFVBSlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU1NTc3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR2FSMFRzMlNnMUZmc0V6bjlnMzJJRjVJR28wS1dMa2krQnFyK1Zwallnem1MbC80eGEwaTBpNU5iYXlTY0g0ZXB3L1JEUmRyRUFmVnZRcE9tZ0t5QkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJ1UlpjL3hYOGhuTXVyYXZFQTBtY2tvcTE5VFJENnFDNmpJWGRBVXRqNGY3dk82bTFaZTNnOEpHaUNWQVJlanBMcy96QzRjU0E5dW03MDM2OFNhK1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWZseEI5UU1weU1KQVJEK1RQQjNTQndPblJ1YVJISUdncFdIL0NDOXpvMm1ET0lEWEpiNVpXYXlkbHBTSnozMjNNa2Fna0FVVVAvUVJaV1NjU0tTRGc9PQo="
     }
   }
 }
