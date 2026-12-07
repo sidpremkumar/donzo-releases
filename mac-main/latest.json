@@ -1,11 +1,11 @@
 {
-  "version": "1.0.168",
-  "notes": "- Dock badges no longer disappear after Donzo restarts or updates (running apps' badges are read straight from the app)",
-  "pub_date": "2026-12-07T16:19:43Z",
+  "version": "1.0.169",
+  "notes": "- Pet: a tired dog takes a nap instead of looking sad",
+  "pub_date": "2026-12-07T22:32:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.168/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFVYVBNVVhrWHVIRXdDMFIyOE90aTVvcGdTZ2d0QTY5enVjWnVrMy9TZFJnNXBDYzVhWFhDMS9ZeFo5c0ZVR3VQRlovaEdZSHNaSTVYbnZKNlArUUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYwMzc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbHlHMG5Hei9ZNkRCa2dFdnZUYzF0ZFJ2VHF5RCtrK0g2akw4UjZoYzkwbFhneVl1T2lXbnRBVW1uZzlUTDZSamw4Z2tBR0pKcWVseUlYS0tpRGw5Q2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.169/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRXTitNZm9uSnZtRXlpTGxpZndNWHM0MXBjZ0NVdmYzNVlHcDU5UWRZK25YUjB5WGRZYTZKU0haY09vUFRsVjFHSkhKY1RIbjZOMk9vVkdZT1MyZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgyNzY4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR1dZMHJXNFpHZS9PNnhOZE1Wd0hpdmYydlBHSTUvS0xrNzhRNXZPdUNWTVdMTFdzdVdqN0JncVZaczBKeCtvUDdsZi9wU1FSaDBLVHRBNmhHZ3k1QlE9PQo="
     }
   }
 }
