@@ -1,11 +1,11 @@
 {
-  "version": "1.0.160",
-  "notes": "- Launcher remembers what you pick for each search (bluetooth → Bluetooth Settings); ⌘⌫ forgets\n- Launcher: @company chips scope Donzo results (e.g. @Personal dentist); Backspace turns a chip back into text\n- Dock menu: Quit is always last; Hide Others only with ⌥",
-  "pub_date": "2026-12-07T13:28:00Z",
+  "version": "1.0.161",
+  "notes": "- Notch chat: replies survive leaving the chat, show \"Still working…\" on slow turns, end with Retry instead of spinning forever, and appear in the app's chat history right away\n- Quiet mode: no notch pop-ups during Focus/Do Not Disturb or while sharing/recording your screen; a summary pill afterwards",
+  "pub_date": "2026-12-07T13:37:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.160/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJzQmhFUndZMDRCRi9CTGtXU2MxY2hqcDhZNnFGSUl5a0wwRmo3alBiZ25YZnZXVE1CNGtNSkU0ekRwdENEczNYSWxLTlhYRlhoUDdGbi9wY2RBVWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwMDcwCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRUVyUEFpNmpUMHBDU3lTc2U1SWk2ZWFQMDZMTXM3QU1MTGM2QU1Wc0ZpQS9ScS96Y2x5TDJVR3JWblBkdjlVME44d2pSalB2dk44M0k0bW9rTXprQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.161/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamN0RnU4VGFnZ01oVkJ6RC9FWWEzNjUxVlF6VEI3RHcyN2hVczNPdFFvQkJENi9DWDZUYkRER3ZaRXRPZlVueE9nZkY2MjE3T090R3BXNkdKdUExUlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwNjU3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVnNzdnlOLzdFNjBtczFVTml1citCZEJieHBDZ2pZc1BGdE1lR1NrazBRdGc5WWJxMFIwT3QwMVZhenhMZm9BeWVDQ2JhZTVwWE53TGY4K0dueTZrQnc9PQo="
     }
   }
 }
