@@ -1,11 +1,11 @@
 {
-  "version": "1.0.151",
-  "notes": "- fix(shell): tab tags as computed statics (generic types can't hold stored ones)\n- feat(finance): iPhone tabs like the Mac; rent out of daily spend; heal duplicate txns",
-  "pub_date": "2026-12-06T13:27:01Z",
+  "version": "1.0.164",
+  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
+  "pub_date": "2026-12-07T15:26:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.151/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZXdXJXU3R5c1RiQUhONUdXcHRuU1lTTmVkeVI3TkNFc214b1lNaGJrSTROOTlBalR0b3RKaFNGd2p1bHJ6UGdyY3ZCYVU4SjhCeTdJYVNHM08wWVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzNTk5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ3NNZHNkTFVOV3hOOUhGNDBuYWFCdUg0VG1rZnVRMCs4aGUxRTBWREtGNlhrZmMrNE0wMGlPM2owMGNZQ1daTlF2UFpKUmJuZzhUZDkvNEV0ajJXQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNHUzJvQTEyS3VXS2M2VlpiZTBxY2lrWkY2a1Z4UC9nRXJtUFVUeUNkcExhUm9haGR6b3BPbUQ1NEw5SWw3TU1WUDZ5VzZ1OXJSNS82RHJYc1lGd3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTIzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWXNvaHMwZDlCaW0vbU9EdnIxdzZzWEd4MngwWkpDa0JRM1NESEowUUFKTi9TeVFKYldwYTJXWkRkVXZ6em9tNGRMTHl3TTlOSHRnY3AxWFRJaUZKQlE9PQo="
     }
   }
 }
