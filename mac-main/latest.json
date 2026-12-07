@@ -1,11 +1,11 @@
 {
-  "version": "1.0.162",
-  "notes": "- Window shortcuts: ⌃⌥⌘← moves a window to the previous display (it comes on automatically if you use ⌃⌥⌘→)",
-  "pub_date": "2026-12-07T13:42:29Z",
+  "version": "1.0.163",
+  "notes": "- Dock: minimized windows show the right app icon (no more letter tiles after an app updates)\n- Dock: optional window previews for minimized windows (Settings ▸ Dock; asks for Screen Recording once)",
+  "pub_date": "2026-12-07T14:59:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.162/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZrWndnTkdZVmRzZFdCYkJETnZQNm5RNGpia1p0Z2dOejhscUF0cUQvbSswdXZtSTNCamVVOC9UbjRuNzNHWkp1aUl6Zzl6SkRCckl3N2NxSm1Uc0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUwOTQzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVlN2ZGxxbG1XcjZxNFlFakdMRGpzMStheDFManpsV3NoemxzYkI1OHJISVhpUnE3aWpnYU5SYXlPcFNKczhDSWxwM2c4MzVpTUd0bGRkSmM1L29pQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.163/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFESStsb2F5cnNiMEljUUx3ZWR0OW5WczdiYmh3QWE0RVZlZ2VDcG9Ba0E5d2xxYjYvOVdLR1JRaC8yUnJBc2xuQ3I1NVJid0d5SEFIVjhkMFVBSlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU1NTc3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR2FSMFRzMlNnMUZmc0V6bjlnMzJJRjVJR28wS1dMa2krQnFyK1Zwallnem1MbC80eGEwaTBpNU5iYXlTY0g0ZXB3L1JEUmRyRUFmVnZRcE9tZ0t5QkE9PQo="
     }
   }
 }
