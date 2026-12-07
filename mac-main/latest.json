@@ -1,11 +1,11 @@
 {
-  "version": "1.0.155",
-  "notes": "- Dock: a minimized window's tile appears the instant you minimize and grows in with the macOS animation; restoring shrinks it out right away",
-  "pub_date": "2026-12-06T18:09:03Z",
+  "version": "1.0.157",
+  "notes": "- Dock: the glow on running apps is much subtler",
+  "pub_date": "2026-12-07T13:06:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.155/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamN5UTJJb0oyM0MzdzFTRGVPU1dSK0RsUDJJVmozUEl3QmhkekZMZ05DT1plODdXYll4a0w3SG53YUNYZTRlT1QwS2Z5ZWN6UUJaUVJuM2JjTUlUSGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgwNTM2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQXNwakk0ci9sb1RjSUVLWGdVWUtNejhEbGlkVFY1VXVvSzgyRXF2cVM2cXR3bi9zM3h5a3B1clNuM1o3THI1UGhVQjZUNUJDdHdTY0FlUCtsZEZoQVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.157/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhRY0MwYlFGL01TcGwxWDlyazFUNGk4Y1ZxTEhEVzQwY2p4L0ZMYzM2ZnBYbldPcXFuMm9LMC9PR3BHMWx4a3lVOFlhWHRrYVFxTjVDUTRNb05mTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ4Nzc2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMW9zbGtncnliWlVRN2E4c21GV1JQZTNhL3lqY3JZT0ZwcVVpdXRaZjRmNUQ5MkhMeEIzc25oYzI4UjhNNWtZOUxxRFNITHQ0UWdRWk4wdk9RNjFWQlE9PQo="
     }
   }
 }
