@@ -1,11 +1,11 @@
 {
-  "version": "1.0.164",
-  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
-  "pub_date": "2026-12-07T15:26:30Z",
+  "version": "1.0.167",
+  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
+  "pub_date": "2026-12-07T16:02:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalp1ZFB3VXFBcmlsbUlUY1h3dkJ1L3VsNkQ5SW9IOE5BNlBiT0hZQ081U2l2dEJKdCtkS1BTc1NOTm51QlBxYnRHNjNtampONmpVZnhwNDNRZU9kbkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTE2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKelVBeFdDYTVFOWd4Z0pJSkJFQSs3SGxUajlPWldoS3RCY3I5ZE5pWlFHZWlrYVB6aW5rc211VHBGemtjTzZtc0tvdmFuRHZGZlRoN0JIM2trUkQvQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpFMXhPN1NyYURDekVoci9QcFg2Y203QXQrZGgrdkhWQTJLejdTaFhQaXBNb2c2UDlmbWZyeWFDS1JISU5EL2RWL0paeTc4bi93eTkydkg1aTlmSmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzA4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdlQzYjZjNHdlbWNwdkxFSmJ1WXFEcFY3dUhYSDRQdDZ1S3pHbXUvRTZYR09nVktva3Z1SFhtSS8xMkczcFJHSTN1VWNzaDlJaHZJc1JVbHFKZXZJREE9PQo="
     }
   }
 }
