@@ -1,11 +1,11 @@
 {
-  "version": "1.0.167",
-  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
-  "pub_date": "2026-12-07T16:02:34Z",
+  "version": "1.0.168",
+  "notes": "- Dock badges no longer disappear after Donzo restarts or updates (running apps' badges are read straight from the app)",
+  "pub_date": "2026-12-07T16:19:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalgxOHZlU0FBeXVtd0lpMTBRM2pYRzBFMHFIcWNPR2tSZU1yaWx4aU1HNGpWa1NIM1lnRnNYbUJkN2JkcmkxRmVvMUx4VFE1ckQ3L0dMS1FQakNsOFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzA1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcllRTXFGMjlsZnJsb2s2WENScUFWR2FKcG03ZmsrQ1ZSOWVUZHovWUJlT1h4R2htUjNCdkQ4aWU4SnZUQ1gybFFEUktrMjNzYzI4MDB1Tkt0Z2tFQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.168/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFVYVBNVVhrWHVIRXdDMFIyOE90aTVvcGdTZ2d0QTY5enVjWnVrMy9TZFJnNXBDYzVhWFhDMS9ZeFo5c0ZVR3VQRlovaEdZSHNaSTVYbnZKNlArUUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjYwMzc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbHlHMG5Hei9ZNkRCa2dFdnZUYzF0ZFJ2VHF5RCtrK0g2akw4UjZoYzkwbFhneVl1T2lXbnRBVW1uZzlUTDZSamw4Z2tBR0pKcWVseUlYS0tpRGw5Q2c9PQo="
     }
   }
 }
