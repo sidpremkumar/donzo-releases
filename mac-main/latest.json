@@ -1,11 +1,11 @@
 {
-  "version": "1.0.164",
-  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
-  "pub_date": "2026-12-07T15:26:30Z",
+  "version": "1.0.165",
+  "notes": "- Launcher calculator: answers in the regular font again\n- Quieter logs (a harmless resize warning no longer floods telemetry)",
+  "pub_date": "2026-12-07T15:34:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJ1UlpjL3hYOGhuTXVyYXZFQTBtY2tvcTE5VFJENnFDNmpJWGRBVXRqNGY3dk82bTFaZTNnOEpHaUNWQVJlanBMcy96QzRjU0E5dW03MDM2OFNhK1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcWZseEI5UU1weU1KQVJEK1RQQjNTQndPblJ1YVJISUdncFdIL0NDOXpvMm1ET0lEWEpiNVpXYXlkbHBTSnozMjNNa2Fna0FVVVAvUVJaV1NjU0tTRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.165/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJQcVY1WGJQSWRVYWpkNnlUdkpacDB5UG5uV3A4NytVbnZrd29aTVhZa21paDRNSkVqT2d6elhKQ1pIMEFKV2VqY25jNE5Jd2QrV0VuZkdvTG5yV0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3NjUxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZWZTeFRHVVBMMlJFSXVFeUk0SllYQkJ6c3N1N0VKQ3ZpYVEwOVQ0V0VBdllBcEJFK1N1cHl6MjNmMXFsYW5nVi9QU1paSEtkM0NQcGt2Y3YxS3hMQ2c9PQo="
     }
   }
 }
