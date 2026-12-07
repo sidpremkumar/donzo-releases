@@ -1,11 +1,11 @@
 {
-  "version": "1.0.157",
-  "notes": "- Dock: the glow on running apps is much subtler",
-  "pub_date": "2026-12-07T13:06:23Z",
+  "version": "1.0.159",
+  "notes": "- iMessage: contact names and photos resolve instantly from an in-memory contacts index\n- Notch chat: the input is one line by default and grows with Shift+Enter\n- Calendar widget: day numbers back to the regular font",
+  "pub_date": "2026-12-07T13:24:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.157/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhRY0MwYlFGL01TcGwxWDlyazFUNGk4Y1ZxTEhEVzQwY2p4L0ZMYzM2ZnBYbldPcXFuMm9LMC9PR3BHMWx4a3lVOFlhWHRrYVFxTjVDUTRNb05mTWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ4Nzc2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMW9zbGtncnliWlVRN2E4c21GV1JQZTNhL3lqY3JZT0ZwcVVpdXRaZjRmNUQ5MkhMeEIzc25oYzI4UjhNNWtZOUxxRFNITHQ0UWdRWk4wdk9RNjFWQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.159/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZkdjRhWlA5M0tkV2h1ODYwaHBibVdQcE8rcW9lRk9LSGQ1c1UySVBZbGRFcG1YSWkwOS9LMlQ2NDl1SzJCaUl4WXVkSXJjK1VUUWNoV0tBUDhVL2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ5ODcwCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYkFjRDNNYzdzMGNUSVc1VWdjbW1DMGtFRGxtbnd3Rk5kNkpJdnNBQ3FMNnlGMXlHSlpHam5PMGpVb1lxKytucEl0a2luc1BDUFBRVm5FeU9FekxBRHc9PQo="
     }
   }
 }
