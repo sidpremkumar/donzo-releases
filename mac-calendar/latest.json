@@ -1,11 +1,11 @@
 {
-  "version": "1.0.151",
-  "notes": "- fix(shell): tab tags as computed statics (generic types can't hold stored ones)\n- feat(finance): iPhone tabs like the Mac; rent out of daily spend; heal duplicate txns",
-  "pub_date": "2026-12-06T13:27:01Z",
+  "version": "1.0.164",
+  "notes": "- feat(chat): auto effort routes each message to Flash or Neon; simple actions skip the second round\n- fix(telemetry): stop logging the benign ResizeObserver loop notice as a fault",
+  "pub_date": "2026-12-07T15:26:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.151/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZSSHFNVDVmeVJWSzlyRTlmRDBTRGxicEg2eVp6NlcxMVZrYk1ZanpCK3BEOUV0endaYTl1OGovbWNWQWxhWmxqd2FkTHVNRnYyd1czZlpxQjZaaWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTYzNTk0CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnltaC9Rb1pySmVhQmV3YTNuWm8xOTdIeWtuRnJTaXVsZHBSbnNoQzdTMUE1V1JIWWl3TWFKR1RidkdIVFhEN1o0VStkT01pbVcxTTMzVVM4aS93Y0RBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.164/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZQYTIybzMzNFk2ZVZpYnZ6OHdmekVnWHdYUXpua2tDUS93UlpBSTJSQ1YrZUxkS2swdnJ4ODc3OE4wc0s4c1h5LzdmRFdTY1Q3dnVWbFJvdnhYY1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU3MTE4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnU2KzYveWluU0hxUm9yR1AzVysxU3M4Wmg0Z0tnNTRHVW9RVTlRVkYrbzcvaVpMOURxcjFsNmRxRGJ3Vy9ZZXBNcGZGRjh3STVZZlpNN29Nd0J4VUFRPT0K"
     }
   }
 }
