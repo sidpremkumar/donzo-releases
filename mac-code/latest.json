@@ -1,11 +1,11 @@
 {
-  "version": "1.0.170",
-  "notes": "- fix(calendar): keep the macOS Calendar toggle on this Mac\n- feat(calendar): read + write macOS Calendar accounts through EventKit\n- Connect a Linear workspace to a company from the app\n- feat(dock): Size is a slider (50–100%), not three presets\n- feat(dock): Size setting (Large / Medium / Small)",
-  "pub_date": "2026-12-08T00:56:40Z",
+  "version": "1.0.174",
+  "notes": "- ci: ship macOS from the build Mac's self-hosted runner on every push to master\n- fix(notch): the bar and split pills take a dark palette's colour\n- fix(notch): the expanded panel is filled with the palette colour\n- fix(notch): the notch palette themes every page and the nav band\n- fix(settings): show the Calendar section in the Tasks app too",
+  "pub_date": "2026-12-08T14:52:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.170/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamV0a1RWZ2t4U3pKc2t2Und3U3RhWTBxeU1TR2UvcGVSNDJaWmVVNWl5MGVMVXRsazlTSUtoSGZWQXpRL0FtN0l6Y3VidlNpUmFLaXgrU29lVTNhUWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMzc1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMm5Vd2QzU01kRE9RYUFrTzdHQnJEYmlKVTd3bWZHVXhPZHFGUFF3NmFCeHpTVE5FZmk1US9VWG01YytrTGhkQi9tcGJRSGp3SHdwS29CNTh1NjU5RHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.174/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRNaUFqMW0vRDh0eXM2alJ1d1I3Q1pRREdkV3VtUjk3S0h2eklwdVl5YmhwV2EyaHNCdUxBa3hONmtHSk4wcTVHbTdnTlVOZHR0NmVKZVFlc1EyVGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTE0CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ0xTQUZMZmcwUU4vM1lTM1creGJ5VTVrVmlIWWJGZC9lSkRCRnkyZm9rdVRsM2dmVE5BaEkyN2tNcDY5NEdCbCs3b3BTR3FFbmVDcVM4QSs1bHptQUE9PQo="
     }
   }
 }
