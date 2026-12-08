@@ -1,11 +1,11 @@
 {
-  "version": "1.0.179",
-  "notes": "- feat(finance): weekly money summary next to the morning digest",
-  "pub_date": "2026-12-08T16:39:27Z",
+  "version": "1.0.181",
+  "notes": "- feat(finance): weekly money gets an AI explainer and collapsible sections",
+  "pub_date": "2026-12-08T17:09:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.179/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg5RUlDOEFtRCt6aG9RVmQ1TlllVDAyZnc2VTlwTm8rTkovWi9hZ3JVUk5EUG5WdjRCbWpzTml4NEh4aTRZM1hPTFM0Yi9QejhRVmZqSXErVnlkMmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ3OTU5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdlQ0Q1lVc0RPRVVES1lUejJrRFJMM0gxWk9lcE81SlR0Y3diVDJMcHBXMDVBSDF3eG9WL3htTlRYZkFSSlJLZExXNW0wOWdYWXJBMFpVT2dOWjZuQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.181/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamF6MU44SU4yenNObDg0NWVyOVAyWWRLWWVoZE5PNHRjdDNwYThsZEwzZzZBV2xPYzF2Zk5VREFrQjBxQk5tVmNWbDNXOHRweEZmbm5rSVVGSldGU0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5Nzg3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVWJHamN6R1VXUUduVUpoTzJicnFiL2FuWDlnTk9zUzRRbTNZTkZFcEtKdlRuM2VEMWQ2VmRSTm82VldGVng1TWhmVVQrVklBL3U0cjNWSTJRMHdvQkE9PQo="
     }
   }
 }
