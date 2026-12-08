@@ -1,11 +1,11 @@
 {
-  "version": "1.0.167",
-  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
-  "pub_date": "2026-12-07T16:02:34Z",
+  "version": "1.0.170",
+  "notes": "- fix(calendar): keep the macOS Calendar toggle on this Mac\n- feat(calendar): read + write macOS Calendar accounts through EventKit\n- Connect a Linear workspace to a company from the app\n- feat(dock): Size is a slider (50–100%), not three presets\n- feat(dock): Size setting (Large / Medium / Small)",
+  "pub_date": "2026-12-08T00:56:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallYZEZNN3FsMFhuVzRtWno1QnlPaEdvdy9SN3pUeHZKb0grM0kzL3p1N2ZuRi9rR1poN3NMQS9ISWl0YWVqd2FlQm5lak5acHp5UTdLbytkRGEvZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzE1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL1VrQjl1cVg2RUpMZUlwWDdNMHFNK292ZlBEdTVlb1BCRnpVWmUxeUtSZmNjUHJWdkFXRXB4SkxhQjJWaFBtZXc3ODA2Zmw5ZHk0cGl1elFpTUltQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.170/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalMybTdiY0FsUThhaUdhVGV4VWhrQXJ4QUp6U3VETm9wME0rbWtLT3QvRktxT1JQZ3NmcHcyNEFhbzhtQ1JjQ0Z2cXlYVGN6dktZeFVUeWN2Zkw4RkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMzc3CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeGtudXlTR0JRT2lXUW1LUTJFN0JITUMrdUFkTGhBcjF4OTNscWNhY21VWlVzTXRzY3dYYWNQaVgyTXozbW5CM1VzRHZ6N2plSEJ5UlZnL2x3MjlqRGc9PQo="
     }
   }
 }
