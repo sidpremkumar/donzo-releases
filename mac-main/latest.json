@@ -1,11 +1,11 @@
 {
-  "version": "1.0.169",
-  "notes": "- Pet: a tired dog takes a nap instead of looking sad",
-  "pub_date": "2026-12-07T22:32:55Z",
+  "version": "1.0.170",
+  "notes": "- fix(calendar): keep the macOS Calendar toggle on this Mac\n- feat(calendar): read + write macOS Calendar accounts through EventKit\n- Connect a Linear workspace to a company from the app\n- feat(dock): Size is a slider (50–100%), not three presets\n- feat(dock): Size setting (Large / Medium / Small)",
+  "pub_date": "2026-12-08T00:56:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.169/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRXTitNZm9uSnZtRXlpTGxpZndNWHM0MXBjZ0NVdmYzNVlHcDU5UWRZK25YUjB5WGRZYTZKU0haY09vUFRsVjFHSkhKY1RIbjZOMk9vVkdZT1MyZkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjgyNzY4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR1dZMHJXNFpHZS9PNnhOZE1Wd0hpdmYydlBHSTUvS0xrNzhRNXZPdUNWTVdMTFdzdVdqN0JncVZaczBKeCtvUDdsZi9wU1FSaDBLVHRBNmhHZ3k1QlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.170/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRHSnU2OHBNWUlaSWZzb0N1cklvR0VLSzdGeXV1MDBjUTg2WlJadDJVeGREUkNzNXZ3WXJWZWU3RW1xQ0dSRjQveXRWeFFESDNYckhNaE5oRVhDV1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMzY3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRk8reGdVNmVWS0J3UEltdkt3SkJac0FPcVdFbXhFS1JpbzEvaUxKa3l4bzJtTmJtNkl5NlNKS21JK1RwdWt4L2M3bldpclcxYjBFS0R1aHU0RWVJQnc9PQo="
     }
   }
 }
