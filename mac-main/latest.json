@@ -1,11 +1,11 @@
 {
-  "version": "1.0.176",
-  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
-  "pub_date": "2026-12-08T15:16:24Z",
+  "version": "1.0.178",
+  "notes": "- notch iMessage: show the sender's shared photo, wrap long messages\n- ci: checkout@v7 (Node 24) and drop a stray worktree gitlink\n- ci: runner ships don't fail when a newer push lands mid-run",
+  "pub_date": "2026-12-08T16:25:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZOUjJCbzhLZzZLM3AvZWsxRCswTVpXSzJ1V2xNT0EwSkFjL0JmMS9aVE9GdzhubHJmaFV0NXpWTVVmZ3pWZm5nUm51bjY1Qm9PNjVkR211bWFGWEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTU0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUHFnVitHSFFhM282S0NjQU5uMGNZUUh0bEx4Z2dER2J0WTR1a1pCR25DYWFHRnNwZXBpY2svTWZyUVBOSjBqaGRFS0pNTUNJT0MzMXo4djhoSG0wRHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.178/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalk3cnNpUDVqYUpYOFZyUEVFelMzOE9kYnJSNk1UaHhBMnp5ZGQvUktoSTBwNzZJY0NEMFJsWFY2VmpuQnQ4Z3NFRXBjSmpsT0ZVK1U4VjVrZWlrb2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ3MTQ3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbDdjWFFmU256MHhtb1pOa3F4ZTlEL2IrWGxCSi9pSGk5Y2RlN0t6MjJQRkpBUVVLWWZZK2Y2SGlFRHk1QVJ4T1F3Qnh6bjJQSFZTUXlLNlhPR3ZBRFE9PQo="
     }
   }
 }
