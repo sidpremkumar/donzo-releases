@@ -1,11 +1,11 @@
 {
-  "version": "1.0.175",
-  "notes": "- ci: ship only what changed since the last ship; tell agents that merging to master releases\n- fix(mail): saved drafts can be edited and sent from the Mac thread view",
-  "pub_date": "2026-12-08T15:04:08Z",
+  "version": "1.0.176",
+  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
+  "pub_date": "2026-12-08T15:16:24Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.175/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalljMDV2dHlMUksvZVVBVjNNL3JORGZMMzM5eHB2akVNODZpZlRCM0RyRGtITDZuaHpaOERndzZwckJ5OHQyQXpZdEhhSloxU3BxT0hxVVZNZTJXekFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMjI5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL0pWeGxrOVdVN0VPekZaZEFWNE0vemRsSzBtWWxBeGY3eDBIWlkvVVkvRmhmNDV6VzlMNjZxbWF6ak1Uc0RNS0IwYmtXSG1RL3ozU2xseFdmR0MvQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQwTVd0SFEwMjZ6Q1QvR2dYbTRENFFFRmcxM2t5SS9EWjN6SGZhdlN6aU53eVVsNzlTQUZpRC9SZXU1V2FTY2pxS2hjVUU0czB0WkVNaklxNlhEa1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTY0CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRkgrUUJHZ2RFQzNoelB4RWhWTVpneFAvZVFPTmEvWGJ4NytDeHAxTThHekoxa2ZBbDEyZ1ZEYmpMSVRJa2s4WGdCUzJQUUdJRFFNampUVXYxZFNMRGc9PQo="
     }
   }
 }
