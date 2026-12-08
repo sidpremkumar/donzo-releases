@@ -1,11 +1,11 @@
 {
-  "version": "1.0.176",
-  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
-  "pub_date": "2026-12-08T15:16:24Z",
+  "version": "1.0.183",
+  "notes": "- feat(code): pick which review bots batch into the copy-prompt chip",
+  "pub_date": "2026-12-08T17:18:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalYzN3NVSEZMaDJnMDdhdVM2ZjA5eFJodWtBeXVOREQ1cWtZaTJMcnA1TVU2NllZQjhIU2VFU1lmT2NlQmxEL04xdUVhb1JTL2VkZzhxdm1ETHhKM1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTYxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTGVwWE9xV3pkcndueXBlKzhIQ2Z1RXNSWkpvVFJoTkM0OXlBalB2b0FHV0VHdnQ3M0N5SFJjSFhReHFOWDJhMjJhemdqUXVkcHlyMGlSaXM0SnB6RHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.183/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamN1cXk3bm9ENWhMYVR4Z25ZUE5oWkFTZnZMd0EySVBzbll1TmZOQXZHOHNpYmlRZ013RW1uQXZjTldOY25peXR1eXpYcCtldkc3RmVRSlkvVnpkbVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUwMjkxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTnVaTjZQV3NZNlpsaFpDSm4zeElJM2hqbWFyZEl3VUVXTDRISDdTYXloYTlQU3hLZkVybzUwSHBFb2YyZnFxRmxvVTAyWFRSMG5EemhscWFZaGtNQmc9PQo="
     }
   }
 }
