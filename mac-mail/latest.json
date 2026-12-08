@@ -1,11 +1,11 @@
 {
-  "version": "1.0.167",
-  "notes": "- fix(notch): don't pop important mail that was already read elsewhere",
-  "pub_date": "2026-12-07T16:02:34Z",
+  "version": "1.0.170",
+  "notes": "- fix(calendar): keep the macOS Calendar toggle on this Mac\n- feat(calendar): read + write macOS Calendar accounts through EventKit\n- Connect a Linear workspace to a company from the app\n- feat(dock): Size is a slider (50–100%), not three presets\n- feat(dock): Size setting (Large / Medium / Small)",
+  "pub_date": "2026-12-08T00:56:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.167/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpFMXhPN1NyYURDekVoci9QcFg2Y203QXQrZGgrdkhWQTJLejdTaFhQaXBNb2c2UDlmbWZyeWFDS1JISU5EL2RWL0paeTc4bi93eTkydkg1aTlmSmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjU5MzA4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdlQzYjZjNHdlbWNwdkxFSmJ1WXFEcFY3dUhYSDRQdDZ1S3pHbXUvRTZYR09nVktva3Z1SFhtSS8xMkczcFJHSTN1VWNzaDlJaHZJc1JVbHFKZXZJREE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.170/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamM0NTRxRGpkM0JOYUs1MDA1dzNEWHMyK2lOa1BrR3NEaDhQdW1XWmhqa3ZCeWo0YnVCZ3pHSGc4TnpCUG5JUWJCOHdQTnp1WWF3aG1aUWZSRk1SNndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkxMzcwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQjB2RkJ6Zkc4SW9rMUdtVllFZlpXYW51eXRvZVE2czdpSEpYamtVSm5RTzFCL2xkYzd0UmhpemRhVTl3ZDNCVWFlWloxU0M4TUlSK00vVk1USlN5QXc9PQo="
     }
   }
 }
