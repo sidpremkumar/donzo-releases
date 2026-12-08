@@ -1,11 +1,11 @@
 {
-  "version": "1.0.174",
-  "notes": "- ci: ship macOS from the build Mac's self-hosted runner on every push to master\n- fix(notch): the bar and split pills take a dark palette's colour\n- fix(notch): the expanded panel is filled with the palette colour\n- fix(notch): the notch palette themes every page and the nav band\n- fix(settings): show the Calendar section in the Tasks app too",
-  "pub_date": "2026-12-08T14:52:17Z",
+  "version": "1.0.175",
+  "notes": "- ci: ship only what changed since the last ship; tell agents that merging to master releases\n- fix(mail): saved drafts can be edited and sent from the Mac thread view",
+  "pub_date": "2026-12-08T15:04:08Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.174/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRNaUFqMW0vRDh0eXM2alJ1d1I3Q1pRREdkV3VtUjk3S0h2eklwdVl5YmhwV2EyaHNCdUxBa3hONmtHSk4wcTVHbTdnTlVOZHR0NmVKZVFlc1EyVGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTE0CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ0xTQUZMZmcwUU4vM1lTM1creGJ5VTVrVmlIWWJGZC9lSkRCRnkyZm9rdVRsM2dmVE5BaEkyN2tNcDY5NEdCbCs3b3BTR3FFbmVDcVM4QSs1bHptQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.175/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpzMHFzSkJzNWJIallJZ2YzaDY1aGpKdTJ0Z1RIbUYway93QVFmNlhZb0dmK1J3SGxqbGZzMmRHYXVtVWV0aTdCdlNQZ2wzUGV5SlV6SExKUDZGWkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMjI2CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKK1lvL2hRbEFzYlE0NUVSYkJISFVxdFNzQW1YeWczTzJLMXRQWHEycXVTd1l3ek84V2lNOXdvSXJ5eGhTbG1kMWdDcm9leDdaMTFMcjlXSVpjbTE0QXc9PQo="
     }
   }
 }
