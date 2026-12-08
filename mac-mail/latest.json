@@ -1,11 +1,11 @@
 {
-  "version": "1.0.176",
-  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
-  "pub_date": "2026-12-08T15:16:24Z",
+  "version": "1.0.187",
+  "notes": "- fix(mail): stop responsive templates squashing logos in narrow panes",
+  "pub_date": "2026-12-08T22:02:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalllQmVkMkdxTTdQVGJvRFRVRUlGYkVnUHZUd2F3TnBvR1NvMnZkaEhxcVh2Wm9sRWZwdk9MVnBpd0dSaVlFcmVHU3cvSllKVWtHaEF1emN6Qmo3aEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTU2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeFlxZkZZZk11L1BmMGNWVVpicnlKZmNQTnh6QThlQkRMUmxRNlVVRFVZQ2M5UFVocjFyZHUzV01UMmJVbjVZWURKVWx4eFJLZTFYY2xiM3ZsK3NSRFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.187/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJwLzN5cU5pK1JHMFJ6TWJaNUxCZEljOVpVa2hxUlpTSWZLemJ1Z1N5dDNiOVQwV0JHS0R6b0pmTHJxWUJoQjQyS0h5YkVpVms1elY5VWx5d1VOUUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY3MzM4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUG9xOEVxN29aUFNDd0RWRVNnZ0JUaHJXREVqb1pUanlhcWdhVDI5cXBaZVp3TzIxT2hWYjVpMnh0K1o3T1lPcWQwdVNSak1hTDBEakp4dUhtdTRlQ0E9PQo="
     }
   }
 }
