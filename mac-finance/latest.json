@@ -1,11 +1,11 @@
 {
-  "version": "1.0.191",
-  "notes": "- fix(mail): let the agent and mail alerts read HTML-only emails",
-  "pub_date": "2026-12-09T14:49:39Z",
+  "version": "1.0.197",
+  "notes": "- fix(dock): the band above the bar passes clicks through until you touch it",
+  "pub_date": "2026-12-09T22:48:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.191/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallqaWJjbHk4ZnZ3Y2lMQnN4b1EwbW5LbEhGbGxMS0FZaVJpL2RSMFYwSHFleXhBbUV2WXpKQ3dxSHEvcms4a2dGckpiM3NTTkVFNnQ3M2tQRE1OV2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3NzU3CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZWdFZ0tOMmRiOVFtQzgzLy9JL1U3RDRpSHNTMVRsaTZVaTR1QnF6bUNXK0FVOWtNYzBMZzRqSzkzVVNZejh3UWRhV3NuVi82RldZUjIxT2ZwSEhrQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.197/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalIzbHJnOWV0dVg4TDc5VlpTc0dQRXoydnlyRGtETDNySVFCejZzZnNGMnBiZ1FtRjVUU2s1NEhVVDQveHE1Z1FUSWRxeDF2bk5qL1dLVXRRUVhuVUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2NTIwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKamdPY3Bsa0xzMHVQaXpTNkp2VG1HT0RNRjRwMkh6YkVQR20raCtWZTdjQi9hY1A0Rm9DSDkxaUVkTW56NmRLcXlya2FkYzdDeGJpVlkwU3I2L0JORGc9PQo="
     }
   }
 }
