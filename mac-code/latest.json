@@ -1,11 +1,11 @@
 {
-  "version": "1.0.193",
-  "notes": "- feat(code): live PR chats in the sidebar, Settle to clean up, real streaming",
-  "pub_date": "2026-12-09T15:08:49Z",
+  "version": "1.0.194",
+  "notes": "- feat(code): fold long PR comments behind \"Show more\"",
+  "pub_date": "2026-12-09T15:32:07Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.193/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamMxQ3Q2amhrZmZsUjNqVWI3TkZOaXVOdk9NRk51dG43ckZUclRnMkI4UmNSVXNhVExEanpJZ3hOVWk1Vmd0Y1B6OU9BYjlPOHJXRlIwKzdMaDRYQ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI4OTIyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSnRHSXdkSkpDbFE2YS9UVSszZnIrR25FWmRBMUI5dUIrWGVPcERkRWVLcnVIMHJHZnVtR3AvdGduWi9WbjJoU2krTWowZzFydXdDZWpWREtrbGQxRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.194/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJUUTYvMXNEY2VnKzQ3UWRHSmp4NmQrQVhvTnR5R1hseDcwdFpnQWxKZUdwYldaaUpOdXo1cjVGUnZ0RHN3T2dqeElnL2JMNSt6bmlmSmYvY2M4MWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODMwMzIxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVmM1S3B3ZFRyazBqTDN0ckxRa1RZZHhMcWtVTGdmbkQyWlNGUE1WdVdzQ3hKanBEQm9wSmMwa3V4MVlXek9LNjQwVy9wczRMM2JRQ1FpWVhsNTBiQVE9PQo="
     }
   }
 }
