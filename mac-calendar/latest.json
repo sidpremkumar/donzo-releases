@@ -1,11 +1,11 @@
 {
-  "version": "1.0.191",
-  "notes": "- fix(mail): let the agent and mail alerts read HTML-only emails",
-  "pub_date": "2026-12-09T14:49:39Z",
+  "version": "1.0.197",
+  "notes": "- fix(dock): the band above the bar passes clicks through until you touch it",
+  "pub_date": "2026-12-09T22:48:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.191/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalozU2ZZd1hVYnJld1RmQ1ZuNS8xcnpFUzVnRTFPblAzSXY5K0JWOEFtT3JWeHVhUEpOeW16OVVzdjBwczc1VW5WRVFseTdDNjY1VFNvRVpGRVN5ckFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3NzUyCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjA4NkJjQVZPbElIaTZndHRsbkdhNFZPZTRZb3hrQ1l1OFVZNGs2WSsrVkVyRnZIT0tSQkh3SzJhQjdRVXRWME9yUzR3d3lwb2MvY09nK0lOWFZXZUFBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.197/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldQMWJnSHFaNnJnWTRWbU92a2VBL29OYytDQVk2dlZnZXFZVUpUUHFCUzRFTTl0Z1RsSi8rRU5iS0NBRlNTS3N2NFU1M0QvUTVYYzA3ZVo2dUtlb0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2NTE1CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Cmc2M3FMcVo4c3VpbWN6ZG5wZ2dFUXdhQzIvZmhZMmRBaHJFcHh2dkpCYnI2YXlOTWRoY05lTTMxbDZGemJGZnNhd0NYeWQ2enA0UXdBdGNlcEIwM0J3PT0K"
     }
   }
 }
