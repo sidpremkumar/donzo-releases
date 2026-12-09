@@ -1,11 +1,11 @@
 {
-  "version": "1.0.187",
-  "notes": "- fix(mail): stop responsive templates squashing logos in narrow panes",
-  "pub_date": "2026-12-08T22:02:27Z",
+  "version": "1.0.188",
+  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
+  "pub_date": "2026-12-09T14:04:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.187/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJwLzN5cU5pK1JHMFJ6TWJaNUxCZEljOVpVa2hxUlpTSWZLemJ1Z1N5dDNiOVQwV0JHS0R6b0pmTHJxWUJoQjQyS0h5YkVpVms1elY5VWx5d1VOUUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY3MzM4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUG9xOEVxN29aUFNDd0RWRVNnZ0JUaHJXREVqb1pUanlhcWdhVDI5cXBaZVp3TzIxT2hWYjVpMnh0K1o3T1lPcWQwdVNSak1hTDBEakp4dUhtdTRlQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalIybDI4Vjd6anlyYXR2ZWpxaGFTS0xibFRCYkIvM2Qyb0Z6enY1dVdzd2g2b0FIZlB4U1AzZ1V3dk5IV3M0TE1qQ21PdTJjcnpOUVFsdUdWZEpLU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDU1CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM2ora3ltNnhDTno0RTZ5eEdUU2NSbW9hbXZOZDdQWnZwSXVHcmR2Q1cwN2toWGR5dCttVmFjU3ZyVzF3QmdpNFBoWElvcStGL00zbk0vQm1Mc0ZkQ0E9PQo="
     }
   }
 }
