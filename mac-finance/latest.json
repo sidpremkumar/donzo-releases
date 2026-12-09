@@ -1,11 +1,11 @@
 {
-  "version": "1.0.189",
-  "notes": "- perf(code): stop whole-window relayouts; add frame + render telemetry",
-  "pub_date": "2026-12-09T14:31:58Z",
+  "version": "1.0.190",
+  "notes": "- feat(code): SSO-safe PR images, review-bot chip in the list, custom CLI button",
+  "pub_date": "2026-12-09T14:42:08Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.189/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg4alJZQ0hvT1BETGR4MDN3WTRRcTFJZUNCTXR5eWlDMnp1VlkveVptcmduZHVzcnIzRWhITklPOXgrekpwSTZsYnFUaDRFcGJJWmFuc1JFSHFFWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NzAwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVlB2cGFmQWZDQ3N1Zk15QUpndUFTZUhzWEpGUVFtekhzNmZ3dDMwZk83dnBEQUJJcWI1d2RZRTE5c3ZUNExtUUJaTWhSclBuUEpXOXA4SXB0SVhkQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.190/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalUzdFkvM0hSaUJYUDFaM1ZsWU1ObTRNQ3M3NVhiaFhNWUJsNTZFZGpHbVhCQjFyN0ZlTTQ5a3VwZWVnMG9VL2krWVY0UkFaUUtpWUtpcFpDT1ZWZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3MzA4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYUE3MnhBODVab1g1UTRiblo2WHVRNjd1TFVZU1NMYXJBT09jbkxHRjZSbkVTUzVoalNhMGQ4OGtvWDl3VUdDVDFPY09saksxaUxNSGg3czVCeTlXQXc9PQo="
     }
   }
 }
