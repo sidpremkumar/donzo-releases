@@ -1,11 +1,11 @@
 {
-  "version": "1.0.188",
-  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
-  "pub_date": "2026-12-09T14:04:40Z",
+  "version": "1.0.189",
+  "notes": "- perf(code): stop whole-window relayouts; add frame + render telemetry",
+  "pub_date": "2026-12-09T14:31:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNIbUtSaTZmaFozOEp0YithN3RhRW5FY3dYMStRdjMyY3hhZDA0N1dhck9qbEdUQVowZzZPYUYvNDAzeWdlZHRkSmdvQk9vUUp5REMzck9Pa2V0c3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDYwCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ3hxU3V0S09vSUdQbGdzakkyNElxNHNRaWJlZysxdlhJOWFtNUZEOGVOWEkvVXV1ZndpTTdmVGlYRXpycWs5bml5WDRZNTdnTEs3cmkzTmM2dFBaREE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.189/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhDRVAyZ2ZNc0ZMMVZSN3N5MkZYTlppTWYzcEZSQ0J2NW44bG5rU2xHbWlKakI3dXJhTWhoNWVyV3kvMS9wcXRJWGRnYnZBVmtNaElrNXZOdXBnVmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2Njk3CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM0ZOSWhWUFBnOGUxZjhVOHBONGUzRjI4UVpRN0YwakprQ01BNmhEVjRtNEtMZkh6MFRBdVUvS1ZwMXdkaUQ2MS9tdkZzRG5sdGVGekhiRGNDR2RXRHc9PQo="
     }
   }
 }
