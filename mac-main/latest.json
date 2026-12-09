@@ -1,11 +1,11 @@
 {
-  "version": "1.0.186",
-  "notes": "- feat(dock): hover shows the app's name and a soft glow instead of lifting the icon",
-  "pub_date": "2026-12-08T21:52:37Z",
+  "version": "1.0.188",
+  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
+  "pub_date": "2026-12-09T14:04:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.186/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVBY3dDQi9rTjY2N0FlRUpuZ05vR0xPS3BjNWlXT3U2OW1HL25EV21nYkNneEh0L0ZqTXEySENnMjlSc3JRanRWY0szb0NHRTR6ZFBQMzEvRG9jc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY2NzM3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRW5wMThZT3IvMjhxOHdkNW42b0pzUHJkNFdySSsyTzFpZlgrckVmMEl6SXVaaXVsaG1sUGZ2VWR4ekRFMmVGdWNLVTcvMXBKejRvd2hoemtNaExJQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallDcnI5M0V6YTdObTdSMWwzNk9maVZvdlZnNHR3cXNTU1JITE1CSGdIZzFGNmJDTzlkRWwwWFFqdDA0TVN2RFBwODNTN1k0TkE4S1FJbzFDaGttVUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDUzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQkluUFNhNmhoTlFmMERjaGVwWjFmRXpKT1VKQWRWMjFPK2pDd1VYa3pzT0tXY2dHYVZXRmlFTnZZT3ZzaEIzUTZiSUd2TWFtd0RkeTE1L1YwVmIrQ1E9PQo="
     }
   }
 }
