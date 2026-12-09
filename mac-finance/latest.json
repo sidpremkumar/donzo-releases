@@ -1,11 +1,11 @@
 {
-  "version": "1.0.176",
-  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
-  "pub_date": "2026-12-08T15:16:24Z",
+  "version": "1.0.188",
+  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
+  "pub_date": "2026-12-09T14:04:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQwTVd0SFEwMjZ6Q1QvR2dYbTRENFFFRmcxM2t5SS9EWjN6SGZhdlN6aU53eVVsNzlTQUZpRC9SZXU1V2FTY2pxS2hjVUU0czB0WkVNaklxNlhEa1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTY0CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRkgrUUJHZ2RFQzNoelB4RWhWTVpneFAvZVFPTmEvWGJ4NytDeHAxTThHekoxa2ZBbDEyZ1ZEYmpMSVRJa2s4WGdCUzJQUUdJRFFNampUVXYxZFNMRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamM3eDNRWFd0cU1lbFF2U0JHYm5MV00xS3F0d0dwQmRnUlBLNGYrNUoyVFM4bUtDbGhtYnJmK1VobERnVitQZktmY2VWQVZEeVBnSTFPSDdTd0RWbEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDYzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZW5zT1JSS1BTRVliWGdGZmp2Qzc4VWU2c2h2aytHNERpeEhSUFU2OHhlMGhycmROUUZQdW5RbWFFQzU2K29DTmcwemI1aHl2ZHdOUEFZWGx3anlEQnc9PQo="
     }
   }
 }
