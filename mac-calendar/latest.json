@@ -1,11 +1,11 @@
 {
-  "version": "1.0.176",
-  "notes": "- ci: a Ship: commit trailer picks which macOS apps a push rebuilds\n- build: move toolchain from Node 22 to Node 26 LTS",
-  "pub_date": "2026-12-08T15:16:24Z",
+  "version": "1.0.188",
+  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
+  "pub_date": "2026-12-09T14:04:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.176/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFhQVhDdWVvVGMwSTFXcnhBTklJcm8waDJ5cHcvK1Z3d1cydlNKeFV6cXAwb2NpbVVudTNuMnBndDRrNFAwdktqZnEzcG9BbFh3VmN1Z0doWS9yTGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyOTU5CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmNJYStIeUI5UE5ic0NaU2xEWVVHKzg3SGEvNWV3SCt5S3FGVUlSYS9FVUYrellDalEyWUlzVWpXTWMrOVhyZzJjK0huODBuUjlRMjBCRDFzWXJBTURBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZvQlowandYdUl2R3NQeklueGg1TTBJVytQTkNTbjNZWWJxM1hqWVhwQys1SjVvYXNLSGRFVGVKVkJSNjI5UlNaVHpmZnZVaDBHdEN0SFcrdVdRdHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDU4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmErbTJqRitrTkY1TXBQRnozTkFOa05oWFEzeVBneVhiV2k2VEF0NFdtSlkxNmJqa2JXUmQ5UXpDaWNqZHFkWUVjK0lrM0hWVUN0djV3M25leFVETUNnPT0K"
     }
   }
 }
