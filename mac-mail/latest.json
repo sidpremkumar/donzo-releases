@@ -1,11 +1,11 @@
 {
-  "version": "1.0.189",
-  "notes": "- perf(code): stop whole-window relayouts; add frame + render telemetry",
-  "pub_date": "2026-12-09T14:31:58Z",
+  "version": "1.0.190",
+  "notes": "- feat(code): SSO-safe PR images, review-bot chip in the list, custom CLI button",
+  "pub_date": "2026-12-09T14:42:08Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.189/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhZVEUvSHJncDJZRDk2YXB0dDBwSUxpRWgvVC92MHJFWHVyT0l4TnRucmVLdlNOcFZWbW41QndpK3NLT1FSRTkzbW8rc09nQkNYdlpSK1FBTmlDb0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI2NjkyCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNTk0MjRUSE1mNWlRcTFUbndtdFlmRlhoYWJYNDRxZXB6M0t0WURGdjRsb3lSSDBUaG82TUNhSXN6c2lselRTeW5YaDdGV3Z1SExKcnVjU2ltQzZZQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.190/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalErTDkrV1NING5lN0Vsa0NUM1JVb1R1dUJuUGJiOStnNXNxMHZGNS9ucWk5bWhpaWtnYzBocWI4TUFaQi9Qdy9aQUE2MXA1TDJMY284alF0b05vTWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3MzAwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTW04S2lTb1hpTFhmSWpyZ3ZHTnNJcFArZTIxRVhRZDZQMDJ6dW5YazZxWWduamMvU2hDemE1OGUrU3BBdXo4M29WUllNd3BvOFBvWUhjMkduSFdxQWc9PQo="
     }
   }
 }
