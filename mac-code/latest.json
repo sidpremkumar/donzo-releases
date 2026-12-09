@@ -1,11 +1,11 @@
 {
-  "version": "1.0.192",
-  "notes": "- fix(code): drop \"can't change option: zle\" noise from the PR button output",
-  "pub_date": "2026-12-09T15:03:51Z",
+  "version": "1.0.193",
+  "notes": "- feat(code): live PR chats in the sidebar, Settle to clean up, real streaming",
+  "pub_date": "2026-12-09T15:08:49Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.192/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFpM1ZpNGVsWE55V3A3NldiRnVZSFZ4QjV0OW13cHZ6RWZTWFVFZWM4WDBsK3ZvblRrdmFZdzdqekJtM0FSd2owRjg2bzM3cFptREVWU2lCZXphL3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI4NjI0CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQVBKREhGWG1NMTc5Q1gxYzUwMTJlVWhoWU91UFhPRVhBNHZEeHVuS2NWbG85WkVESWRHWmt3K2JhZHFJZ3ZUc2VxUndyR2FZMmJiTXpKY2JGV2lSQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.193/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamMxQ3Q2amhrZmZsUjNqVWI3TkZOaXVOdk9NRk51dG43ckZUclRnMkI4UmNSVXNhVExEanpJZ3hOVWk1Vmd0Y1B6OU9BYjlPOHJXRlIwKzdMaDRYQ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI4OTIyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSnRHSXdkSkpDbFE2YS9UVSszZnIrR25FWmRBMUI5dUIrWGVPcERkRWVLcnVIMHJHZnVtR3AvdGduWi9WbjJoU2krTWowZzFydXdDZWpWREtrbGQxRGc9PQo="
     }
   }
 }
