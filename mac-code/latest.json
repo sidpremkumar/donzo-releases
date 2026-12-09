@@ -1,11 +1,11 @@
 {
-  "version": "1.0.185",
-  "notes": "- feat(code): Review Bots list in Settings → GitHub",
-  "pub_date": "2026-12-08T18:10:37Z",
+  "version": "1.0.188",
+  "notes": "- feat(code): prettier PR descriptions: real tables, images, cleaner lists",
+  "pub_date": "2026-12-09T14:04:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.185/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhMU1I5ak9BTHgxWEdrL1l1RWlBQk56dDBaajBTcVp5QmxOMUpxSWFadjVOT250MnN2ZkY0ODAvWGhJblNCbzl4V1lSVHl3OUVRbmRvY0wwcndwV1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzUzNDI5CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSzVmLzU1KzZLYUNVM25BazBWWG9nT0hITURVS25KWmM5eGppckxLcXZaWVFwTDh4bFJGOWplQ0xLYjZrUGhNZGFiNktTWHFaMW95SVNmUTAyd1pERHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.188/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNIbUtSaTZmaFozOEp0YithN3RhRW5FY3dYMStRdjMyY3hhZDA0N1dhck9qbEdUQVowZzZPYUYvNDAzeWdlZHRkSmdvQk9vUUp5REMzck9Pa2V0c3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI1MDYwCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ3hxU3V0S09vSUdQbGdzakkyNElxNHNRaWJlZysxdlhJOWFtNUZEOGVOWEkvVXV1ZndpTTdmVGlYRXpycWs5bml5WDRZNTdnTEs3cmkzTmM2dFBaREE9PQo="
     }
   }
 }
