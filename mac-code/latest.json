@@ -1,11 +1,11 @@
 {
-  "version": "1.0.190",
-  "notes": "- feat(code): SSO-safe PR images, review-bot chip in the list, custom CLI button",
-  "pub_date": "2026-12-09T14:42:08Z",
+  "version": "1.0.191",
+  "notes": "- fix(mail): let the agent and mail alerts read HTML-only emails",
+  "pub_date": "2026-12-09T14:49:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.190/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalYzSnNYOStUVXlMYmgxSit2b3pVSmNaSldnbm9zVVl4WjY0NmNhc2NiQml0eXEzRENVWDg5c1dYNkdqdERxU2VoVnU1MTF0K0ZoMVhqNWRpQ3EvL0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3MzA1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR01nVGdWZ2pEWGNVaFVRVG9uUUYwamVOaVdzbWwxRTRQd0t1dU9FNGhDZWl4WGtnOXdERWp1TjkxOFN0K05ISVYzbDZTVmExT1Z4U3dQVmlOamNJQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.191/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamM5d2QyMnV4UFh1UncrdmZvbW85ZUFmZXhaVVRzOEt0YkdtcDlONXZUKzNHWm0zRlowZ0FrNXNGQjBmcTUwZFM2K2p1Y0V2R3FjS0NlcUExMG1URGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODI3NzU1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdENxa202eEJhazVjbTBCSGhhSG1ITy9DeTN6bTNzbjFrakdITlFIWUllOXhNa1h6SlRjdGVBdDlOR1dqeFl3UTN1KzJnM2VYZm85TGEyM3k3SmJuQ2c9PQo="
     }
   }
 }
