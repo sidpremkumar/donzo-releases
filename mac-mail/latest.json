@@ -1,11 +1,11 @@
 {
-  "version": "1.0.197",
-  "notes": "- fix(dock): the band above the bar passes clicks through until you touch it",
-  "pub_date": "2026-12-09T22:48:59Z",
+  "version": "1.0.199",
+  "notes": "- feat(calendar): optional guests everywhere; agent skips the card on clear asks",
+  "pub_date": "2026-12-10T02:26:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.197/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRYa0UxM3d1NlowRDYvSlB6ZE1QQjFKSHhyOVgyaVRyVS9BMmgxdWNROGtXSTJnekpnWWlxaWxzZW1pYWZYWkl0KzU2MDluZ1BtZUdta0NDem5OTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2NTEzCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaER5Zk5aMU5UZmd6d2tPMTVrNEVTM0I2RjJRazR3ZXZpUFhjRWcwMmZEVjRid1hqZWlsUXdMYm0yMTU1M2gxeHlkZW8zL3pnWHdTTW01ZDVEcjJ1QkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.199/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZGZy8rdkVjd0dmVHhUQnMxUDBuSDdpUXhwOTM3a2Y0TTFJazRkQTF1WkMyZHNwUW8zRFVHTmMyUWlLWm1Pdi9oZ2dCL3ljTnFBc3FpR0h4Mm5US0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NTA4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKd3dJb2NKWGo5b0pQYmx1Y0NiamEwalRuZ0srUWcxckh4OXEwZEl5ZU9yUTFqY1I1NHdyZFVOWU9WdGdXdjc1cmt4SFc2UlBMcEswNTI1T3NJeXg1Q1E9PQo="
     }
   }
 }
