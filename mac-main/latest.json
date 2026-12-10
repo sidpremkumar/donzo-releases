@@ -1,11 +1,11 @@
 {
-  "version": "1.0.202",
-  "notes": "- feat(window): drag a window to a screen edge to snap it, Windows style",
-  "pub_date": "2026-12-10T12:20:22Z",
+  "version": "1.0.203",
+  "notes": "- fix(launcher): plain \"Open System Settings\" opens the app instead of nothing",
+  "pub_date": "2026-12-10T15:28:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.202/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRoYTFvaVNiV2M5Slp5QU1TTjRMQ2pNL0N0ODNxYzg5Q2JQdkdhcEZDaHlQUEVVYjg4bmlhTzdJRDU1TXJ1VzV6RGRhUWlWZk53VFFvZzdMU3lhL1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA1MjEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQmc1dUN5S2hqSytELzFuU1JwM1cxaHh3M1haNnlyUTJ2aCtEVkQzdXVPSGp3ZXNha1IyVVFsQitlZXdyNmdBd3k4SDAwZlNyaUd1eFNZckNDblhrQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.203/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZxKzBoUml1dTNTVThnbC9GbFpDTmk3WjF6YkF4YmxHZDhybEcyRWRMQ3hNalltT241ZUtTek1ET0pTamhrZS9MTlh2dGdwRGNldVpCMWl2ei9zWlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE2NTA0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQUNyb1NxSmZpa0JrUHJCa0NJTGtyblpLQzlCV1Z2VUNJR3ZXUnNUZTBWTXU5UVBEai94Y1ZLRFU0YjRFRDR5Si81bDVvZFRNTnFaeFp2VGVGcHhYQ2c9PQo="
     }
   }
 }
