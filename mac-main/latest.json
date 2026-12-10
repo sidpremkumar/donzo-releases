@@ -1,11 +1,11 @@
 {
-  "version": "1.0.199",
-  "notes": "- feat(calendar): optional guests everywhere; agent skips the card on clear asks",
-  "pub_date": "2026-12-10T02:26:28Z",
+  "version": "1.0.201",
+  "notes": "- fix(launcher): ⌃⌘Space no longer pops the Tasks window up behind the emoji grid",
+  "pub_date": "2026-12-10T11:57:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.199/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhoanRkYW1LSlcyY0lFZjQ4WmRjeUVnYTZaRVdEMm5MRlJsQVpxdEIwOTF3ZnZRWkpDRFBXeTRyeDgwbWdoYnhvTEZGRHM0QnBVeXJBUFVMb0FHdUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NTA2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYnNxaVpUUTg4NFNHdExzWWpSUzYxV0FwNDJEMnRIcFdJZFpCZGY1YzAzZmgwV2QzeXdOUjl4UExucWdEUHZMNU5oMUtwaTBhMDVqeTNUR2VIODB0QVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.201/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJVQ0JsUTd3WE5RUmdMTFo5Z2l2T293WFJxZEhJNXJQM2JUMnlOUkZiM09ZRkJSWmdkSG8yUWpVYWRPV2N1V1M1U09TYW5tZ29SN0lRaks4OXA0eEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzODY0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVlNjeXRucnRtMEpKVWZBNkV3SmZmZTNiRzRqUWhLYmJSQ2hrS2JXZFVTUGxhNXdFK0F0TWJSV1JDaGVnOG9yc1RJVmlUOWJUdWlGNEM2dEw4dXBSQXc9PQo="
     }
   }
 }
