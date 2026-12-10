@@ -1,11 +1,11 @@
 {
-  "version": "1.0.198",
-  "notes": "- fix(imessage): late 👍 / \"yes\" still approves; optional guests on invites",
-  "pub_date": "2026-12-10T02:07:40Z",
+  "version": "1.0.199",
+  "notes": "- feat(calendar): optional guests everywhere; agent skips the card on clear asks",
+  "pub_date": "2026-12-10T02:26:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.198/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVsZGcwbDEvSlFWZnJTK0RGOEtFRWliYUVnOHdpSE1rclhLdEp5Sjd3VUozaFNWVzQzdVRjM0YrbmZZVk1Yb3FjS25EenNaZlgxbVc5STdjL0c0L0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY4NDQ5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRkU4TzlWRnhGai9xcHJpMk5pU1Frd2xLNkdpWCt2V3RRbW03aFFMMnR5Y1UveU5vL1d6YkZwTzQvV25qZVFyMVdiQmVXVnpGREZGUG1qWmtrNlRRQnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.199/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhoanRkYW1LSlcyY0lFZjQ4WmRjeUVnYTZaRVdEMm5MRlJsQVpxdEIwOTF3ZnZRWkpDRFBXeTRyeDgwbWdoYnhvTEZGRHM0QnBVeXJBUFVMb0FHdUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NTA2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYnNxaVpUUTg4NFNHdExzWWpSUzYxV0FwNDJEMnRIcFdJZFpCZGY1YzAzZmgwV2QzeXdOUjl4UExucWdEUHZMNU5oMUtwaTBhMDVqeTNUR2VIODB0QVE9PQo="
     }
   }
 }
