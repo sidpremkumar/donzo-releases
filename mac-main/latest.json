@@ -1,11 +1,11 @@
 {
-  "version": "1.0.201",
-  "notes": "- fix(launcher): ⌃⌘Space no longer pops the Tasks window up behind the emoji grid",
-  "pub_date": "2026-12-10T11:57:53Z",
+  "version": "1.0.202",
+  "notes": "- feat(window): drag a window to a screen edge to snap it, Windows style",
+  "pub_date": "2026-12-10T12:20:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.201/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJVQ0JsUTd3WE5RUmdMTFo5Z2l2T293WFJxZEhJNXJQM2JUMnlOUkZiM09ZRkJSWmdkSG8yUWpVYWRPV2N1V1M1U09TYW5tZ29SN0lRaks4OXA0eEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzODY0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVlNjeXRucnRtMEpKVWZBNkV3SmZmZTNiRzRqUWhLYmJSQ2hrS2JXZFVTUGxhNXdFK0F0TWJSV1JDaGVnOG9yc1RJVmlUOWJUdWlGNEM2dEw4dXBSQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.202/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRoYTFvaVNiV2M5Slp5QU1TTjRMQ2pNL0N0ODNxYzg5Q2JQdkdhcEZDaHlQUEVVYjg4bmlhTzdJRDU1TXJ1VzV6RGRhUWlWZk53VFFvZzdMU3lhL1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA1MjEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQmc1dUN5S2hqSytELzFuU1JwM1cxaHh3M1haNnlyUTJ2aCtEVkQzdXVPSGp3ZXNha1IyVVFsQitlZXdyNmdBd3k4SDAwZlNyaUd1eFNZckNDblhrQmc9PQo="
     }
   }
 }
