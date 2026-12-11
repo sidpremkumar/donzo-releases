@@ -1,11 +1,11 @@
 {
-  "version": "1.0.210",
-  "notes": "- fix(imessage): one live browser-task card at a time; \"looks good thanks\" approves",
-  "pub_date": "2026-12-11T16:25:42Z",
+  "version": "1.0.211",
+  "notes": "- fix(imessage): a late OK on a web checkout reopens it instead of dead-ending",
+  "pub_date": "2026-12-11T17:14:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.210/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpZT3krc1dsYkVPNlA5d0ZhVEkwUW9ianBMaWlBMXFXWnFDNGtWWVgrMnJ3L3pMNHVLODhuMktSdUY5RW8yZmsyQUdOaElrNVJ3VjdlbVl1K21aK3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2MzMyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTFpOYVE4bndZd3FuZVBCSzFkU3JONFJkTTRWdDNDUGpTUnhWaGVPbEtWQTU2UnVDUzQ1aE05amFRNmlwRVpBZnpVYzRFZFZMV0J5WFFYa1cvMmdmQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.211/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRZbm04Tis5VE5BbUJPa1kvMnk0T2l6N1hIQVJScWpXWDFYYlBFVnVwd2tWT3lSeTRHUXNpcEg1Vi81QURyNXhJQzAzVUF6YXI0WUoxRS9iMjMxNEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA5MjQ2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdjlRZGNPeFc2QUNiMWsreXdwRUFTQ21xN1k2elZZNHgrNU1ZclEreWgxdDI4Q1hrSUxXZklmRTk1R0VCRTRjaEhMdHBFcURNaUtVYWJKcGRXcmZvQ1E9PQo="
     }
   }
 }
