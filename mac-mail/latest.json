@@ -1,11 +1,11 @@
 {
-  "version": "1.0.199",
-  "notes": "- feat(calendar): optional guests everywhere; agent skips the card on clear asks",
-  "pub_date": "2026-12-10T02:26:28Z",
+  "version": "1.0.205",
+  "notes": "- feat(notch): Temperature setting (°C / °F)",
+  "pub_date": "2026-12-11T04:59:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.199/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZGZy8rdkVjd0dmVHhUQnMxUDBuSDdpUXhwOTM3a2Y0TTFJazRkQTF1WkMyZHNwUW8zRFVHTmMyUWlLWm1Pdi9oZ2dCL3ljTnFBc3FpR0h4Mm5US0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NTA4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKd3dJb2NKWGo5b0pQYmx1Y0NiamEwalRuZ0srUWcxckh4OXEwZEl5ZU9yUTFqY1I1NHdyZFVOWU9WdGdXdjc1cmt4SFc2UlBMcEswNTI1T3NJeXg1Q1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpwOUxoRU1aZHcyMEc3aHBDTG04YVRNMGlNWGxEVXF4dnRNMHJVQkUwSzBTUkZFSTY4bFJMaEc5YkEyOTVudmhDTFprVzJEd1d0bUlVRU05b2g1WEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTAwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQ1FsSDAwN3FUZWFhZFcrTlBFQlh2WTlCUHJjNGJxVVIzMFJ0RC82K3MrR1QvMTFmbUVzZE5FWU8xVmN6bFhyejVhOFZ3eCtpRlRnb2VVREFnUXI0Qnc9PQo="
     }
   }
 }
