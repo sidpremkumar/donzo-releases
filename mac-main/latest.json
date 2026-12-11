@@ -1,11 +1,11 @@
 {
-  "version": "1.0.211",
-  "notes": "- fix(imessage): a late OK on a web checkout reopens it instead of dead-ending",
-  "pub_date": "2026-12-11T17:14:15Z",
+  "version": "1.0.212",
+  "notes": "- fix(calendar): day separators drawn on every column and through the all-day row",
+  "pub_date": "2026-12-11T20:33:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.211/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRZbm04Tis5VE5BbUJPa1kvMnk0T2l6N1hIQVJScWpXWDFYYlBFVnVwd2tWT3lSeTRHUXNpcEg1Vi81QURyNXhJQzAzVUF6YXI0WUoxRS9iMjMxNEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA5MjQ2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdjlRZGNPeFc2QUNiMWsreXdwRUFTQ21xN1k2elZZNHgrNU1ZclEreWgxdDI4Q1hrSUxXZklmRTk1R0VCRTRjaEhMdHBFcURNaUtVYWJKcGRXcmZvQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.212/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpVSnBWMGxmekwwTkpzUVA0cXhaeFdTWFhJZEM2aHR6aHJRNXFQblR5ZGZVZHVEKzNpVm5tR2RTMjJQWFM2M3FMRW5VdG9XUVRadlIzU0N2N3JOVHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxMTc5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcndOaTd5VHJkankrTE5YQ25xNHZpc1h1cUlRSStwdU13ZWs5cUhCTzR5SjdZbmlycXZad2hPb0lSVDEvQmF4eTJ4cDk3MHZiblJuN0xxdndST3k5Q0E9PQo="
     }
   }
 }
