@@ -1,11 +1,11 @@
 {
-  "version": "1.0.205",
-  "notes": "- feat(notch): Temperature setting (°C / °F)",
-  "pub_date": "2026-12-11T04:59:00Z",
+  "version": "1.0.212",
+  "notes": "- fix(calendar): day separators drawn on every column and through the all-day row",
+  "pub_date": "2026-12-11T20:33:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpRSGRmR3Q4Um5kMlJvY2JoWlRVdWdVdG8yTFlwTmpDajVCUFAzaXNVMjZnK3cvT1ZaWThlcmN6M2lHRjBIVktxTUROMmdSOThTR0VVSU9iMG15MVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTAzCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Cmt5UXVtRUErV0o3V1V1ZzlLa0Nla2xqdVljREl1WTlFczBGSldTR1NxT2VEb0hnWVV3cklydkhLTGt4cGlHdWZ3T0ZBelhYbWZuNndGYW9QR3B1aUFBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.212/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNPdEkvMW1BVE04UlJjR3FQMmtqS0s2cy9GVDlSTDJHMFJMTGVEajdNUkhmRnRMZTJaTDZlVHR5eVJTZHowU3NpR2M4ZUJoRzcyNWh4cmV0elNaV0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxMTgyCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmxnOGN6eXk4T01aL1RDREY2Ujh2c3JEM201VUx2ek1FcVVYREF5alZGOXFOVzNaUkgvckQwZ2xxQUJRVCt4V0NvVzZId0lOcnVJRTlJUHVLR29leURnPT0K"
     }
   }
 }
