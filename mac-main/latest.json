@@ -1,11 +1,11 @@
 {
-  "version": "1.0.206",
-  "notes": "- feat(launcher): find any Linear ticket by its id",
-  "pub_date": "2026-12-11T12:56:00Z",
+  "version": "1.0.207",
+  "notes": "- fix(imessage): host secrets no longer prompt for the keychain and freeze the app",
+  "pub_date": "2026-12-11T14:09:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.206/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNDWitrYy93MUt6NWovem0vOEFXa1JrSTBSTU5GWmJNS0h6MzBwcURNZGZMZEpENEFOanY3eHlPOFlxM1EvVWFZbmVMc1FoWXhjSEYyZUI1MmU4SHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzNzUxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWTl3WkJpWXRDdW5mOFJlNVdnSHprRUoydUpOMHFDN21icnQ4ZGI4bzhhTGpQVHhGbkxzUUJpU1NRYzRScm5CZUx0RUpPWWs1RHdGOTZNMlRJa2RrQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.207/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalc1OTltV05XeFUyc2E3V1M0M3VkcVdMcC9YUzNibzRQbXNheUNqUmVyekpoUjF1Ykh4Y0RyWHhWRkVBKzNGUUY1a2YvSUp6NERjU0VZOUxmNTlFSUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk4MTg3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYWtxbnVFYVFHZGJhT1crTGp2bTNwRHhIUkhzaXFsN3F4TTR5T1NQMVd3M1FXYTNKZWdhWDkzV0NxUDBjNWZ2QW5vd2xTVkxMSmpBWlVTcVhnTXFlQUE9PQo="
     }
   }
 }
