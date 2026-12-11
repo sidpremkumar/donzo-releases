@@ -1,11 +1,11 @@
 {
-  "version": "1.0.204",
-  "notes": "- fix(window): snapping a Donzo window no longer crashes the app",
-  "pub_date": "2026-12-10T19:56:55Z",
+  "version": "1.0.205",
+  "notes": "- feat(notch): Temperature setting (°C / °F)",
+  "pub_date": "2026-12-11T04:59:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.204/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpacTh4Ky9ZYXB5TStIUmxWeG50eHNrTXlCaFpocWpQNTFuQzlDajVPNStybzZrTHBuSFlnbks2cnV4YVpFUnI0K0IrcmprQTlKTFhHeUtFMmdBdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMyNjA3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdzBGN1BPWEJReTZySWY0M1JNeFFYREQvNmZiNnlnRXBSMy9ybW1KZmVuNEN2NVdzOXJodk1yMEJEU3lLd2poemtaNUVLR1h6V0FyMmp3bHdmaGVJQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamI4TUNGU05XYjZOUVZBZEM4OU1JU3VnK2twTjZ3Y0l5TVhrSGJZbm90bjFJbExDZVJjKzNacE43KzZ5RlduSFgzTGZqWWc2ektzOW5haVhpZG9HdXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MDk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNk95NWE2MDhoM083cGpEblNPUmhnQWpYWDJ3Tm1BSTYrS1NJWGZjSEZ6ZkNPYUZ3czlWaG1RckFCV1I5RFJSZXNScURVZkpzRHRHMDByMk5ZTVAxQ3c9PQo="
     }
   }
 }
