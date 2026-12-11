@@ -1,11 +1,11 @@
 {
-  "version": "1.0.199",
-  "notes": "- feat(calendar): optional guests everywhere; agent skips the card on clear asks",
-  "pub_date": "2026-12-10T02:26:28Z",
+  "version": "1.0.205",
+  "notes": "- feat(notch): Temperature setting (°C / °F)",
+  "pub_date": "2026-12-11T04:59:00Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.199/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQ1NVdmeXJkc0ZUOU1FSnpZK0tISmtLZEpCZmlqSjlRS1NiUWNkTUJUNDVHczJiT1ZHNTNkbitlMTFFb2FVbHpLZ1Z2RzZhRUJHU2RFYjRKRlAwL1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODY5NTEzCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUDZLZTV4c3NIdTNZQ2owcWM3eXA4dC9VQkVmZDZzcjZqTVNia3hzYUYrY1NSYkVKdWxyWHJ3dk1OTm1GSlJ3TWhLaTQ4eFlZa3JiVjZhNlpJNUMwQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJaNGMydkxOZGRZN2tzTk5PMkppekpNWkx6YWFsR0o3YWhEaHk2R1hla0xiOEJiUGFUTmxUbG1WcDFuQkFScmV4aGhxUW0rR3I0ZWdCenAzLzRsVkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTA1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZXpwV01QWFlONnV5NWh0TmlyTVFTRFZLSHRvcCtZcjBPUEdkNmtRMW9KREhTV3BGNmU2dzdYblZ5SlFZMjFyOUlJVTJHbnZER3ZHb2krNzhLNklOQ0E9PQo="
     }
   }
 }
