@@ -1,11 +1,11 @@
 {
-  "version": "1.0.208",
-  "notes": "- fix(window): drag-to-snap follows the window server, not drag events",
-  "pub_date": "2026-12-11T14:35:05Z",
+  "version": "1.0.209",
+  "notes": "- fix(browser-agent): keep sign-ins made without \"Keep me signed in\"",
+  "pub_date": "2026-12-11T14:38:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.208/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRsVXJTYVRRaFhuNENIL0cwK0QzUjRIMUNpWDlDL3lxTUlYWU5NUkhWVlBkcHVBL1Q5SWpXU2lkazViUnJVd1BZSmtXbnQrQklaUCswZUY3bHJDbkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5NjkxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTHlyRTBENytVc0JVR1AvM1l0bTdaNUh4TFdsYnM0dnNDVEswakxkckNkNkhISDRrN0lLckZwbHlHNnVqMFRaNGdaWDRjck9SMUtiZUdDeDg4TjdnQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.209/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNNQmZxcEc2ZEozOWZTdWZ5SnRsVWtlRDlyNTdyeGhlbTRJYkcxQ3FvVGpJSkh5N1dqU21MWGp4STJaRHY1QWpzNGJrZ0RyVURVNXdxbnNvREx4RVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk5ODc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVGpHZ09ESHVTb01hdG9Ja25MMGhxcDd6RnR2YmtMSFg0Z0RnMTQvRnNhSXlCT3kyMS9DRkdtZ0dBSWdmcndyVyt6aDArRkh3eGdvbStTdWNPRXlBQlE9PQo="
     }
   }
 }
