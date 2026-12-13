@@ -1,11 +1,11 @@
 {
-  "version": "1.0.214",
-  "notes": "- feat(dock): blur calendar widgets while the screen is shared\n- fix(calendar): week header no longer fills the paged-to day as if selected",
-  "pub_date": "2026-12-13T20:06:55Z",
+  "version": "1.0.215",
+  "notes": "- feat(dock): stay on the main display; push down to move it, like the macOS Dock",
+  "pub_date": "2026-12-13T20:11:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.214/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalN2L0x2NUlOSDJiVHZyM0FuaFRGcjFwblpPVEZOYlRnMW5wWWRTcnVXcEd4RG1MZ3ZTZzZLdlkxN0NNM2tPbnlreklhWXJTdlc4QUsxR29XdXcwYUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkyNDA0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU202NTk1bkpXRXlCQklGd3hOMnFKdjU3Y0Mya2xSVzR1WkRzbVBkRk56SUNyRE9yVWZuQVQrNGRsaXJOQXk0cWlMRE9SaDRHemF3WlJIb1FqM21ZQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.215/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZ2dUcya0RkMk8xaFYvOGIrSzJxdFB3SVcxMzZzbFBmYkN0aFZETk14MTQ0TWNTRHVLMkN6bnhKcDZoVU9DeVUzazBVYXNiYjhXVWhHTzAwOTduaGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkyNjg1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRW9hTHVyZjVuRW1VK3hiREVhMEl0MnlCaXhwN1B4SzJQTlpNWnRlMTNQMXA3R24yY3gyR0NsQ3R1Rjl2TTN1dkxLbVA1R2JwVUZiTk0xVVBrelNnQWc9PQo="
     }
   }
 }
