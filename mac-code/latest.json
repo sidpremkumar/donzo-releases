@@ -1,11 +1,11 @@
 {
-  "version": "1.0.216",
-  "notes": "- fix(code): PR assistant sees fresh review threads and knows the checkout is current",
-  "pub_date": "2026-12-14T14:30:54Z",
+  "version": "1.0.217",
+  "notes": "- fix(dock): focus the app's window on the display you clicked from; links too",
+  "pub_date": "2026-12-14T15:01:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.216/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJWTUgwMUwyNHRISVMwYmVhV2FxZU4xZHpPRHUyeDR0eWxkdVIyRUg0cTZsWFZkSGdEWkQxZFYza25HVlBPbDhrcDRmSENRaVBqcGNoOTlONFk2SkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU4NjQ2CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUWdSRUcyeFJiV01QYzFyQXVXaWpCVzlOZnNBMlpyZGZxMUdhNWdBSytYRXhhc0ZLMjd2RmtLQmtQNzJnNGcreEt1TlFvNDZYbzMvcWdGbHpWN0Y2Qnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.217/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRall6OXhZdmdwaWgzNEVGVWk1Z3VzZng1WlFYWnJPZ1Q3bFl0UWlrdWlZcXR5VGVWZGR5alRBUVJrVlYvRWMrS1M4bTVUeHpqc3dCZm9EaGdqSmVyaWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwNDUxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKd1g3TkwxdTZpRVBVRmFpRWF3K1Nhdm56c3VYN2hKaTA4SmF0MkpkK2h3QnlLRTRtUXM1Z0xKWmxsdkhER0ZxVStUTlF2SWFJUkdhekdsK2RiaHVSQ2c9PQo="
     }
   }
 }
