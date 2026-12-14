@@ -1,11 +1,11 @@
 {
-  "version": "1.0.205",
-  "notes": "- feat(notch): Temperature setting (°C / °F)",
-  "pub_date": "2026-12-11T04:59:00Z",
+  "version": "1.0.217",
+  "notes": "- fix(dock): focus the app's window on the display you clicked from; links too",
+  "pub_date": "2026-12-14T15:01:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQyZ2xnZFJHNWcwWGRCY2F1bnBnWkNkSmIvZnRIL3dKaG03cFNDRUZlejJXWGMwRHpRbFNxdzZoZXBvZGVRTFQvZ2FvalNTTWRld2FHVGNmVlNkeHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTA4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRlJLOE5jdkxlTEI0ak9GMGlYbUY3TE0zQSt6MWFxVWx5bXU4aVpJaG02bUZHZTVOaWg4TXN5Z2VRbkYrS1JDMFFjdFdWWkl2NEFNT3ZlU3dkb2RCQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.217/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalR1UWR3c2ZFNEpmVXdrQnoxWXFIRm45TmZkbW82d01oaWhWaVNKTWFVTkRtdysvTWdQY1hSOGw5UnlZTHVIaWNRc3VKTE5DdHltaFh4MlJSbUR0SHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwNDU1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKS3daaStxQnhWd0ZqQTZPVEgxenJBUjRHTTBkQmNKaEhXZHg2N3YrNElGdTl0SU4yakpGZGhoNTFRNlhadkFweURSUjNsTFg5YzZzY1FPYTk2a0pwQ2c9PQo="
     }
   }
 }
