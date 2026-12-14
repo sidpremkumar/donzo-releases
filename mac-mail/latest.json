@@ -1,11 +1,11 @@
 {
-  "version": "1.0.205",
-  "notes": "- feat(notch): Temperature setting (°C / °F)",
-  "pub_date": "2026-12-11T04:59:00Z",
+  "version": "1.0.217",
+  "notes": "- fix(dock): focus the app's window on the display you clicked from; links too",
+  "pub_date": "2026-12-14T15:01:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpwOUxoRU1aZHcyMEc3aHBDTG04YVRNMGlNWGxEVXF4dnRNMHJVQkUwSzBTUkZFSTY4bFJMaEc5YkEyOTVudmhDTFprVzJEd1d0bUlVRU05b2g1WEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTAwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQ1FsSDAwN3FUZWFhZFcrTlBFQlh2WTlCUHJjNGJxVVIzMFJ0RC82K3MrR1QvMTFmbUVzZE5FWU8xVmN6bFhyejVhOFZ3eCtpRlRnb2VVREFnUXI0Qnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.217/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZsL283VDVPU2pWVk5UaUE4VW9MZUJVT3JrSkxFOCs4WlF2dVNSL3d3V2UzaU5LU3IrSk8rY3Nna1grbEVDNUJTTFRteFVCbHlqNkJZL0ZlZW1XMkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwNDQ1CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSDJYaWk2VlRhWTdoOHk5WDl4MDErSFFKT2hTK1dDM2k3TktodW0zSkxMcDJ0ZXZNWUFVNkplME1nT1hGaWhxV3NOMnpwZWZwUmZaN0ZoalA5NGM5Qmc9PQo="
     }
   }
 }
