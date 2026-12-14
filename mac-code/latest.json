@@ -1,11 +1,11 @@
 {
-  "version": "1.0.205",
-  "notes": "- feat(notch): Temperature setting (°C / °F)",
-  "pub_date": "2026-12-11T04:59:00Z",
+  "version": "1.0.216",
+  "notes": "- fix(code): PR assistant sees fresh review threads and knows the checkout is current",
+  "pub_date": "2026-12-14T14:30:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.205/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJaNGMydkxOZGRZN2tzTk5PMkppekpNWkx6YWFsR0o3YWhEaHk2R1hla0xiOEJiUGFUTmxUbG1WcDFuQkFScmV4aGhxUW0rR3I0ZWdCenAzLzRsVkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY1MTA1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZXpwV01QWFlONnV5NWh0TmlyTVFTRFZLSHRvcCtZcjBPUEdkNmtRMW9KREhTV3BGNmU2dzdYblZ5SlFZMjFyOUlJVTJHbnZER3ZHb2krNzhLNklOQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.216/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJWTUgwMUwyNHRISVMwYmVhV2FxZU4xZHpPRHUyeDR0eWxkdVIyRUg0cTZsWFZkSGdEWkQxZFYza25HVlBPbDhrcDRmSENRaVBqcGNoOTlONFk2SkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU4NjQ2CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUWdSRUcyeFJiV01QYzFyQXVXaWpCVzlOZnNBMlpyZGZxMUdhNWdBSytYRXhhc0ZLMjd2RmtLQmtQNzJnNGcreEt1TlFvNDZYbzMvcWdGbHpWN0Y2Qnc9PQo="
     }
   }
 }
