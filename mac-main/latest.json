@@ -1,11 +1,11 @@
 {
-  "version": "1.0.215",
-  "notes": "- feat(dock): stay on the main display; push down to move it, like the macOS Dock",
-  "pub_date": "2026-12-13T20:11:35Z",
+  "version": "1.0.217",
+  "notes": "- fix(dock): focus the app's window on the display you clicked from; links too",
+  "pub_date": "2026-12-14T15:01:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.215/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZ2dUcya0RkMk8xaFYvOGIrSzJxdFB3SVcxMzZzbFBmYkN0aFZETk14MTQ0TWNTRHVLMkN6bnhKcDZoVU9DeVUzazBVYXNiYjhXVWhHTzAwOTduaGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTkyNjg1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRW9hTHVyZjVuRW1VK3hiREVhMEl0MnlCaXhwN1B4SzJQTlpNWnRlMTNQMXA3R24yY3gyR0NsQ3R1Rjl2TTN1dkxLbVA1R2JwVUZiTk0xVVBrelNnQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.217/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZMaDBPdDN2dlcwZWMrU3grcS9reUJibkxtbm9sNkZDMnNNMERiUHBQcE9iaHc2WGxSb2JPVjQxUzRibkdBSnozaGk5eWk2WGRoelQrT3Q0TFFacUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwNDQyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMEZPYU92UVRoTThuQzdNK1BJVXpoNk1UMjNaRm5BQUlWVDN3TktPQUFvWFJLMHV2ei95Uld4SmRwVVFVN3diSTJSSmRjZCsrVVhyUG1EMTNnaVNMQXc9PQo="
     }
   }
 }
