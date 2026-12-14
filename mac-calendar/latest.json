@@ -1,11 +1,11 @@
 {
-  "version": "1.0.212",
-  "notes": "- fix(calendar): day separators drawn on every column and through the all-day row",
-  "pub_date": "2026-12-11T20:33:21Z",
+  "version": "1.0.217",
+  "notes": "- fix(dock): focus the app's window on the display you clicked from; links too",
+  "pub_date": "2026-12-14T15:01:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.212/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNPdEkvMW1BVE04UlJjR3FQMmtqS0s2cy9GVDlSTDJHMFJMTGVEajdNUkhmRnRMZTJaTDZlVHR5eVJTZHowU3NpR2M4ZUJoRzcyNWh4cmV0elNaV0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIxMTgyCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmxnOGN6eXk4T01aL1RDREY2Ujh2c3JEM201VUx2ek1FcVVYREF5alZGOXFOVzNaUkgvckQwZ2xxQUJRVCt4V0NvVzZId0lOcnVJRTlJUHVLR29leURnPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.217/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZoaExpeXgydjJKYmFCOUVOWHV0ZzBHKzA0Z1hYWW50dG1Mb3VDV0R6UkdPYitGb0N3OGc3ZWN4dXNLTFFCcnFxVzNYWVhoeHJ3RXpXcEZsbGc2Q1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYwNDQ4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CnlXdE5JYXM4RWNmcVB2SnhXVUFWb2h2OERjcExKS2xxbVc2bEphZW5ML1dSUlFUb0lINnlrQ0dkRVlvT0dST2hkZm5HN0k2L2VhdXZMNGx1ZFZxMUNRPT0K"
     }
   }
 }
