@@ -1,11 +1,11 @@
 {
-  "version": "1.0.221",
-  "notes": "- fix(tasks): donzo://task/<id> opens the task on macOS",
-  "pub_date": "2026-12-15T15:24:14Z",
+  "version": "1.0.222",
+  "notes": "- fix(mail-search): multi-word expansion tier, mail synonyms, relaxed matching\n- fix(mail-ios): dismiss the keyboard when scrolling search results",
+  "pub_date": "2026-12-15T18:40:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.221/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQ0Z2JMTmJIN0c1bkxEREsyZVUvaGFiU2RNRy9hSE80djlpOVhCWG96SzNaV3p2alU2RituY015R0NEYkxLaElHMUhybkxqcjdIZ0R4eDZXU3pyS3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4MjA3CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTjhlNHpYL3RjMENxVll6NWluUG1ySkhMMDF6RERyY0NiUW8vRXo4M1NwVjFEd3Jjd0c5ZlU5WHljeE1lbXMzZnlZY1lDWVBQQ0tMWW5xaG1sT0JMQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.222/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNhU3IzZ09XdDJ1MG1ibFoybHZ6bkdMUGFEK21iWXZFS2czRll1ZlhWdVBld1NMdDBGVHNXRUxPSmZ0eEUrOXJXVHUyNnQydmtUSnVJdGZlaEh3bHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5OTY5CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVE05clZFMy9keG1iUWNvMXBiaTNaUGJRT1N6VStCLzdNQkgvUnYrOXFWdWVTSGtvdHFyMGVGZWFWeHZCMkxOVDRyUmdyazc5TnhhOUNEYjhhOHJkQlE9PQo="
     }
   }
 }
