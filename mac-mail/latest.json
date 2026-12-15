@@ -1,11 +1,11 @@
 {
-  "version": "1.0.220",
-  "notes": "- fix(calendar): show invites across the whole synced window, not just 14 days",
-  "pub_date": "2026-12-15T13:25:11Z",
+  "version": "1.0.221",
+  "notes": "- fix(tasks): donzo://task/<id> opens the task on macOS",
+  "pub_date": "2026-12-15T15:24:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.220/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVLOUF1c2RNQ3A0VnVHWEhUdk10WXZOZnpEWDNkZnN3alZURnltL2ZXcS9kajlFWEEzMmcwaHVJS1dIaVB0Z3F4bnJ1cmx6TkwyOTROR1dhclh4V3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQxMDY3CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUjdTNWlmVmxoZ0NOVUZPN1IvZmIvTjNsN2hKK0xLVElWVVc4WW80eDAzV3VxZ3J3Z3RZZUNYUGZGNlBSRXg0YlRvT1d3R25ldHZQbzVHOFVPVDFIREE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.221/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZZOTBhTHpEeVRxU09uTklQNHFpYm9ZekVCbm4yK0FNNFpTc0V2RlMxTGJGck5iSzIreDhZS1J1TGtYR0NNMUIvQUhGTGVwQWtnNW5pRThaWGpnNWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4MjAwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdFpTQ0VGdlRNckdhVkpUeklSMVAxYjRSWXJxcTlNNDJ4MkVCanI4RW9yMk1hd2VXcUhlZU44enJpNGdFN2J1eGtHazhHeTM5V2pJNUViaWEzZVl4QlE9PQo="
     }
   }
 }
