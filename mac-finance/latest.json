@@ -1,11 +1,11 @@
 {
-  "version": "1.0.221",
-  "notes": "- fix(tasks): donzo://task/<id> opens the task on macOS",
-  "pub_date": "2026-12-15T15:24:14Z",
+  "version": "1.0.222",
+  "notes": "- fix(mail-search): multi-word expansion tier, mail synonyms, relaxed matching\n- fix(mail-ios): dismiss the keyboard when scrolling search results",
+  "pub_date": "2026-12-15T18:40:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.221/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVkRkdEVGJnMVFqOHdJRUJRSDVPY1g2S2laTlNJbW5SR2JFVFhQbWtSQWVhbmJ3eGxRVmprSTNGdDRBenRTSFRwdENNQXpxWWZyUTRUbUNaS2UzWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4MjEwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWldrUWY3TGFQei9sUXBhYm9EYVJhRHpqYmV6Um5qTW9vS0hOTDFGbzV4bTNGc0xyZGUxc0pMVEc2M2FKNTV2ODRCUkVRRmlXQS84Y2JqdTVpRFYyQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.222/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNxQ0pzbG9FS05xdVZkRFY0WkxaeS9GUHpGTkpyWW5MYUFjcTBIUnljVzA5c3dCUHFET1VSUUVtK214eCtzMEFFRC9sYS9nNVFTRU50bStXUWhHRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5OTcyCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYjlacitMMmlZUFpTTjR0UWhtSG1DaFZPY0JwcE1QTmxXWWFEdlpNUlpsTTRBL2R4VzhlNk13cEkxK1RQWWhkY2dRWGV1aWVEakJtUGg3M1dvTkNaRHc9PQo="
     }
   }
 }
