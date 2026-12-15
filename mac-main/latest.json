@@ -1,11 +1,11 @@
 {
-  "version": "1.0.219",
-  "notes": "- feat(dock): show an app as launching until it has actually finished opening",
-  "pub_date": "2026-12-14T20:54:29Z",
+  "version": "1.0.220",
+  "notes": "- fix(calendar): show invites across the whole synced window, not just 14 days",
+  "pub_date": "2026-12-15T13:25:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.219/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamROY1ltc3U3aWQzN25VV2ZwMjlRSDFyVE1oQWJBWDlIMm9IcTl2RGMrRmRqU2xaVTRraEJUTzdKSUVrWmdVMi9JVHFHSmtTQVhoUnZTeXdGVU1COFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxNjU4CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSlJrMFZtbmZFTkZxZE9mcWtOd0pVL1JVRTZrcGhjQWxQdGpGQ3ZReXViejVFZlQ4MUVFR1owMEhtVmc5U1lIVWczak5WN2h5Uk8wSzZXUHJLRXQxQ3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.220/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVuaS8zUlRQYjVHNDBSN01QeHZreGw5bm1oeGs1cnJiUTRaaEtYRXpwODZ1Z0c0SG55NkthUkZQVm9YYjR5Sk4yVWtacko3MkI0aTFaeHlUOU8wZFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQxMDY0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMUNLVWFMaFV6R0RIbjFYZ1pkNmtObkR3dHFRSVNUQU5VUGZvUmNlTnRoV0piUzFYL2I3L0dCRWpXNXBhRFVWcGR2RUdZa3FoT2M5bE5FRWJXVkhkQUE9PQo="
     }
   }
 }
