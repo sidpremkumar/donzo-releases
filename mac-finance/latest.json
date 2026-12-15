@@ -1,11 +1,11 @@
 {
-  "version": "1.0.220",
-  "notes": "- fix(calendar): show invites across the whole synced window, not just 14 days",
-  "pub_date": "2026-12-15T13:25:11Z",
+  "version": "1.0.221",
+  "notes": "- fix(tasks): donzo://task/<id> opens the task on macOS",
+  "pub_date": "2026-12-15T15:24:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.220/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVLUklMOXR1SXdick5aU21ESWlEZEJWdlFEeFpYUG9oYUx5eUt0QVFicldBVStGamtsblY3YjhxVFVNSXJOVzlZSW9weEtPMEdhcE9FbDNjN2hIN3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQxMDc2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVnp6OEg2dmJHdThyaHRhc0pJSHc5QlFCTzY5RnFFSnNBaS9qa2UvVlh3REpsY0NrZyt5ZzVhTGkrUkhsWFk5Z2xwMm9PeGE1THVlU3VjcGN4LzJxRFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.221/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVkRkdEVGJnMVFqOHdJRUJRSDVPY1g2S2laTlNJbW5SR2JFVFhQbWtSQWVhbmJ3eGxRVmprSTNGdDRBenRTSFRwdENNQXpxWWZyUTRUbUNaS2UzWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ4MjEwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWldrUWY3TGFQei9sUXBhYm9EYVJhRHpqYmV6Um5qTW9vS0hOTDFGbzV4bTNGc0xyZGUxc0pMVEc2M2FKNTV2ODRCUkVRRmlXQS84Y2JqdTVpRFYyQWc9PQo="
     }
   }
 }
