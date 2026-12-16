@@ -1,11 +1,11 @@
 {
-  "version": "1.0.222",
-  "notes": "- fix(mail-search): multi-word expansion tier, mail synonyms, relaxed matching\n- fix(mail-ios): dismiss the keyboard when scrolling search results",
-  "pub_date": "2026-12-15T18:40:02Z",
+  "version": "1.0.225",
+  "notes": "- fix(dock): list a minimized Mail/Calendar window once, not as app tile + generic Dock-only tile\n- feat(mail): Image Size bar in the macOS composer with real resampling",
+  "pub_date": "2026-12-16T16:06:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.222/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVweEF2RkQ5Y1VFZk5ITnFKWlZueTU3ZGxFbEtyTEJ4eXhLcllaMU96dWdRZWJnQjMrZWdNMzd6aldRMzBlb1phVXFFd3pMNGQ1NXdOWUdRRHNUbndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5OTY0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUktncEZqKytCTk5WVldEYzJQSVNSTytKUjBCOElxblhYWkJnWnhCWW5Ra2ZnWktlcXk0N3B4b3Z0RzhXcGlVVTYyR2RQVWE1Y1hKTE1TRXBZckt5Q2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.225/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJBbWV2bW1sU0NDaUVZVy8wZXNQTDFvU21ZRVZtYWd4T1grbFd3OUhSQWYvU3FORWw0b25ZRHZMem5XVTZyWFlPbXZOWGtScFBkUldYNXBUeFBQdlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3MDYwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMnVVU3k2a29JVWhNZUdlelBpNmlCdkJlTGJBcEY0clIzZGlPNjlENmdmdHUrbWdOTlZSL25RRStDaEs4V0U1dFMwUXhPS2JBcmVpdlQzRUQ4ZGFkRHc9PQo="
     }
   }
 }
