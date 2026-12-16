@@ -1,11 +1,11 @@
 {
-  "version": "1.0.222",
-  "notes": "- fix(mail-search): multi-word expansion tier, mail synonyms, relaxed matching\n- fix(mail-ios): dismiss the keyboard when scrolling search results",
-  "pub_date": "2026-12-15T18:40:02Z",
+  "version": "1.0.224",
+  "notes": "- fix(dock): stop blurring the calendar widget when nothing is shared",
+  "pub_date": "2026-12-16T14:18:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.222/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallCaVl3NjU4Zk5MSGxCbzdqT083MFozVXh3NkJzcDRhaWtrRVBQaWVVajA0SnR2L2pIU2Y4QU5VU0U2YzVIdnZZSDBleU9teWc2ZndZY1FLODNIMndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5OTYxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQkh5UVJBU2EvaHhMOVF5YVNHdHBxUWFBVlZ4T1dpNGkxelduVDQzOFlnUUQvNEROT0xnUytWVFpkek5mQnJqVnFDbTZjbDFvc1hJNTRKd2hSeW04QXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.224/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFjNTh6UHl0WWplVU4vNU5mcWNnWXFzRUorK0NsZTRHNzdLZy8wQkluOWVUKzhmNTYwVllpSk9TQk5tTitoN01ZNUpzUWlRUzN3Z0tEbWR6WWNqUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDMwNzE3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSHBHTkxhbk9CWFM0RDVySVJFYUxWWFFFd0g2eXVZTDBqTTlNSjZRbEk3NnMvOXRVL1hsclR6dzNTb1FGb2l6T3dtQU8rVVg2NUE0SjMrSnJFK2JoQ2c9PQo="
     }
   }
 }
