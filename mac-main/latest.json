@@ -1,11 +1,11 @@
 {
-  "version": "1.0.226",
-  "notes": "- feat(notch): chat panel hugs the conversation; animate page switches",
-  "pub_date": "2026-12-16T16:10:51Z",
+  "version": "1.0.231",
+  "notes": "- fix(imessage): mail alerts judge mail the host syncs late",
+  "pub_date": "2026-12-17T21:30:32Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.226/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhaU0lKN3JlOFJNdnQ3aEpSOHh1TjFLdytoZHZrOTNWWVkzZGFPVmU1Uk9SaE4xUWswWExmNmZGRnNmQ2E3M01KOWNtOXhFN2h0QW1XUHRZbGpxWUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3NDQxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdmR5M3RjdzhTV0s3QTBiRElRbldIdzRobHp0QXovR3YvSHV1SVRwdXhINnV4Q0dJR3c3ZC9ueU1QUGVhaDMzdzBncWlqM0ErYUFlQTBsVXhMd1A3QkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.231/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalR2T2FOMnVrUFNOT3d2YWN0TGs0QnhwUXUxMHFhKzRJNU85bkVmc252bDVUVVA5bVhDQ2lvak1UUThqdjRvOHA3NkltY3pabmdZZzNNYnZXSmQ2U0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyOTk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTy9jU0s3bTRWUHRpRjYvUTE1R3lYbUYyR0s3T0V4RENMM09XVUlsOWJTUG9iemZBQ1hsSm40UktpV0NOSnlGRzN0MjNHZUJOUE9rbXRjVTRwb29RQUE9PQo="
     }
   }
 }
