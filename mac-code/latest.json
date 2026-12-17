@@ -1,11 +1,11 @@
 {
-  "version": "1.0.229",
-  "notes": "- fix(code): merge-conflict refusals update the PR row; icons for custom PR buttons",
-  "pub_date": "2026-12-17T15:27:13Z",
+  "version": "1.0.230",
+  "notes": "- fix(code): stop the reply composer from truncating thread comments",
+  "pub_date": "2026-12-17T20:02:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.229/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallXaTdtaXFwZmdvcUFvK3NETWVWUkhVZTlaUVBiVUJIN3FjeExSK0x3WE5oR1J0MTEvWWtyRWxIMFlHYXZpZ1QrdWFUWUw0Z1pkZDF6MGFRZ0JGWFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTIxMjIzCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSmhEZ2V0WXVTNTNIT2VzbWVLVzVqN3NPc3FLQUZTUHNXQVU3b09qOVdMNUZJMkkxL0xDYk9DaUhnQTdMMlZTbWVqbXFIWGNITzJEZWNtZG9UYXV1RFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.230/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVuVTBmT0crZEw0NCsyeDZpeFN5Nk8zK1ozdmFPMlBoc2Y1SXZnclRvMG1JSENwbUl4RldRK3hwU2VKbmh6VmxUWGtOcGlOTWdqM0VjbzFTL2dRZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3Njk4CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaTZLWFRMU2tkdmhHM2lHazlyRHQ1UW5WQXVOZTFBR2M1L2xEWWpVdkg1UlZycEYrMExXK3BjVDRIVjhKSFNRT0VzOEluWUd4d2xoQkliRDBiWDBOQnc9PQo="
     }
   }
 }
