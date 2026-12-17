@@ -1,11 +1,11 @@
 {
-  "version": "1.0.227",
-  "notes": "- feat(code): leave comments on a PR from the macOS Code app",
-  "pub_date": "2026-12-17T13:19:01Z",
+  "version": "1.0.228",
+  "notes": "- feat(code): multiple custom PR footer buttons",
+  "pub_date": "2026-12-17T13:50:26Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.227/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNYeG5SUWtvTXY3WkNxSzMvbGdiVmFTb1dHV0MxUE9aL0FEZEtuVEdNQ3lsWkdDaEFGZXVjV1FNbUN5eEpuMTBPVzM1eVBXWVpldGpHT0VyaUpsQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTEzNTMxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL2E1NjV2ZW1yOTd6TmVob2tEWHVkaTJZY2hqN0xFeEIvVzRaK0tVM1dCdVNvV1ppWTh0Mll6NnY1QVdWN3Q5NHJiNGdWN1R4eUpnMU1IaUFkaWRFQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.228/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamY2aDR3OU10a3E1MTJnTlRPZVovUzJEWHBJS1I3dmc2c3FOeXJURmdxQWphcDdIdGVFYm1WOEJ2cFVBSUt2aVlOVWRydU80ZGkrVWNtVUUrOUx2TFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTE1NDE1CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTXVKUW1Od0hOR0IreStBbFl5QW9hYlJYVHk0SXVCUkJaNWhiZENqMHhPY1RxbEZXM3NTVHdYd1NIcnBPek40WFNXNSt0SUZudTlzUmJmMkF0Y1NTQ1E9PQo="
     }
   }
 }
