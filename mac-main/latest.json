@@ -1,11 +1,11 @@
 {
-  "version": "1.0.231",
-  "notes": "- fix(imessage): mail alerts judge mail the host syncs late",
-  "pub_date": "2026-12-17T21:30:32Z",
+  "version": "1.0.232",
+  "notes": "- fix(imessage): handle webhooks and BlueBubbles sends off the main thread",
+  "pub_date": "2026-12-18T23:39:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.231/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalR2T2FOMnVrUFNOT3d2YWN0TGs0QnhwUXUxMHFhKzRJNU85bkVmc252bDVUVVA5bVhDQ2lvak1UUThqdjRvOHA3NkltY3pabmdZZzNNYnZXSmQ2U0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTQyOTk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTy9jU0s3bTRWUHRpRjYvUTE1R3lYbUYyR0s3T0V4RENMM09XVUlsOWJTUG9iemZBQ1hsSm40UktpV0NOSnlGRzN0MjNHZUJOUE9rbXRjVTRwb29RQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.232/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRJSG1HdU5pVThSUzJpVnNhN0MxeGlHMnM3cVBZTmVCRC83akZXNmQ5OG82TkZrRytOK2pYUWFha1ZUVG1FQ2Vva3FtUnd1TlJqbTV6YnBXcnFhRUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM3MTM0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdDZsL0tFb3BmeGpFNENNVk9xM0RkYlNEZE5XeXR0YWtTVUhnRWNWR3g4VzhqMG93SUlpMTVUTHJ6WDRXM0FFTFMwMVZQUDBWQnorM1dTK1hBZ3pYRFE9PQo="
     }
   }
 }
