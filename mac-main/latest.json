@@ -1,11 +1,11 @@
 {
-  "version": "1.0.241",
-  "notes": "- fix(lookahead): find a trip's related mail from recent summaries, not a mailbox search",
-  "pub_date": "2026-12-19T20:10:21Z",
+  "version": "1.0.242",
+  "notes": "- fix(lookahead): scan mail from capped local bodies and drain the backlog slowly",
+  "pub_date": "2026-12-19T20:23:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.241/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZuSkdBdVVMcHZSSzBFQzhmY0lDU3JZVzlQczlaRDZuRUttM1BMd1FXdnlyZXhRL1l5NGJpTjZQU2dsTGlWczV4N3dqRmM3VUVKREZFYXFjMHhPM2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzExMDEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKazFVKzROQy85eVl1U1ZwK1lrdlBST1ZYNFpSQUl1aGR0dzhRODVCd0hpTzl4L2tKeTJQTWthRWgreWFGcS9WRldycDRaV0FZYndSR3JOa3lOSklEQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.242/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhoUHF0MEdEdW5FbkFJMzkwYW5IYVJOTVJtNkY5N2FrU2VGQ0xnVFk1Vmp0TUtZODl2S2xNTzRFS1Z5VTFMbVphc3c5M3lEQUJkdndZV0RDTFpVVGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzExNzk3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeDZHM1Q2eUNvRFpZSU9mcnUvUnpGYjJOSndpWHVQT2tld3ZWeEduTGpVL3QxbE9PMWlqMm85cVBwaHUzT241b0ZjVUtYMGd2YytvMWwzd1ZvaTVCRGc9PQo="
     }
   }
 }
