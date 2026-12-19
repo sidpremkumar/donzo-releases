@@ -1,11 +1,11 @@
 {
-  "version": "1.0.222",
-  "notes": "- fix(mail-search): multi-word expansion tier, mail synonyms, relaxed matching\n- fix(mail-ios): dismiss the keyboard when scrolling search results",
-  "pub_date": "2026-12-15T18:40:02Z",
+  "version": "1.0.236",
+  "notes": "- feat(imessage): lookahead heads-ups for deadlines, trips and calendar clashes",
+  "pub_date": "2026-12-19T19:14:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.222/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalIyWmxoMHRmMit2cDBqeUMzRmRhVXlqUmVrU21nUURDVjI3cDB3b2lYYTR1YmM5Mjg4VWpyU1BWNE92MEVSMHRvQzlGYVZlSXNxa3dIbi9GR2w4SUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5OTY2CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Ck1zWDRxcXV0RHBkaVNIZ0w4bHVMYXFqR1Byb3o4NXF2V1BvYUZHeTl2RWlPS1FoUjA1bTU0dGNyNUdMa3RFL3hZS282S1V2RzU5Vkp6Mk1qU28yckFRPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.236/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpuUmVFNEpMR1pYVXZsRkp2bHJuS2JIcTkzRTl6T2dwWjJXZmR6TFkzVnEvVGhRR0VIYjBFeUprZkRKVWQrN2ZRcWNlYlM2anhjSnBqNC9nREFZVXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3NjU5CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Cmo1RU43UmdKeXNUTVRCMlMyY2NiRTR6U2I4OFJHNEtOMHVsbTRCcjFrYWRJek93Z200YU5tV0k0TmljY0hUSlNrWkdoOERCdlZINWhSZEFxeFN4MEJBPT0K"
     }
   }
 }
