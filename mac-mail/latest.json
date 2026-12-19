@@ -1,11 +1,11 @@
 {
-  "version": "1.0.225",
-  "notes": "- fix(dock): list a minimized Mail/Calendar window once, not as app tile + generic Dock-only tile\n- feat(mail): Image Size bar in the macOS composer with real resampling",
-  "pub_date": "2026-12-16T16:06:40Z",
+  "version": "1.0.236",
+  "notes": "- feat(imessage): lookahead heads-ups for deadlines, trips and calendar clashes",
+  "pub_date": "2026-12-19T19:14:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.225/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJBbWV2bW1sU0NDaUVZVy8wZXNQTDFvU21ZRVZtYWd4T1grbFd3OUhSQWYvU3FORWw0b25ZRHZMem5XVTZyWFlPbXZOWGtScFBkUldYNXBUeFBQdlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3MDYwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMnVVU3k2a29JVWhNZUdlelBpNmlCdkJlTGJBcEY0clIzZGlPNjlENmdmdHUrbWdOTlZSL25RRStDaEs4V0U1dFMwUXhPS2JBcmVpdlQzRUQ4ZGFkRHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.236/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpFQkRzK0FyWUF5QU8zS2JnRGVHS1c4S1cramMzYzRTRzRvMXpyVmFIOFdGdzRIbUY2TXNhMEZXdityYS9BRnFnYjBvb3doY1BaaEFRakJlNGVtQUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3NjU2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbXltVjM3Nm85Zi90SWdzTjRJYXRyNGdleW5qc1NYYk04Nnc2V2cwd1ZJQVpQM0F4RU5vbEN6NHlMd0RkVlA1eEZseHNYTng4YXJWUm5MR1hnWE9OQ3c9PQo="
     }
   }
 }
