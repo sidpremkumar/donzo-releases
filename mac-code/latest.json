@@ -1,11 +1,11 @@
 {
-  "version": "1.0.230",
-  "notes": "- fix(code): stop the reply composer from truncating thread comments",
-  "pub_date": "2026-12-17T20:02:14Z",
+  "version": "1.0.236",
+  "notes": "- feat(imessage): lookahead heads-ups for deadlines, trips and calendar clashes",
+  "pub_date": "2026-12-19T19:14:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.230/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalVuVTBmT0crZEw0NCsyeDZpeFN5Nk8zK1ozdmFPMlBoc2Y1SXZnclRvMG1JSENwbUl4RldRK3hwU2VKbmh6VmxUWGtOcGlOTWdqM0VjbzFTL2dRZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM3Njk4CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaTZLWFRMU2tkdmhHM2lHazlyRHQ1UW5WQXVOZTFBR2M1L2xEWWpVdkg1UlZycEYrMExXK3BjVDRIVjhKSFNRT0VzOEluWUd4d2xoQkliRDBiWDBOQnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.236/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamR4WmZtWkp2aGdMbU1lK09laHh4emFsYk5Cem9JNGZnSGpWL1hrOWdQN1A2NFJoc0NTejlJYytNR1RuTnpvcGZGVWl0cUdaVEJKVnFNUGltRFA1MHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3NjYyCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaDBzbGltNFBzQ29wSkFsSHN1Uy93UzB3enFFMFhDcWhWNUdsZEpJcUhxQkJPeUFCb1RCaXBjQ0JGaGdhbllCdXhYbmlFeDVjeVZrbjMzOEVxLzBtQ2c9PQo="
     }
   }
 }
