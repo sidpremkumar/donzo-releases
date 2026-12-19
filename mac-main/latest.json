@@ -1,11 +1,11 @@
 {
-  "version": "1.0.238",
-  "notes": "- chore(lookahead): ship the trip page, entry requirements and settings\n- fix(imessage-host): a finished turn left in the in-flight registry no longer reads as busy",
-  "pub_date": "2026-12-19T19:33:50Z",
+  "version": "1.0.239",
+  "notes": "- fix(desktop): motion gate reads the display's sleep state at launch",
+  "pub_date": "2026-12-19T19:40:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.238/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNmVUdJdFlFcWxsQ2JpeHRHSTlHMW53UldWRWQxNTVtN29SUE13UWs1dDNKNnFscG1sdFNiVXZFcGpXVk9QUkZvTGdkNFM3REVOY1RnVFJXZlpNU3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA4Nzg5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTG9SN045clBaVkU3RW5CRGdqc3VJSUc5TXB4WDIwdVhCdHpXdDhMdCs2WkxRd2xIQ3dwSTZRZ3lzSWFBRHFJSS9VdjIzeWE0QkRpT2FOazRjWVRYRHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.239/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQvdmZtYzNuRlNkanQvMTJoWDB1Tmt5STdIa2d2NlltWjN2cjN6Z25OalIwOXhNUnFDSzl3NWp4NXk1VXFzVDIwcE1xNndNTHlxTVY1azl6NVJCVlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA5MjIyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcnN0eGNxU0ZQL09wOVlNendoemk5NWlMZEJjSHBUcE1wcm9QR1g2dWVEVTZ3Q3h3eWZoZGJ5NW1lMnFBZVp5Mjg3WWo5cTJyUlIxNFRtWVhXYkZQQUE9PQo="
     }
   }
 }
