@@ -1,11 +1,11 @@
 {
-  "version": "1.0.239",
-  "notes": "- fix(desktop): motion gate reads the display's sleep state at launch",
-  "pub_date": "2026-12-19T19:40:29Z",
+  "version": "1.0.241",
+  "notes": "- fix(lookahead): find a trip's related mail from recent summaries, not a mailbox search",
+  "pub_date": "2026-12-19T20:10:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.239/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQvdmZtYzNuRlNkanQvMTJoWDB1Tmt5STdIa2d2NlltWjN2cjN6Z25OalIwOXhNUnFDSzl3NWp4NXk1VXFzVDIwcE1xNndNTHlxTVY1azl6NVJCVlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA5MjIyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKcnN0eGNxU0ZQL09wOVlNendoemk5NWlMZEJjSHBUcE1wcm9QR1g2dWVEVTZ3Q3h3eWZoZGJ5NW1lMnFBZVp5Mjg3WWo5cTJyUlIxNFRtWVhXYkZQQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.241/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZuSkdBdVVMcHZSSzBFQzhmY0lDU3JZVzlQczlaRDZuRUttM1BMd1FXdnlyZXhRL1l5NGJpTjZQU2dsTGlWczV4N3dqRmM3VUVKREZFYXFjMHhPM2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzExMDEzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKazFVKzROQy85eVl1U1ZwK1lrdlBST1ZYNFpSQUl1aGR0dzhRODVCd0hpTzl4L2tKeTJQTWthRWgreWFGcS9WRldycDRaV0FZYndSR3JOa3lOSklEQmc9PQo="
     }
   }
 }
