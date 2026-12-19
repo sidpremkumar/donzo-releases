@@ -1,11 +1,11 @@
 {
-  "version": "1.0.236",
-  "notes": "- feat(imessage): lookahead heads-ups for deadlines, trips and calendar clashes",
-  "pub_date": "2026-12-19T19:14:57Z",
+  "version": "1.0.238",
+  "notes": "- chore(lookahead): ship the trip page, entry requirements and settings\n- fix(imessage-host): a finished turn left in the in-flight registry no longer reads as busy",
+  "pub_date": "2026-12-19T19:33:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.236/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZzMHdCOVJITXFrL3BtdVFMTGRVeUFJSnRUSk5TTGZNTkVYd2hVY0FjWm03alVBeENHeGxTZ2ZWQlNFdmJoTDhseGFabGZNUzFyNVdRT21Kc2JmY3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3NjY1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMmswaThjckZmWlVsOGRlYkJlTFJFQzhYV1FhZzZRZlJPK1RDM0xaQ3hySEExRGNXVURVaEhRVFpNZVRnUUhmVWVXUk85akxibFVlZUxhZjFMSFFVQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.238/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNRcFhhVnlMa1hGYzRiaENFL2g1QTJUZnhhN0QyRS9pTm5MMWNRekNldGFWNEFRanJ2S2kvb2wrMFFXSUlRU2UxQ3RqQjBFK0l2ZHMraUNob0ZyaVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA4ODAwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL05iRVlYWmx4ZmVSVTcrWXhYTzlJL3pmWGdjUFdwZEdPejlYZlczUHJxSjlsUm55OHIrQjJZYkh2OU0zUTZKeG9vemhnZG1JNGNBTmlPY2hrdGlQQmc9PQo="
     }
   }
 }
