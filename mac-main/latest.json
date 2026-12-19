@@ -1,11 +1,11 @@
 {
-  "version": "1.0.234",
-  "notes": "- docs(lookahead): plan for proactive iMessage heads-ups\n- fix(imessage): tell the iMessage user when a restart cut off their reply\n- fix(imessage): replay texts the engine never accepted on next launch",
-  "pub_date": "2026-12-19T18:36:35Z",
+  "version": "1.0.235",
+  "notes": "- fix(desktop): hold pixel animations still while nobody can see them\n- feat(imessage-host): watchdog alerts and restarts when a text goes unanswered",
+  "pub_date": "2026-12-19T18:57:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.234/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZlV2YwNDAxWS9YTXhUWFRTOHRCT3d2MzdOOURLQzZtZnU4NDgvTDdsMHBPZlA1SFBWY1dyd01RajlHZk84QWRKSkdHdzdsYmZ0TVVPajlZWTZ0cVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA1Mzg2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUWljRTJyU0xWM054aU1XcTl2VUN6NXYycEg3MWlITVNCYTNJRVRsRXdvWGxkTmdhWW9vMDhrRWtNNlprUXdlZFQ4MEFkajdDMXZ3ZHdzL1RwNnpQQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.235/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJib1dLUThLUGFwbEVGV2dsbllHdERXRXpQY1E5dDZUWmk1Tm8yNkUxeFZrMUpLaDMzUnNBSHI4YTRsa1JKQStISkNETHZBMHY1UXR2T2FnNnUzWUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NjU0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaHhvSGhVSjhYMU5JdXFZWHBWaUpVOUg4UnpDU29XbG84NVcvNTBIbmJYTkpzZmVBMjlqUktEUlRJb1VyZDhQMTVZaWRFTE9zbkZNQ3R2amRybUE0QlE9PQo="
     }
   }
 }
