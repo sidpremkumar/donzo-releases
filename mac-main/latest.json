@@ -1,11 +1,11 @@
 {
-  "version": "1.0.235",
-  "notes": "- fix(desktop): hold pixel animations still while nobody can see them\n- feat(imessage-host): watchdog alerts and restarts when a text goes unanswered",
-  "pub_date": "2026-12-19T18:57:45Z",
+  "version": "1.0.236",
+  "notes": "- feat(imessage): lookahead heads-ups for deadlines, trips and calendar clashes",
+  "pub_date": "2026-12-19T19:14:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.235/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJib1dLUThLUGFwbEVGV2dsbllHdERXRXpQY1E5dDZUWmk1Tm8yNkUxeFZrMUpLaDMzUnNBSHI4YTRsa1JKQStISkNETHZBMHY1UXR2T2FnNnUzWUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA2NjU0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaHhvSGhVSjhYMU5JdXFZWHBWaUpVOUg4UnpDU29XbG84NVcvNTBIbmJYTkpzZmVBMjlqUktEUlRJb1VyZDhQMTVZaWRFTE9zbkZNQ3R2amRybUE0QlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.236/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVhYjJkVjd5N1ZXbEJEVlE0eVk1NGF0N1ptZWZEOGp2ZmpiV0VJOVFMRVdNdWhyNDF4UlE3SjE1cHBjWXN6ek55SXBsbWc5aERSYTRQNlU3ZlNDaFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA3NjUzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKR0pxaUpNUVBMcjg2VzFWaXh3OU9lTVQ5dFdqb0RyMDIrdklJMDZCVzI5TEZFaHVDUzlsNld5em9NWm5EeldFcVBIUzdJQ3BJbHFjUmx6Z1U0bTZhQ2c9PQo="
     }
   }
 }
