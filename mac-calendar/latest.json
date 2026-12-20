@@ -1,11 +1,11 @@
 {
-  "version": "1.0.238",
-  "notes": "- chore(lookahead): ship the trip page, entry requirements and settings\n- fix(imessage-host): a finished turn left in the in-flight registry no longer reads as busy",
-  "pub_date": "2026-12-19T19:33:50Z",
+  "version": "1.0.248",
+  "notes": "- fix(llm): don't park LLM retries for 10 min on a hidden Mac window",
+  "pub_date": "2026-12-20T15:20:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.238/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhWME81WGlOWWl0Q0FHRzVEZ3JubGliaEpRWDBuZGpsaW9OL0czYkkzbC83cE5KcjBncFFlSU51NWxiL3dGSWFNclAyb1hGNkVsN2JzaDB2cUZoTVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA4Nzk1CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjVYYXVaYkxGdjg5SGZndzVtTXpKS1JObEhCeUpveEZwNHRZN0NBdVZ5c1VKclBaTG43TG1HREcraC80VXNiSk0vdVdnY1NQbForQ1NybWswZWJuTkJnPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.248/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVrYjBkTlNuUDRVU3l1OXdBQlgyclRrZkVrRG9YU0lKajFFckF1UXExQm9ibHBIOElldHVpSnFZUjZILzdxVlZBVVNqL2ZHWlFXZEdTTzI3d2xhdEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5OTYyCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CkR0aVZXaDdQMTRlUUJZK2NzdDdQdTJSSjZydzU3dWhlNmxwd3hoVngwQUp2cGFFY0pZZTZ4NWVxVTh5WDlMR1pFTDZRMkY2NTlSMTZXSEF3V3dvc0NRPT0K"
     }
   }
 }
