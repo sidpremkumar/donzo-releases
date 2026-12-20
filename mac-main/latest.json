@@ -1,11 +1,11 @@
 {
-  "version": "1.0.252",
-  "notes": "- feat(imessage): change Donzo's own code from iMessage via Claude Code",
-  "pub_date": "2026-12-20T19:46:40Z",
+  "version": "1.0.253",
+  "notes": "- feat(imessage): Donzo adds missing abilities to itself mid-answer",
+  "pub_date": "2026-12-20T19:59:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.252/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhQZFFRaDEvdkhLOUZzdmZBcjcxeEhKOFR4MGMxWHJlNFA3SEk4WmhVaW8xbWdYNzdWdEV4WmRuanA4NTVaSmo3VVE2YXhRVVBFUkZOSWh6WGRwVUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk1OTQzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVVowVWxDR00yaFZ3QU13N1pZc0tDVTNsbXE3aU0wRExJZUsxOW9MNytGZEoyYzZ5bldiWlhncXFtZGtwb1VERHRkRDc2M2dJdzhhd3FUNTMrTDhUQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.253/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJzOXp0NEg4ZEsrdEVQYVQvLzRZMDhiVUFwWlFsdUhNVGJRTjJoNEJxazRpdmdLcDIyQ09ZZmlNQzg0RUtmbUhHa082V2tTTmRieitFQXQwMWIvZ0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NzA2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVkQ2Y1czRjVNZENaWnpuVFNGOVE3VU1wZUQzcitGR2N6eWVCS242NGlrSWdXUnRlbXU1ODRLOFVNVjA0Uk5RNjFKcmVNdTJBbnpMSWR1aSsrRCtiQkE9PQo="
     }
   }
 }
