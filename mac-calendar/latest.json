@@ -1,11 +1,11 @@
 {
-  "version": "1.0.249",
-  "notes": "- fix(travel): move calendar events when a booking email changes the time\n- feat(imessage): text \"still on it\" when a reply is slow, never go silent",
-  "pub_date": "2026-12-20T15:34:21Z",
+  "version": "1.0.252",
+  "notes": "- feat(imessage): change Donzo's own code from iMessage via Claude Code",
+  "pub_date": "2026-12-20T19:46:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.249/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJWWDBHeW9NYkwzVzh4UGRxeGZPbGhjQVhtemUyUGJ4RkpQU0ZRTFlZQ2NUMzBBMjlkeG00N3JLdVhXblJzd3A0YnVlRUJVQWtQL21VblhWS2IyVmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgwODA5CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Cms4dFhPRHBkRkpWUFpzWHRYRVpDMGhXNVNEeEtLMDdTNmhic3lEMDczbER2MkU0VkNVTXFFb2d0VmxRS25Na2p0RjFqZjcwcmNXVStVNEgvUDRia0JnPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.252/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpySjkybEFOcFI0eEd2OW0yQytRMmpSVWJDQVh2blBuVThrRjFUZ3BOOEdrQ3l4SENiUU80ZHdXdTNDVnVEQ1pHVXVEUFErTm9TZFlHQ3dmUGpNdHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk1OTQ5CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmxHT1hOT2o0U1MxZjJSaTN2dlF5c254bzkrd3dXUjFIaGlwZnl4ZUtmMDV5ZXk2cmNrUUl6Y3h5QklPM2t2VWZxbjZ4VzdUdEJNZUlWV21qQy9pQUR3PT0K"
     }
   }
 }
