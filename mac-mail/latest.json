@@ -1,11 +1,11 @@
 {
-  "version": "1.0.248",
-  "notes": "- fix(llm): don't park LLM retries for 10 min on a hidden Mac window",
-  "pub_date": "2026-12-20T15:20:44Z",
+  "version": "1.0.249",
+  "notes": "- fix(travel): move calendar events when a booking email changes the time\n- feat(imessage): text \"still on it\" when a reply is slow, never go silent",
+  "pub_date": "2026-12-20T15:34:21Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.248/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQ3TmZnZkQzMkp2Rko5SDZscFQxSis2aFpwTDhCREZ3di85S2FRUHlaQ3VKeVN6WnJsaFhreFVnY29iTzZDVGN5K1gxZ04xbm16Rmc4aUxjM0l4d2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5OTU5CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWGVyTHlqSzNKVExRSXdQTkRlZWJ0ZXdMa0htdmI5SDN1dUxyd2IyZHRCRkd4MHJFTFpyMmRtZUVoaDcwM1Y5ZDluU1hobVZYQXlYUDErYTJ5OEFuQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.249/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhRQUwvcDNLRHBTMUJTdHVPUnp2Vm9tdHhxN25qd1lCSlUxQmFLTzIwbERtZUJyZmlJWmUwSmJ6TlkxLyt6TVd5R2xtcER0c3lqTVUrcWxIZmx1SHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgwODA2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKd0oxQUcxVWdncjRWSzh6eFBSL0ZXcnZxejFyRUU0M2tvbWxEZnRtaDk4aDZqUzhhb1gzVk5ydkJWczlGSlhnMXJ0N3UrbkZUWWdaZ1E2eUt5U09QQVE9PQo="
     }
   }
 }
