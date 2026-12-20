@@ -1,11 +1,11 @@
 {
-  "version": "1.0.244",
-  "notes": "- feat(imessage): text a PDF of an email on request",
-  "pub_date": "2026-12-20T02:35:49Z",
+  "version": "1.0.246",
+  "notes": "- feat(browser-agent): chat with customer support for the user",
+  "pub_date": "2026-12-20T14:27:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.244/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalkwVHM4TkV6OFM4SFJKdy92bkFOcVRhM1h4c2c4NkZueUcxVGFxc0lIcm1QWk9LWm16d291ejFHWUsvcFBnUW5iakhNalYrTTN4MVNQd1hVUXlsMndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM0MTM5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeEVpZkE0TUMxOUVyL25SbkhNaW1DL1ZPdjRsaG5OemZUeVYyWFJlalVRMTJUbmowZ2ltNG5mazNRSGx5TzZwbGlEZTE3VzE4bW5uMEYxOXh6TW1NQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.246/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalk4SU44TTRrbE14Nkpla2pKeXFZaXRUSFBlK0VlZ29kRmwwbis4eEFySWdyY0hOWGV6UVZrR3Jjc05sdU53SFVMemduUG14NVFhN1p6U0lyaUhEU3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc2ODM2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTEdTRE4zQTRNdFFURytZbS9YQ2pWT0lYR2hvVk1RZU5kWlJMSjFyQ0toMGNnWk8wUGlVM2VZWWhJWkliS25WckhEUk9udHFSV2JUUzZxUEN5dlhJQmc9PQo="
     }
   }
 }
