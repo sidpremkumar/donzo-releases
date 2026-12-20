@@ -1,11 +1,11 @@
 {
-  "version": "1.0.245",
-  "notes": "- fix(mail): show each login code once, not again after Copy\n- fix(imessage-host): watchdog restarts BlueBubbles when its API stays down",
-  "pub_date": "2026-12-20T14:22:54Z",
+  "version": "1.0.248",
+  "notes": "- fix(llm): don't park LLM retries for 10 min on a hidden Mac window",
+  "pub_date": "2026-12-20T15:20:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.245/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldZeW15eENLY2pKS2p3Q09QN1YyUVVZd1NDZ1FwSk4rcVV3dmQvZFByUFRZb0EvTk5TRFA5TmhqaHQrVEgyZVJLK244MVVKV0IvWG9PU1VYR2pGaEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc2NTYzCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKUVdoMElEV1EvZlJzV2d1bU5jMDhZRlVyWkZ1STl0M09CK3VpMmxKV0N2L3NXSnNXcDFOQ0p3NGc4YStRWDVCd3htWjFmeGNuZlIxVTYvMktDY1o4RHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.248/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQ3TmZnZkQzMkp2Rko5SDZscFQxSis2aFpwTDhCREZ3di85S2FRUHlaQ3VKeVN6WnJsaFhreFVnY29iTzZDVGN5K1gxZ04xbm16Rmc4aUxjM0l4d2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc5OTU5CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWGVyTHlqSzNKVExRSXdQTkRlZWJ0ZXdMa0htdmI5SDN1dUxyd2IyZHRCRkd4MHJFTFpyMmRtZUVoaDcwM1Y5ZDluU1hobVZYQXlYUDErYTJ5OEFuQ1E9PQo="
     }
   }
 }
