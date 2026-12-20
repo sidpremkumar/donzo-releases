@@ -1,11 +1,11 @@
 {
-  "version": "1.0.251",
-  "notes": "- feat(imessage): link emails as Donzo Mail cards instead of PDFs",
-  "pub_date": "2026-12-20T19:25:05Z",
+  "version": "1.0.252",
+  "notes": "- feat(imessage): change Donzo's own code from iMessage via Claude Code",
+  "pub_date": "2026-12-20T19:46:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.251/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalh2UmZEVko3WEtGS2p3UzhNbU8vaXFWMHVyT2pDTDQxN0p6M1kvbW9BeDI5cGlqRlRGQ1lCak05SjBmd1VFb3JvRjVPaDVVbUd1RkJEbWQwazhaUWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk0Njk1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaWlQTDUzaTA3SFZpcUxrS1p1Vjd6T0VOQ3hFMSt5THZOV0pZblkxYlh0TGwyR3FhQU1JOU1BNzJTaGRObzcwejRXa0tHN2xmSlFLZU9UTW1QSW9aQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.252/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhQZFFRaDEvdkhLOUZzdmZBcjcxeEhKOFR4MGMxWHJlNFA3SEk4WmhVaW8xbWdYNzdWdEV4WmRuanA4NTVaSmo3VVE2YXhRVVBFUkZOSWh6WGRwVUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk1OTQzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVVowVWxDR00yaFZ3QU13N1pZc0tDVTNsbXE3aU0wRExJZUsxOW9MNytGZEoyYzZ5bldiWlhncXFtZGtwb1VERHRkRDc2M2dJdzhhd3FUNTMrTDhUQWc9PQo="
     }
   }
 }
