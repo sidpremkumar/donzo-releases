@@ -1,11 +1,11 @@
 {
-  "version": "1.0.259",
-  "notes": "- feat(mail): show sender photos and brand logos instead of initials\n- feat(ios): connect and reconnect Google accounts on iPhone",
-  "pub_date": "2026-12-22T14:41:54Z",
+  "version": "1.0.263",
+  "notes": "- fix(code-ios): say when a PR is queued and offer to remove it",
+  "pub_date": "2026-12-22T15:27:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.259/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFYdXNMdkFMYmx5aVZvb2tubkdLeEt3UVVhRlNsTFRMYU1SNnJQWm1pSGpGTFoyaEFvYTFPaXdZVmg2RlQ0SzVtMUJIeThtZmVDTEVNT3NGL1RGNUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwNDQ2CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdjdsd1JHK3d1RWJGOGc1ZFZzdHVBbjJmcmFGTFFiR3k4VTJOQ2xMZW1vZUhJN3hzelQ2aHNaYTU4YnE5RnQ3Z1oyTVFPZ2Jlb2FUZDZIdVpLNHY2Q1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.263/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJBYVo1cXNRd096R1JUWmVWLzhnOWJWNzVzN3ZJTXV5YnAvaTlIS2ZCdmV3Nk80RXNZcmh3c0dPMFJiNzRJUzg5U2k2NnI0Wjg4MWQ0WGdOcmdRakEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUzMjA2CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKeFZVWFVUWEdWVVhiSzVTM2tpTDNyNVN1Z0pYSUQ5TWxvVXRoL2txWnkxaGt3SHhJMytvOWpqTTQwdFM5TlI1VU5UL3hTcnZKdU1DUnhsOEpFcllLQ0E9PQo="
     }
   }
 }
