@@ -1,11 +1,11 @@
 {
-  "version": "1.0.253",
-  "notes": "- feat(imessage): Donzo adds missing abilities to itself mid-answer",
-  "pub_date": "2026-12-20T19:59:20Z",
+  "version": "1.0.255",
+  "notes": "- fix(calendar): don't create a second event when a create's reply is lost",
+  "pub_date": "2026-12-22T01:49:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.253/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallGZWIva0t4anpLb0ZHanNMMStzY0oyV0Z5SmVMa2NhZ01WZSt1YytRSHp6Qm9tQ3c4QS91Vjd0akRDSFBRTERkY0hPa3lCZkNob1VtcmJvcEJJM1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NzE0CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRjFHRjY0YlRyM0c1Y0doZUI0T1IzNHFuSnd6Q3gvYVdYV0tTRTJ4NmpyUHlKQWdUUTQvSVhZT0pJM2RNWHpwWktrNEpyNnhMM29pZ1htMk9qdU1LQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.255/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamQyWTJNMmNLTzZPVm1ZU1B4V2NJanRLank0OXhmVDRxQTlub3FXREUwRTFEWUpjdlY3OExuMVRmU0lYbU9SOEhmSDlaOEwyS0U4OHRuc3l3N0FuRVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MDc3CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbzlYTHZvOW8zcXZ4VldZc3MwajZDSmZOV3N2VkJpSUtUTXlGYitvY3dsVldiZ3U5QnVHM2xna1R0U1dIZHlrWCtZTHRjYkJidUtjcUdXUVJjSHVIQUE9PQo="
     }
   }
 }
