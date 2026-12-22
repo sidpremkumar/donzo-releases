@@ -1,11 +1,11 @@
 {
-  "version": "1.0.253",
-  "notes": "- feat(imessage): Donzo adds missing abilities to itself mid-answer",
-  "pub_date": "2026-12-20T19:59:20Z",
+  "version": "1.0.255",
+  "notes": "- fix(calendar): don't create a second event when a create's reply is lost",
+  "pub_date": "2026-12-22T01:49:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.253/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldOSHZzeXRFQ0ZBS1NycXVIUVd2TG45bG5hcmhCUy9HNHlVak00S1lORW9kYXRaczhGQ2ZJa1hTNFlTcDJnNHBZQWV3ZGhZUytwS1VzZ3hwL3dKUndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzk2NzE2CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKa0FYTEhvZTZTaHpZeDR6QkpsZEg3ekdFbnFGVGNhSzJiV3NFTWFkQlNYVEM3SWVDeVd3aDVxRDNDeEJEamtPczJEbm02cTFZNFV3Z1VVVHl1akpGQmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.255/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZ6UkxydVdobllMU2lSN3J3a0tYcktnMENBQWpQSkNxU0I1VE1Yd1VidUxsb0ZSUnJOd3JQYVpvdFVnSkR5MmxDZFNYQkxTTDlkc29WZExEVXBocmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MDgwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM2dsL2s5TzJhWlhOL2EvSGdjWVVtUlFIMDNKZDNaTHVJL0x1WVhPZEZoY0ZrSzZ6TkdkNmNDdzBIZTNhS05EZ1lQeHk3WkNFaUE4c3RSbU5ZbnFnQ0E9PQo="
     }
   }
 }
