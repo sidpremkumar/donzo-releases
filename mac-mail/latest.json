@@ -1,11 +1,11 @@
 {
-  "version": "1.0.255",
-  "notes": "- fix(calendar): don't create a second event when a create's reply is lost",
-  "pub_date": "2026-12-22T01:49:27Z",
+  "version": "1.0.259",
+  "notes": "- feat(mail): show sender photos and brand logos instead of initials\n- feat(ios): connect and reconnect Google accounts on iPhone",
+  "pub_date": "2026-12-22T14:41:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.255/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamZyYVovL3NIUzYyT0RFY1Nyd1hWajExTmNKNzJlbm1QUFNxbUVYWFo3VkdmNkVLK2djd21hVkZQSWdrV3pxeTBiMFVERkRWNWlLM3BTaVYzSWJ6d1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MDcxCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKczk4ZnNDN1NaVFJlSHNtNVVlUE9LdFljUG5Fckd2bE1CRWxSU3RTMVlra2ZydGZoamVzZWtobTNiUGI0MFVqKzFreHhhZzk2RVdjZDI1ZjM3THBnRFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.259/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalV1Y04rSUdENGNnejFmMFUxMzRSVjF2UW9ONGxmUlB6OUxEQ29kWVdoTEl5NnJpZHl1NW5jcHJLU3ZTQWhtMzRoWmtqWXlHaEx5Nm9vbWVRYUpMMXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwNDQwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYXJUQXArSzZCU3JqZ21hUW9MWkczZ1pCQlJ5aUdmZEhCb0hIa0ZKcWFhMkdVZGxtM3RNejR5S2J0OC8wa0hiNmJtVCszTWFpQ2NQK1B2TVBmdmpDQUE9PQo="
     }
   }
 }
