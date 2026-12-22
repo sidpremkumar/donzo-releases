@@ -1,11 +1,11 @@
 {
-  "version": "1.0.278",
-  "notes": "- fix: engine priority on a locked host, trace drizzle shown as rain, Up Next tap",
-  "pub_date": "2026-12-22T19:37:37Z",
+  "version": "1.0.281",
+  "notes": "- feat(imessage): send_web_images tool texts pictures found on the web (#12)\n- fix(imessage): retry a self-upgrade when asked again after one failed\n- fix(imessage-host): claude_code turns could not find the claude CLI",
+  "pub_date": "2026-12-22T23:11:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.278/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldwRk9uMXkvaWxNWmRyQ0NzYjFZbllVbnNWeGl4YStaeE9ZZWR3eEdVNUd5NWlzOTZ2Q0xxQUxTbDVJL1A2Z1d5aG1OUFVCbzhVVDRpanZibWdyUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4MjM3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU1A0cTZxYkZaekwwTjV2M2h6U1o1YkdEeG8vdmdFV1ZEd0F6ZjZsYzAvempwcGdmeGxZWlBtU0wxVmJTUFphUEx6Q0lLNmFIdTVjbmdVdCs1RHV2RHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.281/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpGTE5McUU3V3RLUDY3RlR4UFU4VWQ1YnZqeklJRlpudGJJd05DR1diUzNJM25ZazZ0QjVSdjZ5MGNuSElyYzByay9pR3VSTlRNMUsvRmYyS2lmNkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxMDgyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRU1wL0pZTFg2aWlGQUQ2WUc4MDhXUWpOYjcxTm1yQlRXa2dFUHFUUTJ4UGhEMTJlYnZsRFJaSExlaTlzZGdjSmd4cVlzRHZKOXdCN2Zkci9JcDFwQlE9PQo="
     }
   }
 }
