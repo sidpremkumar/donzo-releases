@@ -1,11 +1,11 @@
 {
-  "version": "1.0.275",
-  "notes": "- fix(notch): remember dismissed calendar and flight alerts across reinstalls",
-  "pub_date": "2026-12-22T18:24:31Z",
+  "version": "1.0.277",
+  "notes": "- fix(imessage-host): welcome on landing lost its weather, picture and ride time",
+  "pub_date": "2026-12-22T19:09:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.275/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhkZ2pVOG12Z3dnREI1VVRLR1kwNTN4STNZQXhrbk5RdkVtRHNrT2srcWlOTS9BYXZ3MjE5aWQ3TVhoTDZaMjQyT0xCZW1FUzZWRi9hem9BaEdDdXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzODU3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdlBlamF6Z09ESWxNNGs3Sk9tWjBBSS91LzRjTXpGcE9VbFVzK1NkYWc2cC9EWmZtbzZ6VUpTcnBWZXlrRGhxTUFFL256ZlpJUmVudlJMVmF0RVptQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.277/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamR5YUtMdi9ZQWg1L3hEdlJKcmRwNTBaKy9LQ3FHSDdpV2NlbEIyVEtqUlpkN08xamZkUnZQNWZ5YXV4OEV1aTBxRy8vVE5PRHpjMW53QWx5ajNkSkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2NTgxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTEpBV0tMaFVQZVN5M29WdXJiYldudFRYYU9HQ2lZWk55NE1KQm1HNXpxNC9qUTVhUXpCb0g3UTJ2aHhGN2c2ZGpSemdXeTJOSjc4WjVQTmUrVm5HQUE9PQo="
     }
   }
 }
