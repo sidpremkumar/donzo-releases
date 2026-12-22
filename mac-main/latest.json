@@ -1,11 +1,11 @@
 {
-  "version": "1.0.277",
-  "notes": "- fix(imessage-host): welcome on landing lost its weather, picture and ride time",
-  "pub_date": "2026-12-22T19:09:56Z",
+  "version": "1.0.278",
+  "notes": "- fix: engine priority on a locked host, trace drizzle shown as rain, Up Next tap",
+  "pub_date": "2026-12-22T19:37:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.277/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamR5YUtMdi9ZQWg1L3hEdlJKcmRwNTBaKy9LQ3FHSDdpV2NlbEIyVEtqUlpkN08xamZkUnZQNWZ5YXV4OEV1aTBxRy8vVE5PRHpjMW53QWx5ajNkSkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY2NTgxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTEpBV0tMaFVQZVN5M29WdXJiYldudFRYYU9HQ2lZWk55NE1KQm1HNXpxNC9qUTVhUXpCb0g3UTJ2aHhGN2c2ZGpSemdXeTJOSjc4WjVQTmUrVm5HQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.278/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRaldwRk9uMXkvaWxNWmRyQ0NzYjFZbllVbnNWeGl4YStaeE9ZZWR3eEdVNUd5NWlzOTZ2Q0xxQUxTbDVJL1A2Z1d5aG1OUFVCbzhVVDRpanZibWdyUWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4MjM3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU1A0cTZxYkZaekwwTjV2M2h6U1o1YkdEeG8vdmdFV1ZEd0F6ZjZsYzAvempwcGdmeGxZWlBtU0wxVmJTUFphUEx6Q0lLNmFIdTVjbmdVdCs1RHV2RHc9PQo="
     }
   }
 }
