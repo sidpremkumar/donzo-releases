@@ -1,11 +1,11 @@
 {
-  "version": "1.0.264",
-  "notes": "- fix(travel): each flight of a round trip is its own trip item\n- fix(mail): search finds mail the device has not synced yet",
-  "pub_date": "2026-12-22T15:55:43Z",
+  "version": "1.0.265",
+  "notes": "- fix(imessage-host): react to network changes within seconds\n- fix(imessage-host): flush texts held at Apple after the push link reconnects\n- fix(mail): no banner or sound for new mail while the Mail app is frontmost",
+  "pub_date": "2026-12-22T15:59:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.264/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJNMFNiU2VCb0k0OVV3VDhoTlhnbzArTTZrend2emhOODU5am9HRTh4dzZRZDZoamkvZWkxUUJzSXc1OThDZURlaHNPczBmaHA0MEdFS0ZzMEtNUFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0ODM4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQy9iNTg5c29RMng1cW5WMDZvNkFvL2R5UlF2YTFxcHNrZ09ublduT2hNa1Y5SE82Q25LTmt2ZkRuZTV1V0J6alM1cFg2cjFsNGJwbmVoOEFTZk15Qmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.265/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamV0VzV1aWs3UHpHVjE5SDZ6NWFxb3pvZWJxMnFob2tUUlo1OXg2U0UzQnlsSmVrQ3BRWGJBQm80SzlCbFFIVlJoSUlUdXZReUJrc2ZnS1hMbjlRNUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MTY0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbWs5dWEwTVlDQU12UWFiZENLNHcrZUJ3WS8yejJqaWVSMjMyWWIwSFZrdUVyYmdTV0dLbTN2M092MlZsVHVwd3RzVlBQdWp2RnZKN09mMk8zeXpqQXc9PQo="
     }
   }
 }
