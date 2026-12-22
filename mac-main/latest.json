@@ -1,11 +1,11 @@
 {
-  "version": "1.0.271",
-  "notes": "- fix(imessage-host): stop WebKit napping the engine once its page is visually idle",
-  "pub_date": "2026-12-22T17:52:30Z",
+  "version": "1.0.274",
+  "notes": "- fix(notch): keep Out of Office and day-long blocks out of the calendar alert",
+  "pub_date": "2026-12-22T18:18:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.271/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalcyVjMzN010NHZZODZ2L1c3cTdNNUlFTGZuWW9RWVFrV29iSnFiN0diODd0OEZ0OGlHWStuRm0vOEJ3K1pkSEYwRURtOGRKV2gweHpJZmxQS3R0Z0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTM1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKS1J1UXcyWkNja1dtaUs5TmpuMXZ0eE1rd2FoTHh4dnJyaHhVeFlka3JTYnJzWG5WQUFxTkI4dmxGc3pWbFhMUk9RbnBqZGNxUVFJMVNVMTBYemRZQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.274/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNCN2RPMmZpMlNqWDQvbEswV1RTcGh6aDQ4OHNnSElHTmhieFBEVTN1SnBXRGdvWFRXMHZCWlhOVlpQemFmSkdJcVMvZ1NEVDhRaktXVEVNTkdmcmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNTAzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKemxFcW5wNjE0enFPVFIyR1RWaElpOXg3dWIxK0R5RWgwL1pKMlZMcmcvWG1FUHdaaTI4aU9VQzZ5Mnc0U2xsM2pibWFvOEhGOXQvVnJ2aFhLR2k3Qmc9PQo="
     }
   }
 }
