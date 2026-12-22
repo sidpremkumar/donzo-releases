@@ -1,11 +1,11 @@
 {
-  "version": "1.0.260",
-  "notes": "- fix(finance): renaming a document keeps its extension",
-  "pub_date": "2026-12-22T14:48:23Z",
+  "version": "1.0.264",
+  "notes": "- fix(travel): each flight of a round trip is its own trip item\n- fix(mail): search finds mail the device has not synced yet",
+  "pub_date": "2026-12-22T15:55:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.260/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhtQnhSQjdxKytaZFN6M1pFTmVmb2xnblBURk52S0Zva1VqZE5IR2pJcjNXTThObGV5b0hWYmx4UHFLTDRZbEdQY2NFakdWck1rMEZMaUtJdUZ6YXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwODg1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKandFYWlCL1d2M1k2anQxYjRTeU5YRkI5MTVuUzJRRjJZUVY4b0xoNElCbHBaU1RGUngydmFuMk5GaWNNOUR0ZHQyNWl3N0d2T3JmbEVZZ29YaUw0Q0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.264/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVlRFUxZVg0K3AwWFdhQy9qMUVsdENTbGRub2lHT0pXOCtCVlExeHB4SisyTW1VcHZ3bjhzcVpNWE0xZkUxZlQ1MFhVNE9ZMGtlQ1N1dFRRNTBWNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0ODQ4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOWpoTmNnNFhSZTFlRXFWR0d0dC9KTWpQVWdEU0dMV29ReGVpdk40RUhsNk93WGJJNE5WQjk0RGVIQllxdFhPNVNJSlNYZC9HYnZ4RFhRZ0RBNjBsQ3c9PQo="
     }
   }
 }
