@@ -1,11 +1,11 @@
 {
-  "version": "1.0.264",
-  "notes": "- fix(travel): each flight of a round trip is its own trip item\n- fix(mail): search finds mail the device has not synced yet",
-  "pub_date": "2026-12-22T15:55:43Z",
+  "version": "1.0.267",
+  "notes": "- fix(mail): fetch sender logos without waiting for the contact photo refresh",
+  "pub_date": "2026-12-22T17:08:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.264/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFWQ0pScTY2dWdnaUxva1JpVzBWajlMWTRCOGdYcnZnQTZaWSt6aExEelhNQzdXbGdGejBWdE52a05pR2ttWTMrSXl3MWV6L29tVmpaaStyYTYxb1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0ODQxCWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6ClpQSTBCZXlFM2IzVm10V0ZuY0JWMmNUM0tUejJtV21VZkV2K0x1VVRHMm5nRVNjY203aG9tUkRFeG9OMGc3RGYyRklmZFl0QXp2eVRUaXVDQkdYMUFnPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.267/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalh1aWFWclJqZkVyc1ZlK2lON21CR1ZGOFBxYXVNL24xK3RHdG5kaE1xL3I2ajFxWkQ0Y2FNZWJzaUZaMnFLeVp3c2dPRGVxcG5yTHZ6N2svMjVDSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MjI0CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CkhpSmd1RklxMk5wbE41YU5YVHExUC9RbjNnc2huN2RMSXdzR2d4anl1ZXVJaVRYTm5Kd1IrMjY2UFYwWElWRUg0OFp4d3VVekp4NWVhdDdIMGRuTUJnPT0K"
     }
   }
 }
