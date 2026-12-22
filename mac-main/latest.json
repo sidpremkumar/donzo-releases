@@ -1,11 +1,11 @@
 {
-  "version": "1.0.268",
-  "notes": "- fix(imessage-host): keep the engine's web process at normal priority",
-  "pub_date": "2026-12-22T17:29:18Z",
+  "version": "1.0.271",
+  "notes": "- fix(imessage-host): stop WebKit napping the engine once its page is visually idle",
+  "pub_date": "2026-12-22T17:52:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.268/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNvbEJnWElkeUlHdll2M2dRWllVRk83ZzVYaEZtZjJjTlpydDBmQ25uQXp3Skc4UVZQZnpKaURGbW8xMS9rR2VCZWFGNTlBRXBFZm9icVF1ay9DWmdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYwNTQ0CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKei9CYmY3eTdXc0RmK1dVbFFHQXA2UGQ5NGFHUmhTVG1EVnFhOWxCR0Exd3RSdi9ka1ZLWXdoa01Wb2F6L1c0ZnNnMzBLS1ZRU2dUcVBzQzRxNlVpQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.271/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalcyVjMzN010NHZZODZ2L1c3cTdNNUlFTGZuWW9RWVFrV29iSnFiN0diODd0OEZ0OGlHWStuRm0vOEJ3K1pkSEYwRURtOGRKV2gweHpJZmxQS3R0Z0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYxOTM1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKS1J1UXcyWkNja1dtaUs5TmpuMXZ0eE1rd2FoTHh4dnJyaHhVeFlka3JTYnJzWG5WQUFxTkI4dmxGc3pWbFhMUk9RbnBqZGNxUVFJMVNVMTBYemRZQkE9PQo="
     }
   }
 }
