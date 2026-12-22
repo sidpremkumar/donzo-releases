@@ -1,11 +1,11 @@
 {
-  "version": "1.0.266",
-  "notes": "- feat(imessage-host): welcome text and pixel weather picture when you land on a trip",
-  "pub_date": "2026-12-22T16:49:51Z",
+  "version": "1.0.267",
+  "notes": "- fix(mail): fetch sender logos without waiting for the contact photo refresh",
+  "pub_date": "2026-12-22T17:08:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.266/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallna3Z3Tm56NnRTalY4M3BqZGhZNzZLWWZSUU1vd2RMaTdCQ2kvZkw0YU8ySXlFZTZaMkxQaWowVzBYU0dEa2pEVUpQREpiYWQ5NHMyVnhoQlNhaEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4MTYyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM2ZRREJtSDM4aDMzNG1KbXNkWUs0dDluV2RyUWtHYml4MVRMeVpPcnJTK2NXM3JyaUIrdjI3OVE5NGpXTWF0c3lpMS9jUGpWZXphdlVOUUF0V0VNQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.267/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallmamRtY04zd1VMOU1jUitYdXhlQW0xcG9BK1FELzVYanN4eVdaaE1uU2dNOWQrTThkbDNTak9meFlTOUpEM1I2amM1c01MeW01ZUFDanJJcTdzYWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MjE3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKU3Z4bVdPdFRpTlBNOWFneVlIM1BrN2NGUzV5dzBIeFREa1BXWFNHOTRrVjR4VXRnZ1NWZmNaci9McUdTaURSb2JHRTJ1YWhWNEJObGQvaUNQeGN2Q0E9PQo="
     }
   }
 }
