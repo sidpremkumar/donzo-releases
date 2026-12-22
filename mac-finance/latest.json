@@ -1,11 +1,11 @@
 {
-  "version": "1.0.259",
-  "notes": "- feat(mail): show sender photos and brand logos instead of initials\n- feat(ios): connect and reconnect Google accounts on iPhone",
-  "pub_date": "2026-12-22T14:41:54Z",
+  "version": "1.0.260",
+  "notes": "- fix(finance): renaming a document keeps its extension",
+  "pub_date": "2026-12-22T14:48:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.259/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJLWnJaYk9GU3pidjhjZkM3UlJWcVRhdW1OblZUclM1bWFFMitOOHU4QVZWY3hGMmZWL3JPWWZzdEJBb3dXaDhXVlg1NC9LTUpKKzAxM1ZqNnFDY1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwNDQ5CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbFo2ODlPK1VKb3NSbzBpRkt4cmc0Uk1UUkRJbkFoUTlKV0c1OE8wTTlYZkQxM25MYjhxMEE0dzJVOGo5RWJpNEZHUUxKNDVZTy9lU3VCTjliWHdiQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.260/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhtQnhSQjdxKytaZFN6M1pFTmVmb2xnblBURk52S0Zva1VqZE5IR2pJcjNXTThObGV5b0hWYmx4UHFLTDRZbEdQY2NFakdWck1rMEZMaUtJdUZ6YXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwODg1CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKandFYWlCL1d2M1k2anQxYjRTeU5YRkI5MTVuUzJRRjJZUVY4b0xoNElCbHBaU1RGUngydmFuMk5GaWNNOUR0ZHQyNWl3N0d2T3JmbEVZZ29YaUw0Q0E9PQo="
     }
   }
 }
