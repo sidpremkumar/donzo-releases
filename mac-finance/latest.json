@@ -1,11 +1,11 @@
 {
-  "version": "1.0.255",
-  "notes": "- fix(calendar): don't create a second event when a create's reply is lost",
-  "pub_date": "2026-12-22T01:49:27Z",
+  "version": "1.0.256",
+  "notes": "- fix(finance): show accounts filed under Investments on the Investments screen\n- feat(finance-ios): manage documents on iPhone",
+  "pub_date": "2026-12-22T02:31:41Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.255/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZ6UkxydVdobllMU2lSN3J3a0tYcktnMENBQWpQSkNxU0I1VE1Yd1VidUxsb0ZSUnJOd3JQYVpvdFVnSkR5MmxDZFNYQkxTTDlkc29WZExEVXBocmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA0MDgwCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM2dsL2s5TzJhWlhOL2EvSGdjWVVtUlFIMDNKZDNaTHVJL0x1WVhPZEZoY0ZrSzZ6TkdkNmNDdzBIZTNhS05EZ1lQeHk3WkNFaUE4c3RSbU5ZbnFnQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.256/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhTWnVMQ3NMSGk4VGliVlR1OHJDc3lFd3ZjTlk2UjA2SnQ2RVlVcXcxMWE5VHdkUlBGOUc0R2FTSTQ5UjlLZy85WmJleDdUWFp3TWU1K3RjVlBWNnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA2NjgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTDVOSnkyNVBKR1B4SDBXWE00cDdtUTBmQWVlWVRwaDZ4RnIyMVdHbWpENlBhbGNXcm8zVzk3M3FOeGJOc1I4TjNYcE4yTnRxTWlRbGM2bXY4NTJORGc9PQo="
     }
   }
 }
