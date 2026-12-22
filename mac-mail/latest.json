@@ -1,11 +1,11 @@
 {
-  "version": "1.0.265",
-  "notes": "- fix(imessage-host): react to network changes within seconds\n- fix(imessage-host): flush texts held at Apple after the push link reconnects\n- fix(mail): no banner or sound for new mail while the Mail app is frontmost",
-  "pub_date": "2026-12-22T15:59:38Z",
+  "version": "1.0.267",
+  "notes": "- fix(mail): fetch sender logos without waiting for the contact photo refresh",
+  "pub_date": "2026-12-22T17:08:18Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.265/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamV0VzV1aWs3UHpHVjE5SDZ6NWFxb3pvZWJxMnFob2tUUlo1OXg2U0UzQnlsSmVrQ3BRWGJBQm80SzlCbFFIVlJoSUlUdXZReUJrc2ZnS1hMbjlRNUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1MTY0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbWs5dWEwTVlDQU12UWFiZENLNHcrZUJ3WS8yejJqaWVSMjMyWWIwSFZrdUVyYmdTV0dLbTN2M092MlZsVHVwd3RzVlBQdWp2RnZKN09mMk8zeXpqQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.267/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNoUjBzODFKc2lTV1lVdmxqYmo0R1IwQjVPeDl5RExUVmU5WnE4a214U0lKMWRlVCtlTDhtcmFybERvdlhoR2tWb2tUZkM5d0ViTnFLSXljNDVyeEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MjIwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRHJUN0tpLzZOUm9qeGpCVWxyTkJQeHlzRHQxYVQwVDFIaFpaYUFOZHF5cUhYRnFLQ25jSysrenhENUxzakcyV0h1YzQ1VTIrcyt1V1F0SnBFTWV0RGc9PQo="
     }
   }
 }
