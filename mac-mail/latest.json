@@ -1,11 +1,11 @@
 {
-  "version": "1.0.259",
-  "notes": "- feat(mail): show sender photos and brand logos instead of initials\n- feat(ios): connect and reconnect Google accounts on iPhone",
-  "pub_date": "2026-12-22T14:41:54Z",
+  "version": "1.0.264",
+  "notes": "- fix(travel): each flight of a round trip is its own trip item\n- fix(mail): search finds mail the device has not synced yet",
+  "pub_date": "2026-12-22T15:55:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.259/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalV1Y04rSUdENGNnejFmMFUxMzRSVjF2UW9ONGxmUlB6OUxEQ29kWVdoTEl5NnJpZHl1NW5jcHJLU3ZTQWhtMzRoWmtqWXlHaEx5Nm9vbWVRYUpMMXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwNDQwCWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKYXJUQXArSzZCU3JqZ21hUW9MWkczZ1pCQlJ5aUdmZEhCb0hIa0ZKcWFhMkdVZGxtM3RNejR5S2J0OC8wa0hiNmJtVCszTWFpQ2NQK1B2TVBmdmpDQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.264/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJNMFNiU2VCb0k0OVV3VDhoTlhnbzArTTZrend2emhOODU5am9HRTh4dzZRZDZoamkvZWkxUUJzSXc1OThDZURlaHNPczBmaHA0MEdFS0ZzMEtNUFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU0ODM4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQy9iNTg5c29RMng1cW5WMDZvNkFvL2R5UlF2YTFxcHNrZ09ublduT2hNa1Y5SE82Q25LTmt2ZkRuZTV1V0J6alM1cFg2cjFsNGJwbmVoOEFTZk15Qmc9PQo="
     }
   }
 }
