@@ -1,11 +1,11 @@
 {
-  "version": "1.0.274",
-  "notes": "- fix(notch): keep Out of Office and day-long blocks out of the calendar alert",
-  "pub_date": "2026-12-22T18:18:41Z",
+  "version": "1.0.275",
+  "notes": "- fix(notch): remember dismissed calendar and flight alerts across reinstalls",
+  "pub_date": "2026-12-22T18:24:31Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.274/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNCN2RPMmZpMlNqWDQvbEswV1RTcGh6aDQ4OHNnSElHTmhieFBEVTN1SnBXRGdvWFRXMHZCWlhOVlpQemFmSkdJcVMvZ1NEVDhRaktXVEVNTkdmcmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzNTAzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKemxFcW5wNjE0enFPVFIyR1RWaElpOXg3dWIxK0R5RWgwL1pKMlZMcmcvWG1FUHdaaTI4aU9VQzZ5Mnc0U2xsM2pibWFvOEhGOXQvVnJ2aFhLR2k3Qmc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.275/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhkZ2pVOG12Z3dnREI1VVRLR1kwNTN4STNZQXhrbk5RdkVtRHNrT2srcWlOTS9BYXZ3MjE5aWQ3TVhoTDZaMjQyT0xCZW1FUzZWRi9hem9BaEdDdXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTYzODU3CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdlBlamF6Z09ESWxNNGs3Sk9tWjBBSS91LzRjTXpGcE9VbFVzK1NkYWc2cC9EWmZtbzZ6VUpTcnBWZXlrRGhxTUFFL256ZlpJUmVudlJMVmF0RVptQ2c9PQo="
     }
   }
 }
