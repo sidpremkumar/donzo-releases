@@ -1,11 +1,11 @@
 {
-  "version": "1.0.281",
-  "notes": "- feat(imessage): send_web_images tool texts pictures found on the web (#12)\n- fix(imessage): retry a self-upgrade when asked again after one failed\n- fix(imessage-host): claude_code turns could not find the claude CLI",
-  "pub_date": "2026-12-22T23:11:40Z",
+  "version": "1.0.282",
+  "notes": "- feat(imessage): trip-aware texts, re-raise a matter asked again, fewer draft offers\n- chore: agent sessions start by pulling the latest master\n- fix(imessage): no progress texts while Claude Code works",
+  "pub_date": "2026-12-23T22:39:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.281/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpGTE5McUU3V3RLUDY3RlR4UFU4VWQ1YnZqeklJRlpudGJJd05DR1diUzNJM25ZazZ0QjVSdjZ5MGNuSElyYzByay9pR3VSTlRNMUsvRmYyS2lmNkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxMDgyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKRU1wL0pZTFg2aWlGQUQ2WUc4MDhXUWpOYjcxTm1yQlRXa2dFUHFUUTJ4UGhEMTJlYnZsRFJaSExlaTlzZGdjSmd4cVlzRHZKOXdCN2Zkci9JcDFwQlE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.282/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJGakpQSzBiTE9DbU9PK3FFUkhSKzQrY05qamFmNE15SFgzTHoxOEZ5SkRCUGxLUGpHZlN3Y2ZxWjc1cG1VVm1TQm5LTnRIK0ZCTXpmU1A5c0tkT3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NTQ1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZmYwN3haMm4rWC84T3NZYTJnZUh5UmptR21zS1JEa1duL3FjZ004ak04bGR0Y0dhdEVJWFB4UjlmSmFXTlg4b2tiSDQzRGZ1NWVRUlk4MG1vNnY0Q2c9PQo="
     }
   }
 }
