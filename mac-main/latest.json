@@ -1,11 +1,11 @@
 {
-  "version": "1.0.294",
-  "notes": "- fix(browser-agent): an answer that arrives late picks the task back up\n- chore(ios): sync bundled browser-agent with its sidecar source",
-  "pub_date": "2026-12-24T22:48:54Z",
+  "version": "1.0.295",
+  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
+  "pub_date": "2026-12-24T23:40:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.294/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRjbHFhUjRVV0tnUHdLL2lhS1oxTWtrWGtvWDE4cVdCcGVseHowZ2JYYzA5NUgrbGs4ZVBleUZXV20zWEFFUytVRVFzaUdCSU9xbExmUTMrVEVobEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNDUxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVHZvVHkyUWFubEtQbk1qQWVZK0h5dmhvaDJSekVscmN1MEpRaTNvOC9wZXFJMHF1Z0lHaEJTd0FSVWF5ZkRaVERacDlKVVIxNWF3VXF3RXVXalVMQ1E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJUdjRsRCtDaEZoZEZHSGdiTzB0VWpoRWlhZm5xZ051TnJBdlhjRnV4Y09SN08zb3BYVDBVRzFmYWJ2TzVhcmhjdmZKTi85Q1RuTzRDSFpwekQ4bHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTcxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaGJjUGFBbXl5Q2huVGZvZi9DWk05MStsQnNnMitYT3ZkazNuTnNBQWlRYWpPcDdiVFZpc3ZRU200WDVURElJdWhPYzdVNnc4K20yaXFDdUVCNnNsRFE9PQo="
     }
   }
 }
