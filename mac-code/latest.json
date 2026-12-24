@@ -1,11 +1,11 @@
 {
-  "version": "1.0.267",
-  "notes": "- fix(mail): fetch sender logos without waiting for the contact photo refresh",
-  "pub_date": "2026-12-22T17:08:18Z",
+  "version": "1.0.294",
+  "notes": "- fix(browser-agent): an answer that arrives late picks the task back up\n- chore(ios): sync bundled browser-agent with its sidecar source",
+  "pub_date": "2026-12-24T22:48:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.267/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalc2NzY2cFoxWURqTGFvUi9KMUYvcHB4ZzFKd1pGNEQ3YWVFYUpWQ1hzNUJvWnZleWhwdlYzVzNUdFdDVUJSYmJNdXl3QTRYL1pNU1hrdlIzY3cxN3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MjI4CWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKY3hIVkdxNlRmcXJRbnh2RjNoaFdmOXErNWdTL09pOElTMk0vODQxQUFoNm9sUXdMaXlCa3lQYVFSSWpwbWozeVhHbDhEdlFzMDhrQk8zeEFrRFA3RHc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.294/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalFXVmFWUU1oVVl3YWZJTHBKaWpZeE8wVHFSMmlQNWgrVTZodG0yNDM1MU53dUlveHBxOE5nZmw1MkxCSC9qOGswYWVITWFybWVaZ3Rya1M5SE1XTlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNDYwCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKK2F3WGF1Wmh4cnloaEp1cndSSjJsUWFZczNmNHZaQUszcFFzRm52aFRVYTUwVXBpbk5ZUG0xbmFoTUZobGVnenVhUGxqWkt5aUhrVUltWFlXWWNVRHc9PQo="
     }
   }
 }
