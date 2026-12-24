@@ -1,11 +1,11 @@
 {
-  "version": "1.0.283",
-  "notes": "- fix(ci): ship plan hung forever on a long commit message\n- feat(imessage): out of office on the calendar says when the user is away",
-  "pub_date": "2026-12-24T01:43:45Z",
+  "version": "1.0.284",
+  "notes": "- feat(imessage): heads-ups are on by default",
+  "pub_date": "2026-12-24T02:34:30Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.283/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNEQ1Nsci9qN0tjOFdpelRNb095aDd2d2RodjFTcWFkUUlCSjF2UFZqY3ZBNkVsbjhiWDEvSGFGNkM0QzZaTm5ybjdWb2d6em5UU3IvZE1SZkdZcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2NjA1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaWRVTTlEdVlrRHF6YkFQWXp6QXR0RXFBcW1qVGN4YkVQaGVSb25ubCtHbFl4QXYwbDVyMW5nY1U5QW9ZMG4xMWYzVWpEYVIxMU9WNFl0R0N4QmNtQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.284/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNjZ09sTjVKY1N4ZE40ZFkvQXhhQXpHaFVuN2p0Q2lNdlVRL1FVZGd6YnFXUkdKU1FDYkh4NjRNZ2VvVkR6ajhLQm1LY3JZdkhDZkM0Q3hHZWJpeWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NjU2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOC8xYzM0ME1Cb3NQcUpKeTB0SDkwY3J0SklKdjU5NUtJNHo2UkFXN0t2bG93ZDN4L3V1ZGV3dzVPcHpUSCtZdy80dEJIV1dZNEVkdy94OXBEQk9lQ0E9PQo="
     }
   }
 }
