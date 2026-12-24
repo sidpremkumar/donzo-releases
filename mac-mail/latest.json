@@ -1,11 +1,11 @@
 {
-  "version": "1.0.290",
-  "notes": "- feat(mail): edit and delete saved drafts in a thread; the Duo composer parks as a card\n- fix(kit): undo toasts keep a margin from the screen edges\n- fix(sync): a frozen digest-ack poll is not a warning",
-  "pub_date": "2026-12-24T21:00:49Z",
+  "version": "1.0.294",
+  "notes": "- fix(browser-agent): an answer that arrives late picks the task back up\n- chore(ios): sync bundled browser-agent with its sidecar source",
+  "pub_date": "2026-12-24T22:48:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.290/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamRPRHJ5RmpTODZSZmdlMDNkZkNyR0NPdGUzbjBnVlRJZWF3dGlkcytFNE9mUlZrZ3c1ck4reUNrSGYyZUdac1N1MTZ5VUpZN2RJdU1wdG56SFI3eFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ2MDI2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNVJuWUMwbmZlTXZ6ZE5CNHNuUURoNjZmOTJXNlRuSGdhaUViUUxEWVczVU4rQWkvbEMwVHU1eXdKdnNGVDNLdk45RGdoZXBzbkZuU1ZSRm9HVGRXQ2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.294/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQxVTMzd1B2UnY0dGVSUlBFdlMvcmxVTmYwb2VWZE1iWWtOY1hwSmM0Mk95eCtyYitPakx0aklyYk1TOUhUT2N2UnNrdW1lMkxCSVJET3J4R0s5VUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNDU0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQ2d0cEh3Tk5UY01XaEtkV0lFNFg1dDVrTDdvS3FyYkJHMGl2WHRkd0c2bFI5MVdLa2ZvS0dpUkIwSU5BdWFWUXNDdFc0ZS9uUTVaOC9xSEJIWDZFRFE9PQo="
     }
   }
 }
