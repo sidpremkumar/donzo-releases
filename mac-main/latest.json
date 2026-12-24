@@ -1,11 +1,11 @@
 {
-  "version": "1.0.282",
-  "notes": "- feat(imessage): trip-aware texts, re-raise a matter asked again, fewer draft offers\n- chore: agent sessions start by pulling the latest master\n- fix(imessage): no progress texts while Claude Code works",
-  "pub_date": "2026-12-23T22:39:34Z",
+  "version": "1.0.283",
+  "notes": "- fix(ci): ship plan hung forever on a long commit message\n- feat(imessage): out of office on the calendar says when the user is away",
+  "pub_date": "2026-12-24T01:43:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.282/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJGakpQSzBiTE9DbU9PK3FFUkhSKzQrY05qamFmNE15SFgzTHoxOEZ5SkRCUGxLUGpHZlN3Y2ZxWjc1cG1VVm1TQm5LTnRIK0ZCTXpmU1A5c0tkT3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY1NTQ1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZmYwN3haMm4rWC84T3NZYTJnZUh5UmptR21zS1JEa1duL3FjZ004ak04bGR0Y0dhdEVJWFB4UjlmSmFXTlg4b2tiSDQzRGZ1NWVRUlk4MG1vNnY0Q2c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.283/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNEQ1Nsci9qN0tjOFdpelRNb095aDd2d2RodjFTcWFkUUlCSjF2UFZqY3ZBNkVsbjhiWDEvSGFGNkM0QzZaTm5ybjdWb2d6em5UU3IvZE1SZkdZcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2NjA1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaWRVTTlEdVlrRHF6YkFQWXp6QXR0RXFBcW1qVGN4YkVQaGVSb25ubCtHbFl4QXYwbDVyMW5nY1U5QW9ZMG4xMWYzVWpEYVIxMU9WNFl0R0N4QmNtQXc9PQo="
     }
   }
 }
