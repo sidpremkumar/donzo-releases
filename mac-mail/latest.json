@@ -1,11 +1,11 @@
 {
-  "version": "1.0.286",
-  "notes": "- feat(mail): sender avatars in the mail list",
-  "pub_date": "2026-12-24T18:02:58Z",
+  "version": "1.0.288",
+  "notes": "- feat(mail): unread is a ring on the avatar, not a gutter dot",
+  "pub_date": "2026-12-24T18:38:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.286/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalhnY21keWdtbDRkWjMvWU9lR3pSNGNmdGF4YTV2VjJjU01rR3cwNWZabHMyVmp1ZUlaODRPT2RoUjM0RC8xR3hXWWFCQnhDa3RQTjJRQzQwYURGTGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM1MzU0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ1FHNi9pRUhQZmd1djNHWjZ2SllBb3U5MFUwazBVSGFhalBXY0pNU1FPUDBrZ3RZbXIvU0lQK216ZzZpVzNOQVRTNnV0Yzg3QktKNWlzbVRwNkVjQVE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.288/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFNMXFIa1pDejU1QzJhaS9WdHp2UU91eTZ2YTNpSlFISFhIT2pOamRCU2hpYWRQTGVVMlBjQTVxWHkzQkdIZUZEejBxTGRWZW1tN2c1bnpFaG02S1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTM3NDg2CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKTkNjUFZyVzNPdVZnZVN0RkNCalRJU3FKaGNRNFYzbk1SMjJQM0xDMU5MOWplTGdPY0lBSlQ5SlFPSGl5L0NwRUFWRTEvS3o3L2xvZmpZamtqOFAxQ3c9PQo="
     }
   }
 }
