@@ -1,11 +1,11 @@
 {
-  "version": "1.0.293",
-  "notes": "- fix(browser-agent): Chrome no longer announces itself as automated",
-  "pub_date": "2026-12-24T22:08:05Z",
+  "version": "1.0.294",
+  "notes": "- fix(browser-agent): an answer that arrives late picks the task back up\n- chore(ios): sync bundled browser-agent with its sidecar source",
+  "pub_date": "2026-12-24T22:48:54Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.293/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNjTHIzbisvemcwL2I2aXIwY0RBK1ZXMjBGZUlJYnpJcndGbkVYdGRhdEdBTDlHVytpcjdmV1NwNEFNUnBNOXZ4OEI4OWwwMnVucG1pa082amJhcnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUwMDY1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSnBqVktpalY0M3MybDhuelRKQ2hRMVNobnpFckJ6UXdyWVpmYXcxcmhRM1o0aGhxeXJJaks5SUNweEYwVTFBU2NjZU5WZlhtMGlaQjNOTlJDRFB6Q0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.294/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRjbHFhUjRVV0tnUHdLL2lhS1oxTWtrWGtvWDE4cVdCcGVseHowZ2JYYzA5NUgrbGs4ZVBleUZXV20zWEFFUytVRVFzaUdCSU9xbExmUTMrVEVobEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNDUxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVHZvVHkyUWFubEtQbk1qQWVZK0h5dmhvaDJSekVscmN1MEpRaTNvOC9wZXFJMHF1Z0lHaEJTd0FSVWF5ZkRaVERacDlKVVIxNWF3VXF3RXVXalVMQ1E9PQo="
     }
   }
 }
