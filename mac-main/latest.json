@@ -1,11 +1,11 @@
 {
-  "version": "1.0.284",
-  "notes": "- feat(imessage): heads-ups are on by default",
-  "pub_date": "2026-12-24T02:34:30Z",
+  "version": "1.0.285",
+  "notes": "- fix(imessage): alerts and the digest open in words written for the moment",
+  "pub_date": "2026-12-24T13:28:35Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.284/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNjZ09sTjVKY1N4ZE40ZFkvQXhhQXpHaFVuN2p0Q2lNdlVRL1FVZGd6YnFXUkdKU1FDYkh4NjRNZ2VvVkR6ajhLQm1LY3JZdkhDZkM0Q3hHZWJpeWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NjU2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKOC8xYzM0ME1Cb3NQcUpKeTB0SDkwY3J0SklKdjU5NUtJNHo2UkFXN0t2bG93ZDN4L3V1ZGV3dzVPcHpUSCtZdy80dEJIV1dZNEVkdy94OXBEQk9lQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.285/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRall5VDNxQ1lMLzd0R1ZvT0NLbEdRMmxlMjRWS21DTGZZd0gwQ21FOURjMndsRHNaVElEN0tLVUJrVG41Um1UdjVDWmp2SlR0Q3lnT2xIVUg5RTBEc1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4ODk2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZjFYV1hvMUlzMVFVbG9iOFZkOXpCVUZwSkxvak5lSHRKQ1VCRG5ZUDRnT1dWNUhleldyR0dSSkdpT3hZbHlxSFh3eVF4SFh4aWJMcUJJdG5vc1JXQVE9PQo="
     }
   }
 }
