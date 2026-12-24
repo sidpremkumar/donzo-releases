@@ -1,11 +1,11 @@
 {
-  "version": "1.0.294",
-  "notes": "- fix(browser-agent): an answer that arrives late picks the task back up\n- chore(ios): sync bundled browser-agent with its sidecar source",
-  "pub_date": "2026-12-24T22:48:54Z",
+  "version": "1.0.295",
+  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
+  "pub_date": "2026-12-24T23:40:39Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.294/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalF2dHZaMHpGVVIwMWlCRUxpV3NRK2lxZnpHWW5vbE1PWnZyd3B0cFFOb1pYSW8zeC85MERXRlprWkFaUFJGdnpiamlHZVdLZ2JPL1V1eGZpY3FwZlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUyNDYzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSkNQdFpuVHNXbjdFWXp2YzVabE9kOVpBNEhLbDZNdWtSczhVM09NQVhKeTR1c1FrN0Mxc0JTNnhNbGdmVW5UL3dRME9OeHFnRlduVXNTU1pqV1dtRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamY4MFpWYnhmd2FxRndKS0tBbDY4dmZmSk9abDJxRE5xNnhGQlZaTWR3Ylp5M2UrRDlTRkkxRU5qMWVHMEJ5anVMQ2JtcFhvSU04Z1M4VFU5Ulo3andzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM1JJRzdWcjVKMVVHVzllT3htVms1VGRBb2VRQjB4MXdHL09RRHBVMkp6RnkrK2hSODlaKzBXV0toVzJkSFcxQ3AxSklDTmlSTis0VG9yWVJxOXlWQnc9PQo="
     }
   }
 }
