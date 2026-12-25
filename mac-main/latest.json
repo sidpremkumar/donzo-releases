@@ -1,11 +1,11 @@
 {
-  "version": "1.0.295",
-  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
-  "pub_date": "2026-12-24T23:40:39Z",
+  "version": "1.0.296",
+  "notes": "- fix(browser-agent): never clear the profile's cookies to get past an error",
+  "pub_date": "2026-12-25T19:00:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJUdjRsRCtDaEZoZEZHSGdiTzB0VWpoRWlhZm5xZ051TnJBdlhjRnV4Y09SN08zb3BYVDBVRzFmYWJ2TzVhcmhjdmZKTi85Q1RuTzRDSFpwekQ4bHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTcxCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKaGJjUGFBbXl5Q2huVGZvZi9DWk05MStsQnNnMitYT3ZkazNuTnNBQWlRYWpPcDdiVFZpc3ZRU200WDVURElJdWhPYzdVNnc4K20yaXFDdUVCNnNsRFE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.296/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalIxQ3o3OHRTcmxHallxK0ZjNEFUUTJpUzZsU1pSU3lJRWM5VitRbVh5Tlg5V3BLdVkzL3BYNE44UG8vcHAxamVpSmZFcmoyOXZSZWtWVjYySldvWndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI1MjI1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZVVWL2trT01jNURYMXBobXpyRUdDKzNCZXEvNEFXNk5KSVVaRS81UVA4YWh3aUdNdHJGMUVjN3YxZUxRVCtvdkZtaERNdCsyWm50cElBZDBSQ2pCRHc9PQo="
     }
   }
 }
