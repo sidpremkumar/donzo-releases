@@ -1,11 +1,11 @@
 {
-  "version": "1.0.297",
-  "notes": "- feat(browser-agent): get a site login from the user's phone and reuse it, asking first",
-  "pub_date": "2026-12-25T19:43:53Z",
+  "version": "1.0.300",
+  "notes": "- fix(imessage): answer every text, and alert from outside when the host can't\n- fix(imessage-host): catch dead Apple push links and iMessage sign-outs",
+  "pub_date": "2026-12-25T21:55:43Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.297/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVQSmdXRGYrSFZHNEYzL29QN2wwVVVFckJna0tSUXYwWGxwRFU4a0N5NWFjTGFQdGV1S05Yb1lObitzVUlZbTViY0xEQ0RTbVBEeXQvckV4OTA5R3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI3ODIyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZzlkY2xQeTBTVjhCMTk0NExKMTB5dUphR1pLdkZlVXA3V012UzM5UlljTEpBVDV1Tnl1TUxqcEpFQVZwcXB4ZHEwU3cvMU9sN0FEZkNCUHZTVjZuQXc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.300/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRTSVdzdWN2bFNhYnlWOUdLMGNaQnR2bUMrVWw5bU02amh0cVJSVVpQSnFKbHJWVXRvSXdvM0tBZk5qb1VJT1E4RUNBWGRhdm5CRTBnZzZXUlBSWGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM1NzI1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKb0gybnAvd3gxT2o5Wi9jQ0R4WjkrSXNTUVFtVlYzeWFkUjA1WHRjMjdYYlcrQStjZDhOVCtJZ2Jqb3dYYVhyK1UwbVVBVi96UkEvTFJhQTRiRy9nRHc9PQo="
     }
   }
 }
