@@ -1,11 +1,11 @@
 {
-  "version": "1.0.295",
-  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
-  "pub_date": "2026-12-24T23:40:39Z",
+  "version": "1.0.298",
+  "notes": "- feat(calendar): \"Add to calendar\" in Safari opens Donzo's sheet",
+  "pub_date": "2026-12-25T21:37:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalQ5NzU3c0lJYU05ZGtjNEhsT0grZk9uSE5ETkZ5N1Y5ZFcwUFVSejVZQmw0clRhNXo1c05rRk1RV2EyTFRlZ0FhYzlWbHdDSzhjdG5PUlRDZ2w2MXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTc3CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CjkxZGFsY3JJKzhJUXNvQ2oyRjYzMmJHMVZGbSsvTlhreG5TRTFHRWpKZDB3YjlUbEVGWVhOZ1lvbm1NNjNBbmROUVJ5L3FRSjRCZE5mODU2LytXSkR3PT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.298/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallWbm45aHFvdTZKQzZtdDlPNUpKaW1XSlFwK01pWjcvYklOVUxOL2RjR1Z1Ym5JZDR2ZzNWNk1oUVpNT0dkSG9HRnBGdGhpNjJiZ3o0cEFwRXJlUlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM0NjA2CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6ClR2RzF3S0Z4L3FUN1JINzN4N1BLcWZrY0Ftd2VEUFFia25pL3JPend2ZDhUNnUyZTErTEw5RGxqNVhvT0RodXNYQk00dHZYREJLdUVNa3pzbzljNkRnPT0K"
     }
   }
 }
