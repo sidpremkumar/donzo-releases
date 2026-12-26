@@ -1,11 +1,11 @@
 {
-  "version": "1.0.301",
-  "notes": "- fix(dock menu): highlight the row under the mouse\n- fix(imessage-host): space the ping test past apsd's 60s limit\n- fix(imessage-host): ping Apple by changing the published Wi-Fi quality\n- feat(imessage-host): ping Apple so the push link never sits idle\n- fix(imessage-host): send a reply again when no device received it\n- fix(imessage-host): restart a stuck iMessage sign-in service\n- fix(settings): the Safari extension row shows only in the Calendar app",
-  "pub_date": "2026-12-26T14:38:15Z",
+  "version": "1.0.306",
+  "notes": "- feat(imessage): heads-ups can offer to check if it's already taken care of",
+  "pub_date": "2026-12-26T17:30:14Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.301/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamNOZjUxN1N5MUNSei9rY1UyWVZmRjhLYThDeVZsT2VRWWhLNkMvSlNIS2pqZkU5Q2tkcXRmYkFENFBwYi9GZ3VQZXFndDNua0hSa3NCSE1lY2JOMkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk1ODc1CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKVWpGVG41OTdzekhJN1ZJNzdSR05hUWNjZURKRFJmTU14OG9ObEIwb1ZkRlhFUThsWi9mWnp2YVBnWkhNbDdRZ3oycmFkSDVwYXcyM3lmQ2NGemlSQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.306/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamJYRlRjYUZ4SEdoTXd4S1N1U0o1VW9WNndkTDI4b1YvWnkyVWNIM2lIMW5WaXVtWFd6NVBsZUtONzdxZ0RyS1dLVllLa2xJMFlRQllrSjFQUXFqUEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA2MTg5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKMDd6U1NEcURmUmNkNDVmYjRNMXlrSHpjMlhCN0ZNd010YytFOGNpa2lSbHdOYmZVT3NKaklrYkkvVmpDdkQzczkzNW5rYUkvNExNZU5jMGY0WTRQQlE9PQo="
     }
   }
 }
