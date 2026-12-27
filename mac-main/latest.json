@@ -1,11 +1,11 @@
 {
-  "version": "1.0.307",
-  "notes": "- fix(imessage): \"done\" closes every copy of a deadline, previews aren't \"told\"",
-  "pub_date": "2026-12-26T17:37:49Z",
+  "version": "1.0.308",
+  "notes": "- fix(imessage): on vacation, mail that can wait is kept until you're home",
+  "pub_date": "2026-12-27T14:57:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.307/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamMxaDdFMHBFa0JyQTB3VTBRcktlUjQrMW91RUgvLzdkUUlZamFqYzBZMHNzTFlVakpnMFNhNUd5ejRGeVg0TDRYWjRtUStUdlpWKy9WMGx6QmVEdEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA2NjQyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKQWFZRnlLemMwU1dLK3ZHWTRUZWFwbXdwUStsbFQ1NUV0TFlrS2tTRVlDZlA2cUFhc3Q5WDhUUG1BRDdmcm5NajBlNDNKLzZZbEdoWTEyemdXWmR4QUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.308/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFDSkFvUHdpWE5JR0o3elZONVBFU3pqcmR0VzdkZjFydXUxVmlWbk8vMGZUU1hJTDlEWkxPbmk0Rnpick1zdElYV3NkeTRwbE82QTBMQzBNWVYxZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgzNDA5CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKT3JPVUxZQkZHMXRMck4zS1RXbml2N29NYmdxLzZuLzlnY0ZLK2xtTGNUaml6RURjV0Q5NzZpSzRlWU1CODdQZE9MNytBT215TEcrTlR1cGhKeEczQVE9PQo="
     }
   }
 }
