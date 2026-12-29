@@ -1,11 +1,11 @@
 {
-  "version": "1.0.313",
-  "notes": "- feat(widget): all-day events show the Calendar app's icon",
-  "pub_date": "2026-12-29T14:08:44Z",
+  "version": "1.0.316",
+  "notes": "- fix(imessage): a yes swiped onto a prompt in a thread approves it\n- fix(imessage): replying to a reminder brings back its chat; login replies are heard\n- fix(mail ios): search from Mailboxes uses the inbox's own search, not a sheet",
+  "pub_date": "2026-12-29T17:57:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.313/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamF4citic3lYZEY3WHRxMUZKc2N4ZlY0ZG5rZE56djBXQXQ2bjdVSXEySGpFYmNrcFM4ZVRhdHZ2c3l0Q1FaVnNQa0NKZ3NjL1hQNW9vajI0NzdSNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUzMjk2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSExXeGczNVkwd0dxNGYyR2pPcU90clJBYmN6bHFmdHlLYzZkTGs2MVdCQXpSOTNObFNEb1EwYlA4bHBaU25qYlF4UC90L0lBc3VNZnFwYmRyS21EQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.316/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalRlS0xwNjc1YTV0TVRCT1VFRlhaVlJTcHRqL0hQcDg3NEJqV3ZpWEMyek5qS2ZKM3BSZkk1d3BWblErM01qU2cvUU1oMHk3VzAveEs3Uy9Wb0xhSHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY3MDUzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZ04wQ0VSMU5idisyZGhYdUxpS3pPaFVwcTNiZWhaQlRzUUZMUk1TN29BNGppVjVaTUpwQnpQVWF0d3h1d1M0allwRGRHY2JoK296ZlNwYk9MTGhaQ1E9PQo="
     }
   }
 }
