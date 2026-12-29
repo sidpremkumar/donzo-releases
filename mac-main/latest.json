@@ -1,11 +1,11 @@
 {
-  "version": "1.0.310",
-  "notes": "- feat(widget): the large Today widget's top is one pixel sky",
-  "pub_date": "2026-12-29T03:17:43Z",
+  "version": "1.0.311",
+  "notes": "- feat(widget): small and medium Today widgets get the pixel sky too",
+  "pub_date": "2026-12-29T03:23:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.310/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRallFUldRWmlBR2NJOU12V2I1dlVBVUh6SFlaSUdhdWtablduNE9KVzdNQmJTOUF4Mi9EekovZGhycVZySjFuQVVLbGJMRTVVR2dERWJobnJrek9oVXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0MjQyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWkJFSG9TbWNYQTdrdW91RzZMczAzT2dPY3RpdEo4NklLK2FCdkR2SXlzMHFna2NXdXFmNlNxS2tHVXBIUVdocEtpYWlCKzU4U1c0bEVrYm5TK3FJQkE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.311/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpZNnJzVVM1UXV6VUtlSmY1b0ZyckhXWXZIalp4anZmdUkvbEhwRlFaWjA3MVY5Qm9BOXFTWjlSWXNDdHR2cEdTb09lVVc3TnozeVA3clhTNXoxc2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0NjIyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZzZkejNnL0lURG5CZzdyL2tONXJ2Q1ErKzhMVTNJTklqTTd6YUVldU0vY2t5M2xwdkNvWFE3aG9VdWIrNGd3TGp4SW5QQ1BSd2RZc1M0bUtsOVFxRGc9PQo="
     }
   }
 }
