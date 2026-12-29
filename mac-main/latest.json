@@ -1,11 +1,11 @@
 {
-  "version": "1.0.311",
-  "notes": "- feat(widget): small and medium Today widgets get the pixel sky too",
-  "pub_date": "2026-12-29T03:23:56Z",
+  "version": "1.0.313",
+  "notes": "- feat(widget): all-day events show the Calendar app's icon",
+  "pub_date": "2026-12-29T14:08:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.311/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalpZNnJzVVM1UXV6VUtlSmY1b0ZyckhXWXZIalp4anZmdUkvbEhwRlFaWjA3MVY5Qm9BOXFTWjlSWXNDdHR2cEdTb09lVVc3TnozeVA3clhTNXoxc2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE0NjIyCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZzZkejNnL0lURG5CZzdyL2tONXJ2Q1ErKzhMVTNJTklqTTd6YUVldU0vY2t5M2xwdkNvWFE3aG9VdWIrNGd3TGp4SW5QQ1BSd2RZc1M0bUtsOVFxRGc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.313/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamF4citic3lYZEY3WHRxMUZKc2N4ZlY0ZG5rZE56djBXQXQ2bjdVSXEySGpFYmNrcFM4ZVRhdHZ2c3l0Q1FaVnNQa0NKZ3NjL1hQNW9vajI0NzdSNmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTUzMjk2CWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKSExXeGczNVkwd0dxNGYyR2pPcU90clJBYmN6bHFmdHlLYzZkTGs2MVdCQXpSOTNObFNEb1EwYlA4bHBaU25qYlF4UC90L0lBc3VNZnFwYmRyS21EQUE9PQo="
     }
   }
 }
