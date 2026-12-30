@@ -1,11 +1,11 @@
 {
-  "version": "1.0.295",
-  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
-  "pub_date": "2026-12-24T23:40:39Z",
+  "version": "1.0.320",
+  "notes": "- feat(calendar): overlapping busy times sit side by side, hover shows who's in what",
+  "pub_date": "2026-12-30T14:57:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-code-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalM3Q2dJalFSeTk4RzM4RmhPK2U3akh4TGRQZVFaQVFnT3l2UU1tVkYreFhqSFQyWVpCZFVLMVlYamt4SHlhWGlVNlpDNk5HQk00cDN2dW9WT2pSY0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTgwCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKbER2QzRyTVhWQ05zMjZXZXNvK0VzZ1NJNHdJUGQvWmFKZCtTVEhaeHFmdHRpQWhPSSswVGltOHBMa05DUWZBQW5hbzdvRmc3TTRUTW9NVTBLM3QxQ0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.320/donzo-code-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJGWjlNeDNadVZ3ZE5JQTNtSXdwcTlyVGxSM2J4M0s1aUpUaFkxK2tTb2lJa3J5U2tmcG1KanYvZEo3TWFKb2FyZmlmSFF4WGh5RWZhVTZnb2pmcVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjQxCWZpbGU6ZG9uem8tY29kZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdFNFR1V0aWo3a3FFZFE5OWlVNVB5MDNyMFlFYVhocWdXYTdYTUhVSWNlWDgvS0xYTEk1bzlHcFgzanQxWFFzZlVJZThIam4vdThzRW5VQnROR3JaQXc9PQo="
     }
   }
 }
