@@ -1,11 +1,11 @@
 {
-  "version": "1.0.304",
-  "notes": "- feat(safari extension): ask for the time zone when a file has none",
-  "pub_date": "2026-12-26T15:10:53Z",
+  "version": "1.0.320",
+  "notes": "- feat(calendar): overlapping busy times sit side by side, hover shows who's in what",
+  "pub_date": "2026-12-30T14:57:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.304/donzo-calendar-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalJHeVJmZU1aWFE1VnRDcVVaeFFXd1BrRmQxMFJRYTNpbEdHcGJWKy9ZazFYN081WnFzWGNHL0MzeXNXbkFKeis1NG8rMEZRdUVldGp6eFo5VUJGbVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjk3NzE2CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6Ck5TcVV2OUpoMjQ4UnEyWWtEQlpjWFI5VnIvQjY5Z09qZFFob1Bqc3lHQ3A2aVI0SW5jTmdlK3JVUjNQV1pDRU5Za05QenZ3ejBxWjlwTlMwbis3MEJBPT0K"
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.320/donzo-calendar-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFlQUFYTnZUV3dFYVVkaWtueWo3V2xyZXlITWNBZFFzY1FPVm5MeXlPNEg2ODNnWTZtaEcrUzRIVFprcG1uWnhiMC8zeWpGNEljNkJOWUFnOSs5S3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjM4CWZpbGU6ZG9uem8tY2FsZW5kYXItbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CkpPdHZNZXR5N3UveDMrYjU0YjlzWHM1YVdpQk42dTI5UHlra2dlMmxJZ1BnUERibTQySWpkdXZTMWYrL2FOcU1hTW81MW5uSUl4N0hKS3FqV3YvL0R3PT0K"
     }
   }
 }
