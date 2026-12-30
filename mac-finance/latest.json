@@ -1,11 +1,11 @@
 {
-  "version": "1.0.295",
-  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
-  "pub_date": "2026-12-24T23:40:39Z",
+  "version": "1.0.320",
+  "notes": "- feat(calendar): overlapping busy times sit side by side, hover shows who's in what",
+  "pub_date": "2026-12-30T14:57:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamY4MFpWYnhmd2FxRndKS0tBbDY4dmZmSk9abDJxRE5xNnhGQlZaTWR3Ylp5M2UrRDlTRkkxRU5qMWVHMEJ5anVMQ2JtcFhvSU04Z1M4VFU5Ulo3andzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTgzCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKM1JJRzdWcjVKMVVHVzllT3htVms1VGRBb2VRQjB4MXdHL09RRHBVMkp6RnkrK2hSODlaKzBXV0toVzJkSFcxQ3AxSklDTmlSTis0VG9yWVJxOXlWQnc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.320/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVRbG1KTVNLaTRubTIrYkE5Vk4vdjcwZE8wN2ZBakpjRENsTnBrQm5vVTRMYkxLdkt3dFFKQVlSeGlSa2U0eHRlNWpoU2JwaHNTYkFKSDZQaHNVU2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjQ0CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL3lMZENQcGFTY1U2a2cvQXBjc3dTV0l6Sm5TcjdXdHJYeTEzeXpmaGRoVkNQZ3I1MHN2Q0FoeXF1dWF6YjkvZG9HUmdQZ0RRUGo5TVZ4K0xWSDNiQUE9PQo="
     }
   }
 }
