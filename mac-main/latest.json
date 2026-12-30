@@ -1,11 +1,11 @@
 {
-  "version": "1.0.318",
-  "notes": "- feat(mail): read state is per email, and unread badges count emails",
-  "pub_date": "2026-12-30T00:13:28Z",
+  "version": "1.0.320",
+  "notes": "- feat(calendar): overlapping busy times sit side by side, hover shows who's in what",
+  "pub_date": "2026-12-30T14:57:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.318/donzo-main-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNwekhYVEtjWEQrVWFCdEp6VDFZdVdZTXRmNlVPZm40ZTBBMjRITW5LLzVxcjN0K3htVmdEVVBoUXNVbTF3ZGNjb0dhdXJHcUNDVFB2YXRHSTBvNmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg5NTgzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWE5oZTRPRkVaYkF3ZU91QTl3VERDdEI2d0kzVTk5UFZicm84QjJvMWNVZ3E1cThtVlFyb1lRcTV5ZDk2dG04YXc4ajQ5Z3RSTTFlaUdMY0wvWk9XQWc9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.320/donzo-main-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamFKWSthS2NrSFhCL2NnQmduVHJLUEF5SHl6ZWdPL3dEcC9FRmEraThnQUtxMjlZS21hRFR6TWhYZUE2WTBhd2xtMlBlaWFnRlFlWVZuYk1xbDk1akFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjMzCWZpbGU6ZG9uem8tbWFpbi1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZFZkandHTW5VZWwyWmxXZTlCMExhYUpLMUJVd2krNFNQdkR3VFV3VFhRYkFDdHV3VnhMQUdiVWNFdURWbnNXRWpnandUR3EvbXZVYjRFTldkc3RQQWc9PQo="
     }
   }
 }
