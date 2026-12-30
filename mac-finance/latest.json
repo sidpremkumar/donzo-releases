@@ -1,11 +1,11 @@
 {
-  "version": "1.0.320",
-  "notes": "- feat(calendar): overlapping busy times sit side by side, hover shows who's in what",
-  "pub_date": "2026-12-30T14:57:45Z",
+  "version": "1.0.321",
+  "notes": "- feat(finance): show banks SimpleFIN can't read, and add, remove or resync them",
+  "pub_date": "2026-12-30T15:10:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.320/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVRbG1KTVNLaTRubTIrYkE5Vk4vdjcwZE8wN2ZBakpjRENsTnBrQm5vVTRMYkxLdkt3dFFKQVlSeGlSa2U0eHRlNWpoU2JwaHNTYkFKSDZQaHNVU2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjQ0CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKL3lMZENQcGFTY1U2a2cvQXBjc3dTV0l6Sm5TcjdXdHJYeTEzeXpmaGRoVkNQZ3I1MHN2Q0FoeXF1dWF6YjkvZG9HUmdQZ0RRUGo5TVZ4K0xWSDNiQUE9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.321/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg0YXNSeENuVEhmazFiQkNwSkg0UGtDampBN3JEZldhUmNrUkFrU1ZLaXFYclcrSi9XdFdpYmRobXFkV2FnbFpOTjlDLzV1a1I2RS9tUnpoMlpEa2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzMzk4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZlB1UWQrcHczbGNkRDc0WXZIR2dRbnFSNWFGNUovQnA1N296NForcFpHU0xCcnhaNmdXOVNEYXArNEFJR2Z6ZUN3dHI2MzlOT3haTmhEbVhBMEg4Q3c9PQo="
     }
   }
 }
