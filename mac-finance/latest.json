@@ -1,11 +1,11 @@
 {
-  "version": "1.0.321",
-  "notes": "- feat(finance): show banks SimpleFIN can't read, and add, remove or resync them",
-  "pub_date": "2026-12-30T15:10:05Z",
+  "version": "1.0.322",
+  "notes": "- feat(finance): click an account to see its transactions or positions",
+  "pub_date": "2026-12-30T15:16:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.321/donzo-finance-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalg0YXNSeENuVEhmazFiQkNwSkg0UGtDampBN3JEZldhUmNrUkFrU1ZLaXFYclcrSi9XdFdpYmRobXFkV2FnbFpOTjlDLzV1a1I2RS9tUnpoMlpEa2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzMzk4CWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKZlB1UWQrcHczbGNkRDc0WXZIR2dRbnFSNWFGNUovQnA1N296NForcFpHU0xCcnhaNmdXOVNEYXArNEFJR2Z6ZUN3dHI2MzlOT3haTmhEbVhBMEg4Q3c9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.322/donzo-finance-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalNWc011clBUZ0RUMk9wS3BtMURQMFZiK2FrTHMxaElrbUZXdG9sRG1iMDhCVWxpWkQ1SjBQUkwralJ3RnJERE1NYURJcHlSb2h4SzVDTEJITG9VNkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQzODExCWZpbGU6ZG9uem8tZmluYW5jZS1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKWTRPb3Z1R29CRjNBY2FXOFVxbVdXWm4vL0VTL1AyVUJKc1FVWkFzdU0yKzlOVEFOa1NzT1BiZk1GNm5meEJENkhTWjBUajROY3NaSjNBa3FkcnRUQmc9PQo="
     }
   }
 }
