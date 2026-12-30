@@ -1,11 +1,11 @@
 {
-  "version": "1.0.295",
-  "notes": "- fix(imessage): a browser task that outlives its approval texts its result when it ends",
-  "pub_date": "2026-12-24T23:40:39Z",
+  "version": "1.0.318",
+  "notes": "- feat(mail): read state is per email, and unread badges count emails",
+  "pub_date": "2026-12-30T00:13:28Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.295/donzo-mail-macos-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRalZHZ1R2amRtS1RaNmJPdmxsUjlmR2lUUmJSeHpYeXBtVEJHWUlZbExhMkkrYnlYejhVaDhKb050OWhHRlpoclptL3RycmZWOEVOa3E0MFhvaVlmT2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU1NTc0CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKdGhKSjd5dHVGS2tiSGZYYlFkaXZ4MzlHRHRMV0ZLRlZob01xUFVVeStFYlk2V2hlalUyMjhWbUs4cFFBUGZROFB6ZjdzSVhkMkRrSXFta0VzQ2I2Q0E9PQo="
+      "url": "https://github.com/sidpremkumar/donzo-releases/releases/download/mac-v1.0.318/donzo-mail-macos-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMGhUc3dUR1dRamVuM2lXbFN4c01iM1hQMFV2Zi9DTnEwWVJIOWkwRVFPeDdoa3NEVGpQZ2l1a0lpQkt0eFBOYjMzd0V6VlN4c0NjTUxqREUwR1B1S1M3WTQ1aXVJdXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg5NTg4CWZpbGU6ZG9uem8tbWFpbC1tYWNvcy1hYXJjaDY0LmFwcC50YXIuZ3oKNDI1RjVMa3F6L2NJVmt0VWV3WWpGQjJmOGxKZlVlQ1VRZG1YeElILzRRM1lkcHhRbzNpNy9MNVNQcnJEYUJjWmxHRzM0Mkl4dUFDUklZWEhCbXQvQVE9PQo="
     }
   }
 }
